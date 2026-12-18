@@ -32,6 +32,55 @@
     },
     "footer": {
       "copy": "© 2026 IGP News"
+    },
+    "about": {
+      "introTitle": "Introducción al IGP",
+      "introText": "El IGP (Internationale Gebrauchshunde Prüfungsordnung) es un deporte canino internacional que evalúa la obediencia, rastreo y protección de los perros. Promueve una relación de respeto y colaboración entre el perro y su guía, destacando tanto habilidades físicas como bienestar animal.",
+      "historyTitle": "Historia del IGP",
+      "historyP1": "El IGP se originó en Alemania como una prueba de selección para perros de trabajo, destinada a evaluar sus habilidades en obediencia, rastreo y protección. Con el tiempo, se transformó en un deporte reconocido internacionalmente por la FCI (Federación Cinológica Internacional), manteniendo su enfoque en la capacidad y preparación del perro, así como en la relación con su guía.",
+      "historyP2": "Desde sus primeros campeonatos, el IGP ha evolucionado para incluir normas más precisas, evaluaciones de bienestar y técnicas de adiestramiento correctas y respetuosas.",
+      "disciplinesTitle": "Disciplinas principales",
+      "obedienceLabel": "Obediencia:",
+      "obedienceText": "Precisión, control y ejecución de órdenes.",
+      "trackingLabel": "Rastreo:",
+      "trackingText": "Capacidad del perro para seguir un rastro y localizar objetos o señales específicas.",
+      "protectionLabel": "Protección:",
+      "protectionText": "Pruebas de defensa controlada bajo la supervisión del guía, enfocadas en habilidades y control del perro.",
+      "philosophyTitle": "Filosofía del IGP",
+      "philosophyText": "Más allá de evaluar habilidades físicas y técnicas, en IGP también se observa el estado general del perro. Un perro que ha sido adiestrado de manera correcta, obtiene mejores evaluaciones, promoviendo así prácticas de adiestramiento respetuosas y saludables. Esto asegura que el deporte no solo mida desempeño, sino que también fomente el bienestar animal.",
+      "bondTitle": "Importancia del vínculo perro-guía",
+      "bondText": "La confianza mutua y la comunicación efectiva son esenciales. El éxito en IGP depende tanto de la preparación física y mental del perro como de la habilidad del guía para motivarlo y dirigirlo correctamente."
+    },
+    "leagues": {
+      "title": "Principales Organizaciones del IGP",
+      "subtitle": "Conoce las organizaciones que regulan y organizan competencias de IGP en todo el mundo.",
+      "fciDesc": "Es la organización canina más grande del mundo. Regula todo tipo de deportes caninos y organiza su propio Campeonato Mundial.",
+      "fciLink": "Sitio oficial de la FCI",
+      "fcaDesc": "Es la entidad nacional que representa a la FCI en Argentina. Organiza los eventos locales bajo su reglamento y avala los títulos y las competencias en el país.",
+      "fcaLink": "Sitio oficial de la FCA",
+      "wusvDesc": "Organización exclusiva para la raza Pastor Alemán. La WUSV organiza su propio Campeonato Mundial de IGP, considerado un evento de gran importancia para los amantes de la raza.",
+      "wusvLink": "Sitio oficial de la WUSV (EN)",
+      "poaDesc": "Principal club de raza que organiza competencias de IGP bajo el reglamento de la FCA y FCI en Argentina.",
+      "poaLink": "Sitio oficial del POA",
+      "fmbbDesc": "Organización global para las razas de Pastor Belga. Tiene su propio Campeonato Mundial de IGP, evento más importante para los pastores belgas malinois.",
+      "fmbbLink": "Sitio oficial de la FMBB (EN)",
+      "cobDesc": "Principal club de raza que organiza competencias de IGP bajo el reglamento de la FCA y FCI en Argentina.",
+      "cobLink": "Sitio oficial del COB",
+      "rsvDesc": "Organización alemana enfocada en la ciencia del adiestramiento y la salud genética de los perros de trabajo.",
+      "rsvLink": "Sitio oficial de RSV Global",
+      "rsvLatamDesc": "Representación de RSV2000 en la región, encargada de organizar eventos y seminarios bajo el mismo reglamento en Latinoamérica, incluyendo Argentina.",
+      "rsvLatamLink": "Sitio oficial de RSV Global Latinoamérica"
+    },
+    "resources": {
+      "title": "Recursos",
+      "subtitle": "Encuentra enlaces, materiales y guías útiles para competidores, aficionados y cualquiera que quiera aprender más sobre el deporte IGP.",
+      "rulesEsTitle": "Reglamento IGP (Español)",
+      "rulesEsDesc": "Nuevo reglamento oficial en español (vigente desde 2025), publicado por RSCE.",
+      "rulesEnTitle": "Reglamento IGP (Inglés)",
+      "rulesEnDesc": "Reglamento internacional oficial FCI-IGP 2025 en inglés.",
+      "rulesSummaryTitle": "Resumen de cambios IGP 2025/2026 (Español)",
+      "rulesSummaryDesc": "Presentación de cambios del reglamento publicada por RSCE.",
+      "viewPdf": "Ver PDF"
     }
   },
   "en": {
@@ -67,6 +116,55 @@
     },
     "footer": {
       "copy": "© 2026 IGP News"
+    },
+    "about": {
+      "introTitle": "Introduction to IGP",
+      "introText": "IGP (Internationale Gebrauchshunde Prüfungsordnung) is an international dog sport that evaluates tracking, obedience, and protection. It promotes respect and teamwork between dog and handler, highlighting both physical skills and animal welfare.",
+      "historyTitle": "History of IGP",
+      "historyP1": "IGP originated in Germany as a selection test for working dogs designed to evaluate tracking, obedience, and protection skills. Over time it evolved into an internationally recognized sport under the FCI (Fédération Cynologique Internationale), keeping its focus on the dog's ability, preparation, and bond with the handler.",
+      "historyP2": "Since its earliest championships, IGP has evolved to include clearer standards, welfare evaluations, and sound, respectful training methods.",
+      "disciplinesTitle": "Main Disciplines",
+      "obedienceLabel": "Obedience:",
+      "obedienceText": "Precision, control, and execution of commands.",
+      "trackingLabel": "Tracking:",
+      "trackingText": "The dog's ability to follow a scent trail and locate specific articles.",
+      "protectionLabel": "Protection:",
+      "protectionText": "Controlled defense tests under the handler's supervision, focused on skill and control.",
+      "philosophyTitle": "Philosophy of IGP",
+      "philosophyText": "Beyond physical and technical ability, IGP also evaluates the dog's overall well-being. Properly trained dogs earn higher evaluations, promoting respectful and healthy training practices so the sport fosters animal welfare alongside performance.",
+      "bondTitle": "Importance of the Dog-Handler Bond",
+      "bondText": "Mutual trust and clear communication are essential. Success in IGP depends on both the dog's physical and mental preparation and the handler's skill in motivating and guiding it effectively."
+    },
+    "leagues": {
+      "title": "Main IGP Organizations",
+      "subtitle": "Learn about the organizations that regulate and host IGP competitions worldwide.",
+      "fciDesc": "The largest canine organization in the world. It regulates all types of dog sports and hosts its own World Championship.",
+      "fciLink": "Official FCI Website",
+      "fcaDesc": "The national body representing the FCI in Argentina. It organizes local events under FCI rules and certifies titles and competitions in the country.",
+      "fcaLink": "Official FCA Website",
+      "wusvDesc": "Organization exclusive to the German Shepherd breed. WUSV hosts its own IGP World Championship, a major event for breed enthusiasts.",
+      "wusvLink": "Official WUSV Website (EN)",
+      "poaDesc": "Main breed club organizing IGP competitions under FCA and FCI regulations in Argentina.",
+      "poaLink": "Official POA Website",
+      "fmbbDesc": "Global organization for Belgian Shepherd breeds. It hosts its own IGP World Championship, the premier event for Belgian Malinois.",
+      "fmbbLink": "Official FMBB Website (EN)",
+      "cobDesc": "Main breed club organizing IGP competitions under FCA and FCI regulations in Argentina.",
+      "cobLink": "Official COB Website",
+      "rsvDesc": "German organization focused on training science and genetic health in working dogs.",
+      "rsvLink": "Official RSV Global Website",
+      "rsvLatamDesc": "Regional branch of RSV2000 responsible for organizing events and seminars under the same rules across Latin America, including Argentina.",
+      "rsvLatamLink": "Official RSV Global Latin America Website"
+    },
+    "resources": {
+      "title": "Resources",
+      "subtitle": "Find useful links, materials, and guides for competitors, enthusiasts, and anyone wanting to learn more about IGP.",
+      "rulesEsTitle": "IGP Regulations (Spanish)",
+      "rulesEsDesc": "Official FCI-IGP regulations in Spanish (effective 2025), published by RSCE.",
+      "rulesEnTitle": "IGP Regulations (English)",
+      "rulesEnDesc": "Official international FCI-IGP 2025 regulations in English.",
+      "rulesSummaryTitle": "IGP 2025/2026 Rule Changes Summary (Spanish)",
+      "rulesSummaryDesc": "Presentation summarizing the rule changes published by RSCE.",
+      "viewPdf": "View PDF"
     }
   }
 }
