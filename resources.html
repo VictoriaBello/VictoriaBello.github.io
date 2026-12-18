@@ -1,50 +1,62 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IGP News Argentina</title>
+    <title>Recursos - IGP News Argentina</title>
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
-
-    <!-- HEADER / NAV -->
     <header>
         <div class="header-top">
             <a href="index.html" class="logo-link"><img class="logo-img" src="images/logo.png" alt="IGP News Logo"></a>
             <div class="logo-text">IGP News - Argentina</div>
         </div>
-                <nav>
+        <nav>
             <a href="index.html" data-i18n="nav.home">Inicio</a>
             <a href="about.html" data-i18n="nav.about">¿Qué es IGP?</a>
             <a href="leagues.html" data-i18n="nav.leagues">Ligas</a>
             <a href="events.html" data-i18n="nav.events">Eventos</a>
             <a href="results.html" data-i18n="nav.results">Resultados</a>
-            <a href="resources.html" data-i18n="nav.resources">Recursos</a>
+            <a href="resources.html" class="active" data-i18n="nav.resources">Recursos</a>
             <div class="language-switcher">
                 <a href="#" data-set-lang="es">ES</a> | <a href="#" data-set-lang="en">EN</a>
             </div>
         </nav>
     </header>
 
-  <div class="container">
-    <div class="content">
-      <h2>Recursos</h2>
-      <p>Encuentra enlaces, materiales y guías útiles para competidores, aficionados y cualquiera que quiera aprender más sobre el deporte IGP.</p>
+    <div class="container">
+        <div class="content">
+            <h2 data-i18n="resources.title">Recursos</h2>
+            <p data-i18n="resources.subtitle">Encuentra enlaces, materiales y guías útiles para competidores, aficionados y cualquiera que quiera aprender más sobre el deporte IGP.</p>
 
-      <div class="resources">
-        <div class="resource-card">
-          <h3>Reglamento IGP (Español)</h3>
-          <p>Nuevo reglamento oficial en español, publicado por RSCE.</p>
-          <a href="https://www.rsce.es/wp-content/uploads/2024/12/Nuevo-Reglamento-FCI-IGP.pdf" target="_blank">Ver PDF</a>
+            <div class="resources">
+                <div class="resource-card">
+                    <h3 data-i18n="resources.rulesEsTitle">Reglamento IGP (Español)</h3>
+                    <p data-i18n="resources.rulesEsDesc">Nuevo reglamento oficial en español (vigente desde 2025), publicado por RSCE.</p>
+                    <a href="https://www.rsce.es/wp-content/uploads/2024/12/Nuevo-Reglamento-FCI-IGP.pdf" target="_blank" data-i18n="resources.viewPdf">Ver PDF</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3 data-i18n="resources.rulesEnTitle">Reglamento IGP (Inglés)</h3>
+                    <p data-i18n="resources.rulesEnDesc">Reglamento internacional oficial FCI-IGP 2025 en inglés.</p>
+                    <a href="https://www.fci.be/medias/UTI-REG-IGP-en-2025-22401.pdf" target="_blank" data-i18n="resources.viewPdf">Ver PDF</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3 data-i18n="resources.rulesSummaryTitle">Resumen de cambios IGP 2025/2026 (Español)</h3>
+                    <p data-i18n="resources.rulesSummaryDesc">Presentación de cambios del reglamento publicada por RSCE.</p>
+                    <a href="https://www.rsce.es/wp-content/uploads/2026/08/Presentacion_nuevo_Reglamento_IGP_2026.pdf" target="_blank" data-i18n="resources.viewPdf">Ver PDF</a>
+                </div>
+            </div>
         </div>
-      </div>
     </div>
-  </div>
 
-  <footer>
-    &copy; 2025 IGP News
-  </footer>
+    <footer>
+        <div class="container">
+            <p data-i18n="footer.copy">© 2026 IGP News</p>
+        </div>
+    </footer>
 
     <script src="js/i18n.js"></script>
 </body>

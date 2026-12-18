@@ -12,9 +12,9 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   let events = [];
-  let currentDate = new Date();
-  let currentYear = currentDate.getFullYear();
-  let currentMonth = currentDate.getMonth();
+  const now = new Date();
+  let currentYear = now.getFullYear();
+  let currentMonth = now.getMonth();
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
 
   async function loadEvents() {
@@ -27,8 +27,19 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  function hideTooltip() {
+    const tooltip = document.getElementById('calendar-tooltip');
+    if (tooltip) tooltip.style.display = 'none';
+  }
+
   function renderCalendar() {
     const lang = activeLang === 'en' ? 'en' : 'es';
+    const today = new Date();
+    const isCurrentMonth =
+      currentYear === today.getFullYear() &&
+      currentMonth === today.getMonth();
+
+    hideTooltip();
     calendarContainer.innerHTML = '';
     calendarContainer.style.display = 'flex';
     calendarContainer.style.flexDirection = 'column';
@@ -37,17 +48,23 @@ document.addEventListener('DOMContentLoaded', () => {
     const isMobile = window.innerWidth <= 600;
     const width = isMobile ? '100%' : '420px';
 
-    // Header compacto
+    // Header compacto con botón Hoy/Today
     const header = document.createElement('div');
     header.id = 'calendar-header';
     header.style.width = width;
     header.style.display = 'flex';
     header.style.justifyContent = 'space-between';
     header.style.alignItems = 'center';
+    header.style.gap = '6px';
     header.style.margin = '0 0 8px';
     header.innerHTML = `
       <button id="prev-month" style="padding:2px 8px;cursor:pointer;"><</button>
-      <h3 style="margin:0;font-size:${isMobile ? '1rem' : '1.15rem'}">${monthNames[lang][currentMonth]} ${currentYear}</h3>
+      <h3 style="margin:0;font-size:${isMobile ? '1rem' : '1.15rem'};flex:1;text-align:center;">
+        ${monthNames[lang][currentMonth]} ${currentYear}
+      </h3>
+      <button id="today-btn" ${isCurrentMonth ? 'disabled' : ''} style="padding:2px 8px;cursor:${isCurrentMonth ? 'default' : 'pointer'};font-size:0.8rem;opacity:${isCurrentMonth ? '0.5' : '1'};">
+        ${lang === 'en' ? 'Today' : 'Hoy'}
+      </button>
       <button id="next-month" style="padding:2px 8px;cursor:pointer;">></button>
     `;
     calendarContainer.appendChild(header);
@@ -91,20 +108,24 @@ document.addEventListener('DOMContentLoaded', () => {
           const cellDate = new Date(currentYear, currentMonth, date);
           cell.textContent = date;
 
-          events.forEach(ev => {
+          const dayEvents = events.filter(ev => {
             const start = new Date(ev.startDate + 'T00:00:00');
             const end = new Date(ev.endDate + 'T23:59:59');
-            if (cellDate >= start && cellDate <= end) {
-              cell.style.backgroundColor = ev.color || '#FFDEB4';
-              cell.style.cursor = 'pointer';
-              cell.dataset.title = ev.title[lang] || ev.title.es;
-              cell.dataset.type = ev.type;
-              cell.dataset.start = ev.startDate;
-              cell.dataset.end = ev.endDate;
-            }
+            return cellDate >= start && cellDate <= end;
           });
 
-          const today = new Date();
+          if (dayEvents.length > 0) {
+            cell.style.backgroundColor = dayEvents[dayEvents.length - 1].color || '#FFDEB4';
+            cell.style.cursor = 'pointer';
+            cell.dataset.events = JSON.stringify(
+              dayEvents.map(ev => ({
+                title: ev.title[lang] || ev.title.es,
+                start: ev.startDate,
+                end: ev.endDate
+              }))
+            );
+          }
+
           if (
             cellDate.getFullYear() === today.getFullYear() &&
             cellDate.getMonth() === today.getMonth() &&
@@ -128,7 +149,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tooltip.id = 'calendar-tooltip';
       tooltip.style.position = 'absolute';
       tooltip.style.padding = '6px 10px';
-      tooltip.style.background = 'rgba(0,0,0,0.8)';
+      tooltip.style.background = 'rgba(0,0,0,0.85)';
       tooltip.style.color = '#fff';
       tooltip.style.borderRadius = '4px';
       tooltip.style.fontSize = '0.8rem';
@@ -138,9 +159,15 @@ document.addEventListener('DOMContentLoaded', () => {
       document.body.appendChild(tooltip);
     }
 
-    table.querySelectorAll('td[data-title]').forEach(cell => {
+    table.querySelectorAll('td[data-events]').forEach(cell => {
       cell.addEventListener('mouseover', (e) => {
-        tooltip.innerHTML = `<strong>${cell.dataset.title}</strong><br>${window.formatDateRange ? window.formatDateRange(cell.dataset.start, cell.dataset.end, activeLang) : cell.dataset.start + " → " + cell.dataset.end}`;
+        const list = JSON.parse(cell.dataset.events);
+        tooltip.innerHTML = list.map(ev => {
+          const range = window.formatDateRange
+            ? window.formatDateRange(ev.start, ev.end, activeLang)
+            : `${ev.start} → ${ev.end}`;
+          return `<div><strong>${ev.title}</strong><br>${range}</div>`;
+        }).join('<hr style="border:none;border-top:1px solid rgba(255,255,255,0.2);margin:4px 0;">');
         tooltip.style.display = 'block';
         tooltip.style.left = (e.pageX + 10) + 'px';
         tooltip.style.top = (e.pageY + 10) + 'px';
@@ -149,9 +176,7 @@ document.addEventListener('DOMContentLoaded', () => {
         tooltip.style.left = (e.pageX + 10) + 'px';
         tooltip.style.top = (e.pageY + 10) + 'px';
       });
-      cell.addEventListener('mouseout', () => {
-        tooltip.style.display = 'none';
-      });
+      cell.addEventListener('mouseout', hideTooltip);
     });
 
     document.getElementById('prev-month').addEventListener('click', () => {
@@ -164,6 +189,12 @@ document.addEventListener('DOMContentLoaded', () => {
       if (currentMonth > 11) { currentMonth = 0; currentYear++; }
       renderCalendar();
     });
+    document.getElementById('today-btn').addEventListener('click', () => {
+      const t = new Date();
+      currentYear = t.getFullYear();
+      currentMonth = t.getMonth();
+      renderCalendar();
+    });
   }
 
   document.addEventListener('langChanged', (e) => {
@@ -172,5 +203,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   window.addEventListener('resize', renderCalendar);
+  window.addEventListener('scroll', hideTooltip);
   loadEvents();
 });
