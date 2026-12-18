@@ -1,0 +1,32 @@
+[
+  {
+    "id": "unesco-2025",
+    "date": "2025-03-26",
+    "category": { "es": "Internacional", "en": "International" },
+    "title": {
+      "es": "Patrimonio Cultural Inmaterial: Reconocimiento internacional al trabajo con perros de utilidad",
+      "en": "Intangible Cultural Heritage: International recognition for working dog sports"
+    },
+    "summary": {
+      "es": "La UNESCO incluyó oficialmente a los perros de utilidad en su lista de Patrimonio Cultural Inmaterial, destacando la cooperación humano-perro y las prácticas de entrenamiento respetuosas.",
+      "en": "UNESCO officially included utility dog work on its Intangible Cultural Heritage list, highlighting human-dog cooperation and respectful training practices."
+    },
+    "source": "Gebrauchshundewesen Oficial",
+    "link": "https://www.gebrauchshundewesen.de/"
+  },
+  {
+    "id": "youngstars-2025",
+    "date": "2025-07-01",
+    "category": { "es": "Internacional", "en": "International" },
+    "title": {
+      "es": "IGP Youngstars Camp 2025: Más de 250 jóvenes en Gaimersheim",
+      "en": "IGP Youngstars Camp 2025: Over 250 young handlers in Gaimersheim"
+    },
+    "summary": {
+      "es": "Más de 250 jóvenes competidores de distintas nacionalidades se reunieron en Gaimersheim para entrenar y fomentar el vínculo perro-guía.",
+      "en": "Over 250 young competitors from different countries gathered in Gaimersheim to train and strengthen the dog-handler bond."
+    },
+    "source": "Youngstars Camp Oficial",
+    "link": "https://www.example.com/youngstars2025"
+  }
+]

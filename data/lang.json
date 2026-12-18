@@ -7,7 +7,8 @@
       "events": "Eventos",
       "results": "Resultados",
       "resources": "Recursos",
-      "suggestions": "Sugerencias"
+      "suggestions": "Sugerencias",
+      "news": "Noticias"
     },
     "home": {
       "title": "IGP News Argentina",
@@ -81,6 +82,11 @@
       "rulesSummaryTitle": "Resumen de cambios IGP 2025/2026 (Español)",
       "rulesSummaryDesc": "Presentación de cambios del reglamento publicada por RSCE.",
       "viewPdf": "Ver PDF"
+    },
+    "news": {
+      "title": "Últimas noticias del mundo IGP",
+      "source": "Fuente:",
+      "empty": "No hay noticias cargadas todavía."
     }
   },
   "en": {
@@ -91,7 +97,8 @@
       "events": "Events",
       "results": "Results",
       "resources": "Resources",
-      "suggestions": "Suggestions"
+      "suggestions": "Suggestions",
+      "news": "News"
     },
     "home": {
       "title": "IGP News Argentina",
@@ -165,6 +172,11 @@
       "rulesSummaryTitle": "IGP 2025/2026 Rule Changes Summary (Spanish)",
       "rulesSummaryDesc": "Presentation summarizing the rule changes published by RSCE.",
       "viewPdf": "View PDF"
+    },
+    "news": {
+      "title": "Latest IGP News",
+      "source": "Source:",
+      "empty": "No news posted yet."
     }
   }
 }
