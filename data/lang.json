@@ -87,6 +87,22 @@
       "title": "Últimas noticias del mundo IGP",
       "source": "Fuente:",
       "empty": "No hay noticias cargadas todavía."
+    },
+    "suggestions": {
+      "title": "Sugerencias y contacto",
+      "subtitle": "¿Tenés una fecha, resultado o mejora para IGP News? Mandanos tu mensaje.",
+      "name": "Nombre",
+      "email": "Email (opcional)",
+      "type": "Tipo de mensaje",
+      "types": {
+        "event": "Nueva fecha / evento",
+        "result": "Resultado",
+        "correction": "Corrección",
+        "other": "Otro"
+      },
+      "message": "Mensaje",
+      "send": "Enviar",
+      "note": "Antes de activar el envío, reemplazá YOUR_FORM_ID por tu endpoint de Formspree."
     }
   },
   "en": {
@@ -177,6 +193,22 @@
       "title": "Latest IGP News",
       "source": "Source:",
       "empty": "No news posted yet."
+    },
+    "suggestions": {
+      "title": "Suggestions & contact",
+      "subtitle": "Have a date, result, or improvement for IGP News? Send us a message.",
+      "name": "Name",
+      "email": "Email (optional)",
+      "type": "Message type",
+      "types": {
+        "event": "New date / event",
+        "result": "Result",
+        "correction": "Correction",
+        "other": "Other"
+      },
+      "message": "Message",
+      "send": "Send",
+      "note": "Before going live, replace YOUR_FORM_ID with your Formspree endpoint."
     }
   }
 }
