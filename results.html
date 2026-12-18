@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados - IGP News Argentina</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <a href="index.html" class="logo-link"><img class="logo-img" src="images/logo.png" alt="IGP News Logo"></a>
+            <div class="logo-text">IGP News - Argentina</div>
+        </div>
+        <nav>
+            <a href="index.html" data-i18n="nav.home">Inicio</a>
+            <a href="about.html" data-i18n="nav.about">¿Qué es IGP?</a>
+            <a href="leagues.html" data-i18n="nav.leagues">Ligas</a>
+            <a href="events.html" data-i18n="nav.events">Eventos</a>
+            <a href="results.html" class="active" data-i18n="nav.results">Resultados</a>
+            <a href="resources.html" data-i18n="nav.resources">Recursos</a>
+            <div class="language-switcher">
+                <a href="#" data-set-lang="es">ES</a> | <a href="#" data-set-lang="en">EN</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="content">
+            <h2 data-i18n="results.title">Resultados y Campeones</h2>
+            <div class="event-list" id="results-container"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p data-i18n="footer.copy">© 2026 IGP News</p>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/results.js"></script>
+</body>
+</html>

@@ -11,19 +11,18 @@
     <!-- HEADER / NAV -->
     <header>
         <div class="header-top">
-            <img class="logo-img" src="images/logo.png" alt="IGP News Logo">
+            <a href="index.html" class="logo-link"><img class="logo-img" src="images/logo.png" alt="IGP News Logo"></a>
             <div class="logo-text">IGP News - Argentina</div>
         </div>
-        <nav>
-            <a href="index.html">Inicio</a>
-            <a href="about.html">¿Qué es IGP?</a>
-            <a href="leagues.html">Ligas</a>
-            <a href="events.html">Eventos</a>
-            <a href="news.html">Noticias</a>
-            <a href="profiles.html">Perfiles</a>
-            <a href="resources.html">Recursos</a>
+                <nav>
+            <a href="index.html" data-i18n="nav.home">Inicio</a>
+            <a href="about.html" data-i18n="nav.about">¿Qué es IGP?</a>
+            <a href="leagues.html" data-i18n="nav.leagues">Ligas</a>
+            <a href="events.html" data-i18n="nav.events">Eventos</a>
+            <a href="results.html" data-i18n="nav.results">Resultados</a>
+            <a href="resources.html" data-i18n="nav.resources">Recursos</a>
             <div class="language-switcher">
-                <a href="leagues.html">ES</a> | <a href="leagues-en.html">EN</a>
+                <a href="#" data-set-lang="es">ES</a> | <a href="#" data-set-lang="en">EN</a>
             </div>
         </nav>
     </header>
@@ -98,5 +97,6 @@
         <p>© 2025 IGP News</p>
     </footer>
 
+    <script src="js/i18n.js"></script>
 </body>
 </html>

@@ -3,98 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Próximos Eventos - IGP News Argentina</title>
+    <title>Eventos - IGP News Argentina</title>
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
 
     <header>
         <div class="header-top">
-            <img class="logo-img" src="images/logo.png" alt="IGP News Logo">
+            <a href="index.html" class="logo-link"><img class="logo-img" src="images/logo.png" alt="IGP News Logo"></a>
             <div class="logo-text">IGP News - Argentina</div>
         </div>
         <nav>
-            <a href="index.html">Inicio</a>
-            <a href="about.html">¿Qué es IGP?</a>
-            <a href="leagues.html">Ligas</a>
-            <a href="events.html">Eventos</a>
-            <a href="news.html">Noticias</a>
-            <a href="profiles.html">Perfiles</a>
-            <a href="resources.html">Recursos</a>
+            <a href="index.html" data-i18n="nav.home">Inicio</a>
+            <a href="about.html" data-i18n="nav.about">¿Qué es IGP?</a>
+            <a href="leagues.html" data-i18n="nav.leagues">Ligas</a>
+            <a href="events.html" class="active" data-i18n="nav.events">Eventos</a>
+            <a href="results.html" data-i18n="nav.results">Resultados</a>
+            <a href="resources.html" data-i18n="nav.resources">Recursos</a>
             <div class="language-switcher">
-                <a href="events.html">ES</a> | <a href="events-en.html">EN</a>
+                <a href="#" data-set-lang="es">ES</a> | <a href="#" data-set-lang="en">EN</a>
             </div>
         </nav>
     </header>
 
     <div class="container">
         <div class="content">
-            <h2>Próximos eventos de IGP</h2>
-            <p>Mantente al día con los eventos más importantes del deporte IGP.</p>
+            <h2 data-i18n="events.title">Próximos eventos de IGP</h2>
+            <p data-i18n="events.subtitle">Mantente al día con los eventos más importantes del deporte IGP.</p>
 
             <div class="calendar-container" id="calendar-container"></div>
 
             <hr>
 
-            <h3>Detalles de los eventos</h3>
+            <h3 data-i18n="events.detailsTitle">Detalles de los eventos</h3>
 
-            <!-- NUEVO LAYOUT: tarjetas limpias con icono a la derecha del título -->
-            <div class="event-list">
-
-                <!-- Internacional -->
-                <div class="event-card international">
-                    <div class="event-header">
-                        <h4 class="event-title">Campeonato Mundial FCI/IGP 2025</h4>
-                        <span class="event-icon">🌍</span>
-                    </div>
-                    <div class="event-details">
-                        <p><strong>Fecha:</strong> Del 15 al 21 de septiembre de 2025</p>
-                        <p><strong>Lugar:</strong> Vitoria-Gasteiz, España</p>
-                    </div>
-                </div>
-
-                <!-- Nacional -->
-                <div class="event-card national">
-                    <div class="event-header">
-                        <h4 class="event-title">POA - Eventos Regionales</h4>
-                        <span class="event-icon">🇦🇷</span>
-                    </div>
-                    <div class="event-details">
-                        <p><strong>Fecha:</strong> 28 y 29 de septiembre de 2025</p>
-                        <p><strong>Lugar:</strong> General Roca, Río Negro, Argentina</p>
-                    </div>
-                </div>
-
-                <!-- Nacional -->
-                <div class="event-card national">
-                    <div class="event-header">
-                        <h4 class="event-title">RSV Global Latinoamérica - Aniversario</h4>
-                        <span class="event-icon">🇦🇷</span>
-                    </div>
-                    <div class="event-details">
-                        <p><strong>Fecha:</strong> 28 y 29 de septiembre de 2025</p>
-                        <p><strong>Lugar:</strong> Rosario, Santa Fe, Argentina</p>
-                    </div>
-                </div>
-
-                <!-- Internacional -->
-                <div class="event-card international">
-                    <div class="event-header">
-                        <h4 class="event-title">Campeonato Mundial RSV2000 2025</h4>
-                        <span class="event-icon">🌍</span>
-                    </div>
-                    <div class="event-details">
-                        <p><strong>Fecha:</strong> Del 3 al 5 de octubre de 2025</p>
-                        <p><strong>Lugar:</strong> Korbach, Alemania</p>
-                    </div>
-                </div>
-
+            <div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0;">
+                <label>
+                    <span data-i18n="events.filterLeague">Liga</span>:
+                    <select id="filter-league">
+                        <option value="all" data-i18n="events.all">Todos</option>
+                    </select>
+                </label>
+                <label>
+                    <span data-i18n="events.filterType">Tipo</span>:
+                    <select id="filter-type">
+                        <option value="all" data-i18n="events.all">Todos</option>
+                        <option value="international" data-i18n="events.international">Internacional</option>
+                        <option value="national" data-i18n="events.national">Nacional</option>
+                    </select>
+                </label>
             </div>
-            <!-- /event-list -->
 
+            <div class="event-list" id="event-list"></div>
         </div>
     </div>
 
+    <footer>
+        <div class="container">
+            <p data-i18n="footer.copy">© 2026 IGP News</p>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
     <script src="js/calendar.js"></script>
+    <script src="js/events.js"></script>
 </body>
 </html>

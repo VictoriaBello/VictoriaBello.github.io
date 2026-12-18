@@ -1,0 +1,13 @@
+[
+  {
+    "id": "ejemplo-perro-1",
+    "name": "Nombre del Perro",
+    "breed": "Pastor Alemán",
+    "kennel": "Criadero",
+    "sire": "Padre",
+    "dam": "Madre",
+    "titles": ["IGP3"],
+    "workingDogUrl": "",
+    "photo": ""
+  }
+]

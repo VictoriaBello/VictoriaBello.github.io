@@ -1,0 +1,72 @@
+{
+  "es": {
+    "nav": {
+      "home": "Inicio",
+      "about": "¿Qué es IGP?",
+      "leagues": "Ligas",
+      "events": "Eventos",
+      "results": "Resultados",
+      "resources": "Recursos",
+      "suggestions": "Sugerencias"
+    },
+    "home": {
+      "title": "IGP News Argentina",
+      "subtitle": "Todo sobre el deporte canino IGP: eventos, resultados y más.",
+      "upcomingEvents": "Próximos Eventos"
+    },
+    "events": {
+      "title": "Próximos eventos de IGP",
+      "subtitle": "Mantente al día con los eventos más importantes del deporte IGP.",
+      "detailsTitle": "Detalles de los eventos",
+      "date": "Fecha",
+      "location": "Lugar",
+      "international": "Internacional",
+      "national": "Nacional",
+      "all": "Todos",
+      "filterLeague": "Liga",
+      "filterType": "Tipo"
+    },
+    "results": {
+      "title": "Resultados y Campeones",
+      "dogsTitle": "Perros Campeones / Pedigree"
+    },
+    "footer": {
+      "copy": "© 2026 IGP News"
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "about": "What is IGP?",
+      "leagues": "Leagues",
+      "events": "Events",
+      "results": "Results",
+      "resources": "Resources",
+      "suggestions": "Suggestions"
+    },
+    "home": {
+      "title": "IGP News Argentina",
+      "subtitle": "All about the IGP canine sport: events, results, and more.",
+      "upcomingEvents": "Upcoming Events"
+    },
+    "events": {
+      "title": "Upcoming IGP Events",
+      "subtitle": "Stay up to date with the most important IGP sport events.",
+      "detailsTitle": "Event Details",
+      "date": "Date",
+      "location": "Location",
+      "international": "International",
+      "national": "National",
+      "all": "All",
+      "filterLeague": "League",
+      "filterType": "Type"
+    },
+    "results": {
+      "title": "Results & Champions",
+      "dogsTitle": "Champion Dogs / Pedigree"
+    },
+    "footer": {
+      "copy": "© 2026 IGP News"
+    }
+  }
+}
