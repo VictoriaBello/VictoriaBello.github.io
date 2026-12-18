@@ -7,18 +7,18 @@
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
-
     <header>
         <div class="header-top">
             <a href="index.html" class="logo-link"><img class="logo-img" src="images/logo.png" alt="IGP News Logo"></a>
             <div class="logo-text">IGP News - Argentina</div>
         </div>
-                <nav>
+        <nav>
             <a href="index.html" data-i18n="nav.home">Inicio</a>
             <a href="about.html" data-i18n="nav.about">¿Qué es IGP?</a>
             <a href="leagues.html" data-i18n="nav.leagues">Ligas</a>
             <a href="events.html" data-i18n="nav.events">Eventos</a>
             <a href="results.html" data-i18n="nav.results">Resultados</a>
+            <a href="news.html" class="active" data-i18n="nav.news">Noticias</a>
             <a href="resources.html" data-i18n="nav.resources">Recursos</a>
             <div class="language-switcher">
                 <a href="#" data-set-lang="es">ES</a> | <a href="#" data-set-lang="en">EN</a>
@@ -28,38 +28,18 @@
 
     <main class="container">
         <div class="content">
-            <h2>📰 Últimas noticias del mundo IGP</h2>
-
-            <!-- Noticia 1 -->
-            <article class="news-item">
-                <div class="news-meta">
-                    <span class="news-category">Internacional</span>
-                    <span class="news-date">Julio 2025</span>
-                </div>
-                <h3>🐶 IGP Youngstars Camp 2025: Más de 250 jóvenes celebran el deporte canino en Gaimersheim</h3>
-                <p>Más de 250 jóvenes competidores de distintas nacionalidades se reunieron en Gaimersheim para participar en el <strong>IGP Youngstars Camp 2025</strong>. Los entrenamientos, juegos y demostraciones fomentaron el espíritu deportivo y el vínculo entre perro y guía.</p>
-                <p class="news-source"><strong>Fuente:</strong> <a href="https://www.example.com/youngstars2025" target="_blank">Youngstars Camp Oficial</a></p>
-            </article>
-
-            <!-- Noticia 2 -->
-            <article class="news-item">
-                <div class="news-meta">
-                    <span class="news-category">Internacional</span>
-                    <span class="news-date">26 de marzo de 2025</span>
-                </div>
-                <h3>🌐 Patrimonio Cultural Inmaterial: Reconocimiento internacional al trabajo con perros de utilidad</h3>
-                <p>La <strong>UNESCO</strong> incluyó oficialmente a los perros de utilidad en su lista de Patrimonio Cultural Inmaterial. Este reconocimiento destaca la importancia de la relación y cooperación específica entre humanos y perros a lo largo de generaciones, así como la preservación de prácticas de entrenamiento y convivencia correctas y respetuosas.</p>
-                <p class="news-source"><strong>Fuente:</strong> <a href="https://www.gebrauchshundewesen.de/" target="_blank">Gebrauchshundewesen Oficial</a></p>
-            </article>
-
-            <!-- Más noticias se pueden añadir siguiendo el mismo formato -->
+            <h2 data-i18n="news.title">Últimas noticias del mundo IGP</h2>
+            <div id="news-list"></div>
         </div>
     </main>
 
     <footer>
-        <p>&copy; 2025 IGP News. Todos los derechos reservados.</p>
+        <div class="container">
+            <p data-i18n="footer.copy">© 2026 IGP News</p>
+        </div>
     </footer>
 
     <script src="js/i18n.js"></script>
+    <script src="js/news.js"></script>
 </body>
 </html>
