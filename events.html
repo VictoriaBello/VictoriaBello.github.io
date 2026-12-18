@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eventos - IGP News Argentina</title>
+    <title>Próximas fechas - IGP News Argentina</title>
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
@@ -17,7 +17,7 @@
             <a href="index.html" data-i18n="nav.home">Inicio</a>
             <a href="about.html" data-i18n="nav.about">¿Qué es IGP?</a>
             <a href="leagues.html" data-i18n="nav.leagues">Ligas</a>
-            <a href="events.html" class="active" data-i18n="nav.events">Eventos</a>
+            <a href="events.html" class="active" data-i18n="nav.events">Próximas fechas</a>
             <a href="results.html" data-i18n="nav.results">Resultados</a>
             <a href="news.html" data-i18n="nav.news">Noticias</a>
             <a href="resources.html" data-i18n="nav.resources">Recursos</a>
@@ -40,6 +40,15 @@
 
             <div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0;">
                 <label>
+                    <span data-i18n="events.filterPeriod">Cuándo</span>:
+                    <select id="filter-period">
+                        <option value="upcoming" data-i18n="events.upcoming">Próximos</option>
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>
+                        <option value="all" data-i18n="events.all">Todos</option>
+                    </select>
+                </label>
+                <label>
                     <span data-i18n="events.filterLeague">Liga</span>:
                     <select id="filter-league">
                         <option value="all" data-i18n="events.all">Todos</option>
@@ -56,6 +65,11 @@
             </div>
 
             <div class="event-list" id="event-list"></div>
+
+            <details id="past-events-wrapper" style="margin-top:2rem;display:none;">
+                <summary style="cursor:pointer;font-weight:bold;font-size:1.05rem;margin-bottom:1rem;" id="past-events-summary">Eventos pasados</summary>
+                <div class="event-list" id="past-event-list"></div>
+            </details>
         </div>
     </div>
 

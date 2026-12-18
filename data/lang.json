@@ -4,7 +4,7 @@
       "home": "Inicio",
       "about": "¿Qué es IGP?",
       "leagues": "Ligas",
-      "events": "Eventos",
+      "events": "Próximas fechas",
       "results": "Resultados",
       "resources": "Recursos",
       "suggestions": "Sugerencias",
@@ -25,7 +25,11 @@
       "national": "Nacional",
       "all": "Todos",
       "filterLeague": "Liga",
-      "filterType": "Tipo"
+      "filterType": "Tipo",
+      "filterPeriod": "Cuándo",
+      "upcoming": "Próximos",
+      "pastTitle": "Eventos pasados",
+      "emptyUpcoming": "No hay próximos eventos para este filtro."
     },
     "results": {
       "title": "Resultados y Campeones",
@@ -94,7 +98,7 @@
       "home": "Home",
       "about": "What is IGP?",
       "leagues": "Leagues",
-      "events": "Events",
+      "events": "Upcoming",
       "results": "Results",
       "resources": "Resources",
       "suggestions": "Suggestions",
@@ -115,7 +119,11 @@
       "national": "National",
       "all": "All",
       "filterLeague": "League",
-      "filterType": "Type"
+      "filterType": "Type",
+      "filterPeriod": "When",
+      "upcoming": "Upcoming",
+      "pastTitle": "Past events",
+      "emptyUpcoming": "No upcoming events for this filter."
     },
     "results": {
       "title": "Results & Champions",
