@@ -1,0 +1,73 @@
+[
+  {
+    "id": "fci-igp-2026",
+    "league": "FCI",
+    "year": 2026,
+    "date": "2026-09-07 / 2026-09-13",
+    "location": { "es": "Tychy, Polonia", "en": "Tychy, Poland" },
+    "title": { "es": "34° FCI IGP World Championship 2026", "en": "34th FCI IGP World Championship 2026" },
+    "source": "FCI",
+    "link": "https://www.fci.be/es/",
+    "podium": [
+      { "place": 1, "handler": "Jan Böhm", "country": "CZ", "dog": "C'RAPPER King Regent", "breed": "Malinois", "a": 97, "b": 93, "c": 98, "total": 288, "rating": "V" },
+      { "place": 2, "handler": "Iñigo Sierra Gala", "country": "ES", "dog": "LEVI v.d. Mecklenburger Rüpeln", "breed": "Malinois", "a": 95, "b": 92, "c": 97, "total": 284, "rating": "SG" },
+      { "place": 3, "handler": "Bert Aerts", "country": "BE", "dog": "TAYBO Van de Berlex-Hoeve", "breed": "Malinois", "a": 94, "b": 90, "c": 99, "total": 283, "rating": "SG" }
+    ]
+  },
+  {
+    "id": "wusv-2026",
+    "league": "WUSV",
+    "year": 2026,
+    "date": "2026-10-07 / 2026-10-11",
+    "location": { "es": "Nova Gorica / Vipolže, Eslovenia", "en": "Nova Gorica / Vipolže, Slovenia" },
+    "title": { "es": "WUSV World Championship IP 2026", "en": "WUSV World Championship IP 2026" },
+    "source": "WUSV",
+    "link": "https://www.wusv.org/en/",
+    "podium": [
+      { "place": 1, "handler": "Martin Pejša", "country": "CZ", "dog": "GRIM Golperand", "breed": "Pastor Alemán", "a": 95, "b": 92, "c": 95, "total": 282, "rating": "SG" },
+      { "place": 2, "handler": "Angelo Taddei", "country": "IT", "dog": "Imzedrift's QONAN", "breed": "Pastor Alemán", "a": 96, "b": 93, "c": 88, "total": 277, "rating": "SG" },
+      { "place": 3, "handler": "Giuseppe Spinello", "country": "IT", "dog": "CHARLY vom Hause Meraner", "breed": "Pastor Alemán", "a": 90, "b": 91, "c": 94, "total": 275, "rating": "SG" }
+    ]
+  },
+  {
+    "id": "fmbb-2026",
+    "league": "FMBB",
+    "year": 2026,
+    "date": "2026-05-11 / 2026-05-16",
+    "location": { "es": "Pecica, Rumania", "en": "Pecica, Romania" },
+    "title": { "es": "FMBB World Championship 2026 (IGP3)", "en": "FMBB World Championship 2026 (IGP3)" },
+    "source": "FMBB",
+    "link": "https://www.fmbb.be/",
+    "podium": [
+      { "place": 1, "handler": "Romy Meyer", "country": "DE", "dog": "Dylan Vom Puren Leben", "breed": "Malinois", "a": 98, "b": 95, "c": 97, "total": 290, "rating": "V" },
+      { "place": 2, "handler": "Tomáš Louda", "country": "CZ", "dog": "Alligator Clever Fox", "breed": "Malinois", "a": 98, "b": 97, "c": 90, "total": 285, "rating": "SG" },
+      { "place": 3, "handler": "Natalia Balabanov", "country": "BG", "dog": "Parendo Vinces Glinda Crook", "breed": "Malinois", "a": 91, "b": 97, "c": 95, "total": 283, "rating": "SG" }
+    ]
+  },
+  {
+    "id": "rsv2000-2026",
+    "league": "RSV2000",
+    "year": 2026,
+    "date": "2026-10-01 / 2026-10-04",
+    "location": { "es": "Straßberg, Alemania", "en": "Straßberg, Germany" },
+    "title": { "es": "RSV2000 World Championship 2026", "en": "RSV2000 World Championship 2026" },
+    "source": "RSV2000 / working-dog",
+    "link": "https://en.working-dog.com/results/2026-01--04-10-2026-I-RSV-WM-f%C3%BCr-Deutsche---und-Belgische-Sch%C3%A4ferhunde---SchH-3-21374050",
+    "note": { "es": "Faltan confirmar 2° y 3° puesto.", "en": "2nd and 3rd place pending confirmation." },
+    "podium": [
+      { "place": 1, "handler": "Véronique Morisod", "country": "FR", "dog": "Suprem de Solare's Venezuela", "breed": "Malinois", "a": null, "b": null, "c": null, "total": null, "rating": "" }
+    ]
+  },
+  {
+    "id": "poa-final-2026",
+    "league": "POA",
+    "year": 2026,
+    "date": "2026-08-30",
+    "location": { "es": "Argentina", "en": "Argentina" },
+    "title": { "es": "Final Campeonato Argentino de Adiestramiento POA 2026", "en": "POA Argentine Training Championship Final 2026" },
+    "source": "POA",
+    "link": "https://clubpoa.com.ar/resultados",
+    "note": { "es": "Cargar podio desde PDF oficial de POA.", "en": "Load podium from official POA PDF." },
+    "podium": []
+  }
+]

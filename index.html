@@ -8,102 +8,47 @@
 </head>
 <body>
 
-    <!-- HEADER / NAV -->
     <header>
         <div class="header-top">
-            <img class="logo-img" src="images/logo.png" alt="IGP News Logo">
+            <a href="index.html" class="logo-link"><img class="logo-img" src="images/logo.png" alt="IGP News Logo"></a>
             <div class="logo-text">IGP News - Argentina</div>
         </div>
         <nav>
-            <a href="index.html">Inicio</a>
-            <a href="about.html">¿Qué es IGP?</a>
-            <a href="leagues.html">Ligas</a>
-            <a href="events.html">Eventos</a>
-            <a href="news.html">Noticias</a>
-            <a href="profiles.html">Perfiles</a>
-            <a href="resources.html">Recursos</a>
+            <a href="index.html" class="active" data-i18n="nav.home">Inicio</a>
+            <a href="about.html" data-i18n="nav.about">¿Qué es IGP?</a>
+            <a href="leagues.html" data-i18n="nav.leagues">Ligas</a>
+            <a href="events.html" data-i18n="nav.events">Eventos</a>
+            <a href="results.html" data-i18n="nav.results">Resultados</a>
+            <a href="resources.html" data-i18n="nav.resources">Recursos</a>
             <div class="language-switcher">
-                <a href="index.html">ES</a> | <a href="index-en.html">EN</a>
+                <a href="#" data-set-lang="es">ES</a> | <a href="#" data-set-lang="en">EN</a>
             </div>
         </nav>
     </header>
 
-    <!-- HERO -->
     <section id="hero">
         <div class="hero-content container">
-            <h1>IGP News Argentina</h1>
-            <p>Todo sobre el deporte canino IGP: noticias, eventos y más.</p>
+            <h1 data-i18n="home.title">IGP News Argentina</h1>
+            <p data-i18n="home.subtitle">Todo sobre el deporte canino IGP: eventos, resultados y más.</p>
         </div>
     </section>
 
-    <!-- ÚLTIMAS NOTICIAS -->
-    <section id="latest-news">
-        <div class="container">
-            <h2>Últimas Noticias</h2>
-            <div class="news-items" id="news-container">
-                <!-- Noticias se cargarán desde news.html -->
-            </div>
-        </div>
-    </section>
-
-    <!-- PRÓXIMOS EVENTOS -->
     <section id="upcoming-events">
-        <div class="container">
-            <h2>Próximos Eventos</h2>
-
-            <!-- Calendario -->
+        <div class="container content">
+            <h2 data-i18n="home.upcomingEvents">Próximos Eventos</h2>
             <div class="calendar-container" id="calendar-container"></div>
-
-            <!-- Eventos dinámicos -->
-            <div id="events-container"></div>
-
+            <div class="event-list" id="event-list" data-limit="2"></div>
         </div>
     </section>
 
-
-    <!-- FOOTER -->
     <footer>
         <div class="container">
-            <p>Contacto | Redes Sociales | Sugerencias | ES/EN</p>
-            <p>© 2025 IGP News</p>
+            <p data-i18n="footer.copy">© 2026 IGP News</p>
         </div>
     </footer>
 
-    <!-- SCRIPTS -->
+    <script src="js/i18n.js"></script>
     <script src="js/calendar.js"></script>
-    <script>
-    document.addEventListener("DOMContentLoaded", async () => {
-        // ====================== Noticias ======================
-        const newsContainer = document.getElementById('news-container');
-        try {
-            const res = await fetch('news.html');
-            const text = await res.text();
-            const parser = new DOMParser();
-            const doc = parser.parseFromString(text, 'text/html');
-            const newsItems = doc.querySelectorAll('.news-item');
-            newsItems.forEach((item, index) => {
-                if(index < 2) newsContainer.appendChild(item.cloneNode(true));
-            });
-        } catch (err) {
-            console.error('Error cargando noticias:', err);
-        }
-
-        // ====================== Eventos ======================
-        const eventsContainer = document.getElementById('events-container');
-        try {
-            const res = await fetch('events.html');
-            const text = await res.text();
-            const parser = new DOMParser();
-            const doc = parser.parseFromString(text, 'text/html');
-            const eventItems = doc.querySelectorAll('.event-card');
-            eventItems.forEach((item, index) => {
-                if(index < 2) eventsContainer.appendChild(item.cloneNode(true));
-            });
-        } catch (err) {
-            console.error('Error cargando eventos:', err);
-        }
-    });
-    </script>
-
+    <script src="js/events.js"></script>
 </body>
 </html>
