@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugerencias - IGP News Argentina</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <a href="index.html" class="logo-link"><img class="logo-img" src="images/logo.png" alt="IGP News Logo"></a>
+            <div class="logo-text">IGP News - Argentina</div>
+        </div>
+        <nav>
+            <a href="index.html" data-i18n="nav.home">Inicio</a>
+            <a href="about.html" data-i18n="nav.about">¿Qué es IGP?</a>
+            <a href="leagues.html" data-i18n="nav.leagues">Ligas</a>
+            <a href="events.html" data-i18n="nav.events">Próximas fechas</a>
+            <a href="results.html" data-i18n="nav.results">Resultados</a>
+            <a href="news.html" data-i18n="nav.news">Noticias</a>
+            <a href="resources.html" data-i18n="nav.resources">Recursos</a>
+            <a href="suggestions.html" class="active" data-i18n="nav.suggestions">Sugerencias</a>
+            <div class="language-switcher">
+                <a href="#" data-set-lang="es">ES</a> | <a href="#" data-set-lang="en">EN</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="content">
+            <h2 data-i18n="suggestions.title">Sugerencias y contacto</h2>
+            <p data-i18n="suggestions.subtitle">¿Tenés una fecha, resultado o mejora para IGP News? Mandanos tu mensaje.</p>
+
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" style="display:flex;flex-direction:column;gap:1rem;max-width:600px;margin-top:1.5rem;">
+                <label style="display:flex;flex-direction:column;gap:0.25rem;">
+                    <span data-i18n="suggestions.name">Nombre</span>
+                    <input type="text" name="name" required style="padding:0.5rem;">
+                </label>
+
+                <label style="display:flex;flex-direction:column;gap:0.25rem;">
+                    <span data-i18n="suggestions.email">Email (opcional)</span>
+                    <input type="email" name="email" style="padding:0.5rem;">
+                </label>
+
+                <label style="display:flex;flex-direction:column;gap:0.25rem;">
+                    <span data-i18n="suggestions.type">Tipo de mensaje</span>
+                    <select name="type" style="padding:0.5rem;">
+                        <option value="event" data-i18n="suggestions.types.event">Nueva fecha / evento</option>
+                        <option value="result" data-i18n="suggestions.types.result">Resultado</option>
+                        <option value="correction" data-i18n="suggestions.types.correction">Corrección</option>
+                        <option value="other" data-i18n="suggestions.types.other">Otro</option>
+                    </select>
+                </label>
+
+                <label style="display:flex;flex-direction:column;gap:0.25rem;">
+                    <span data-i18n="suggestions.message">Mensaje</span>
+                    <textarea name="message" rows="5" required style="padding:0.5rem;"></textarea>
+                </label>
+
+                <button type="submit" style="padding:0.75rem 1.25rem;cursor:pointer;align-self:flex-start;" data-i18n="suggestions.send">Enviar</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p data-i18n="footer.copy">© 2026 IGP News</p>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+</body>
+</html>
