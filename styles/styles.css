@@ -510,3 +510,24 @@ footer {
     font-size: 0.85rem;  /* encabezados más pequeños */
   }
 }
+
+/* language-switcher header */
+header .header-top {
+  position: relative;
+}
+header .language-switcher {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+header .language-switcher a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0 2px;
+}
