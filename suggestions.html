@@ -70,5 +70,44 @@
     </footer>
 
     <script src="js/i18n.js"></script>
+    <script>
+      const form = document.querySelector('form[action*="formspree.io"]');
+      if (form) {
+        const status = document.createElement('p');
+        status.style.marginTop = '1rem';
+        status.style.fontWeight = 'bold';
+        form.appendChild(status);
+
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const lang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
+          const data = new FormData(form);
+          try {
+            const res = await fetch(form.action, {
+              method: form.method,
+              body: data,
+              headers: { 'Accept': 'application/json' }
+            });
+            if (res.ok) {
+              form.reset();
+              status.style.color = '#2e7d32';
+              status.textContent = lang === 'en'
+                ? 'Thanks! Your message was sent.'
+                : '¡Gracias! Tu mensaje fue enviado.';
+            } else {
+              status.style.color = '#d32f2f';
+              status.textContent = lang === 'en'
+                ? 'Oops! There was a problem sending your message.'
+                : 'Hubo un problema al enviar tu mensaje. Probá de nuevo.';
+            }
+          } catch (err) {
+            status.style.color = '#d32f2f';
+            status.textContent = lang === 'en'
+              ? 'Network error. Please try again.'
+              : 'Error de conexión. Probá de nuevo.';
+          }
+        });
+      }
+    </script>
 </body>
 </html>
