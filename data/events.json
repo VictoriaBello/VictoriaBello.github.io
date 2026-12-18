@@ -188,5 +188,100 @@
     },
     "source": "WUSV",
     "link": "https://www.wusv.org/en/"
+  },
+  {
+    "id": "poa-examen-2026-12",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "location": {
+      "es": "Argentina (sedes a confirmar)",
+      "en": "Argentina (venues TBA)"
+    },
+    "title": {
+      "es": "Examen POA (Diciembre 2026)",
+      "en": "POA Exam (December 2026)"
+    },
+    "source": "Perros en Acción / POA",
+    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027"
+  },
+  {
+    "id": "poa-examen-2027-01",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16",
+    "location": {
+      "es": "Argentina (sedes a confirmar)",
+      "en": "Argentina (venues TBA)"
+    },
+    "title": {
+      "es": "Examen POA (Enero 2027)",
+      "en": "POA Exam (January 2027)"
+    },
+    "source": "Perros en Acción / POA",
+    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027"
+  },
+  {
+    "id": "rsv-kca-2027-fecha-1",
+    "league": "RSV",
+    "country": "AR",
+    "type": "national",
+    "color": "#D4C5F9",
+    "startDate": "2027-05-15",
+    "endDate": "2027-05-16",
+    "location": {
+      "es": "Venado Tuerto, Santa Fe",
+      "en": "Venado Tuerto, Santa Fe"
+    },
+    "title": {
+      "es": "Campeonato Argentino de Adiestramiento RSV–KCA 2027 (Fecha 1)",
+      "en": "RSV–KCA Argentine Training Championship 2027 (Round 1)"
+    },
+    "source": "Kennel Club Argentino",
+    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/"
+  },
+  {
+    "id": "rsv-kca-2027-fecha-2",
+    "league": "RSV",
+    "country": "AR",
+    "type": "national",
+    "color": "#D4C5F9",
+    "startDate": "2027-07-16",
+    "endDate": "2027-07-17",
+    "location": {
+      "es": "Rosario, Santa Fe",
+      "en": "Rosario, Santa Fe"
+    },
+    "title": {
+      "es": "Campeonato Argentino de Adiestramiento RSV–KCA 2027 (Fecha 2)",
+      "en": "RSV–KCA Argentine Training Championship 2027 (Round 2)"
+    },
+    "source": "Kennel Club Argentino",
+    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/"
+  },
+  {
+    "id": "rsv-kca-2027-rastro",
+    "league": "RSV",
+    "country": "AR",
+    "type": "national",
+    "color": "#D4C5F9",
+    "startDate": "2027-08-15",
+    "endDate": "2027-08-15",
+    "location": {
+      "es": "San Nicolás, Buenos Aires",
+      "en": "San Nicolás, Buenos Aires"
+    },
+    "title": {
+      "es": "Campeonato Argentino RSV–KCA 2027 (Jornada de Rastro)",
+      "en": "RSV–KCA Argentine Championship 2027 (Tracking Day)"
+    },
+    "source": "Kennel Club Argentino",
+    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/"
   }
 ]
