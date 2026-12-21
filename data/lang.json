@@ -13,7 +13,13 @@
     "home": {
       "title": "IGP News Argentina",
       "subtitle": "Todo sobre el deporte canino IGP: eventos, resultados y más.",
-      "upcomingEvents": "Próximos Eventos"
+      "upcomingEvents": "Próximos Eventos",
+      "ctaEvents": "Ver próximos eventos",
+      "ctaResults": "Ver resultados",
+      "viewAllEvents": "Ver todos →",
+      "viewAllResults": "Ver todos →",
+      "viewAllNews": "Ver todas →",
+      "viewLeagues": "Ver detalle →"
     },
     "events": {
       "title": "Próximos eventos de IGP",
@@ -107,7 +113,13 @@
     "home": {
       "title": "IGP News Argentina",
       "subtitle": "All about the IGP canine sport: events, results, and more.",
-      "upcomingEvents": "Upcoming Events"
+      "upcomingEvents": "Upcoming Events",
+      "ctaEvents": "View upcoming events",
+      "ctaResults": "View results",
+      "viewAllEvents": "View all →",
+      "viewAllResults": "View all →",
+      "viewAllNews": "View all →",
+      "viewLeagues": "View details →"
     },
     "events": {
       "title": "Upcoming IGP Events",
