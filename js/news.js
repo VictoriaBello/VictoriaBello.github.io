@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   const list = document.getElementById('news-list');
   if (!list) return;
+  const limit = parseInt(list.dataset.limit || '0', 10);
 
   let items = [];
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
@@ -31,7 +32,8 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    list.innerHTML = items.map(n => `
+    const toRender = limit > 0 ? items.slice(0, limit) : items;
+    list.innerHTML = toRender.map(n => `
       <article class="news-item">
         <div class="news-meta">
           <span class="news-category">${n.category[lang] || n.category.es}</span>
