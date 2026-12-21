@@ -28,54 +28,61 @@
         </nav>
     </header>
 
-    <section id="hero">
-        <div class="hero-content container">
+    <section class="home-hero" id="hero">
+        <div class="container">
             <h1 data-i18n="home.title">IGP News Argentina</h1>
             <p data-i18n="home.subtitle">Todo sobre el deporte canino IGP: eventos, resultados y más.</p>
+            <div class="home-hero-actions">
+                <a href="events.html" class="btn-primary">Ver próximos eventos</a>
+                <a href="leagues.html" class="btn-secondary">Explorar ligas</a>
+            </div>
         </div>
     </section>
 
-    <section id="upcoming-events">
-        <div class="container content">
-            <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.5rem;">
+    <section class="home-section" id="upcoming-events">
+        <div class="container">
+            <div class="home-section-header">
                 <h2 data-i18n="home.upcomingEvents">Próximos Eventos</h2>
-                <a href="events.html" style="font-size:0.9rem;">Ver todos →</a>
+                <a href="events.html">Ver todos →</a>
             </div>
-            <div class="event-list" id="event-list" data-limit="4"></div>
+            <div class="event-list home-grid" id="event-list" data-limit="4"></div>
         </div>
     </section>
 
-    <section id="latest-results">
-        <div class="container content">
-            <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.5rem;">
+    <section class="home-section home-section-alt" id="latest-results">
+        <div class="container">
+            <div class="home-section-header">
                 <h2 data-i18n="home.latestResults">Últimos Resultados</h2>
-                <a href="results.html" style="font-size:0.9rem;">Ver todos →</a>
+                <a href="results.html">Ver todos →</a>
             </div>
-            <div class="event-list" id="home-results-container"></div>
+            <div class="event-list home-grid" id="home-results-container"></div>
         </div>
     </section>
 
-    <section id="latest-news">
-        <div class="container content">
-            <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.5rem;">
+    <section class="home-section" id="latest-news">
+        <div class="container">
+            <div class="home-section-header">
                 <h2 data-i18n="home.latestNews">Últimas Noticias</h2>
-                <a href="news.html" style="font-size:0.9rem;">Ver todas →</a>
+                <a href="news.html">Ver todas →</a>
             </div>
-            <div class="news-list" id="news-list" data-limit="3"></div>
+            <div class="news-list home-grid-3" id="news-list" data-limit="3"></div>
         </div>
     </section>
 
-    <section id="quick-leagues">
-        <div class="container content">
-            <h2 data-i18n="home.quickLeagues">Ligas</h2>
-            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.75rem;">
-                <a href="leagues.html#poa" class="filter-btn" style="text-decoration:none;">POA</a>
-                <a href="leagues.html#wusv" class="filter-btn" style="text-decoration:none;">WUSV</a>
-                <a href="leagues.html#fci" class="filter-btn" style="text-decoration:none;">FCI</a>
-                <a href="leagues.html#rsv2000" class="filter-btn" style="text-decoration:none;">RSV2000</a>
-                <a href="leagues.html#cbkc" class="filter-btn" style="text-decoration:none;">CBKC</a>
-                <a href="leagues.html#chilcoa" class="filter-btn" style="text-decoration:none;">Chilcoa</a>
-                <a href="leagues.html#coappa" class="filter-btn" style="text-decoration:none;">COAPPA</a>
+    <section class="home-section home-section-alt" id="quick-leagues">
+        <div class="container">
+            <div class="home-section-header">
+                <h2 data-i18n="home.quickLeagues">Ligas</h2>
+                <a href="leagues.html">Ver detalle →</a>
+            </div>
+            <div class="home-leagues-bar">
+                <a href="leagues.html#poa" class="league-pill">POA</a>
+                <a href="leagues.html#wusv" class="league-pill">WUSV</a>
+                <a href="leagues.html#fci" class="league-pill">FCI</a>
+                <a href="leagues.html#rsv2000" class="league-pill">RSV2000</a>
+                <a href="leagues.html#cbkc" class="league-pill">CBKC</a>
+                <a href="leagues.html#chilcoa" class="league-pill">Chilcoa</a>
+                <a href="leagues.html#coappa" class="league-pill">COAPPA</a>
             </div>
         </div>
     </section>
