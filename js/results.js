@@ -1,14 +1,30 @@
 document.addEventListener('DOMContentLoaded', () => {
   const container = document.getElementById('results-container');
+  const filterBtns = document.querySelectorAll('#results-filters .filter-btn');
   if (!container) return;
 
   let results = [];
+  let activeScope = 'all';
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
+
+  const labels = {
+    es: { all: 'Todos', national: 'Nacional', international: 'Internacional' },
+    en: { all: 'All', national: 'National', international: 'International' }
+  };
+
+  function updateFilterLabels() {
+    const lang = activeLang === 'en' ? 'en' : 'es';
+    filterBtns.forEach(btn => {
+      const scope = btn.dataset.scope;
+      if (labels[lang][scope]) btn.textContent = labels[lang][scope];
+    });
+  }
 
   async function loadResults() {
     try {
       const res = await fetch('data/results.json');
       results = await res.json();
+      updateFilterLabels();
       renderResults();
     } catch (err) {
       console.error('Error cargando results.json:', err);
@@ -19,9 +35,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const lang = activeLang === 'en' ? 'en' : 'es';
     container.innerHTML = '';
 
-    results.forEach(item => {
+    const filtered = activeScope === 'all'
+      ? results
+      : results.filter(item => item.scope === activeScope);
+
+    if (filtered.length === 0) {
+      container.innerHTML = `<p style="color:#777;">${lang === 'en' ? 'No results for this filter.' : 'No hay resultados para este filtro.'}</p>`;
+      return;
+    }
+
+    filtered.forEach(item => {
       const card = document.createElement('div');
-      card.className = 'event-card international';
+      const scopeClass = item.scope === 'national' ? 'national' : 'international';
+      card.className = `event-card ${scopeClass}`;
       const title = item.title[lang] || item.title.es;
       const loc = item.location[lang] || item.location.es;
       const note = item.note ? `<p style="font-size:0.85rem;color:#777;"><em>${item.note[lang] || item.note.es}</em></p>` : '';
@@ -70,8 +96,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeScope = btn.dataset.scope;
+      renderResults();
+    });
+  });
+
   document.addEventListener('langChanged', (e) => {
     activeLang = e.detail.lang;
+    updateFilterLabels();
     renderResults();
   });
 

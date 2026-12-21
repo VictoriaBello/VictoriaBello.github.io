@@ -30,6 +30,11 @@
     <div class="container">
         <div class="content">
             <h2 data-i18n="results.title">Resultados y Campeones</h2>
+            <div class="filters" id="results-filters" style="display:flex;gap:0.5rem;margin:1rem 0;">
+                <button class="filter-btn active" data-scope="all">Todos</button>
+                <button class="filter-btn" data-scope="national">Nacional</button>
+                <button class="filter-btn" data-scope="international">Internacional</button>
+            </div>
             <div class="event-list" id="results-container"></div>
         </div>
     </div>
