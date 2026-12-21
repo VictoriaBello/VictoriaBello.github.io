@@ -228,6 +228,30 @@
     "link": "https://www.rsv2000.de/"
   },
   {
+    "id": "wusv-jugend-2026",
+    "league": "WUSV",
+    "type": "international",
+    "startDate": "2026-06-19",
+    "endDate": "2026-06-21",
+    "title": {
+      "es": "WUSV Jugendmeisterschaft 2026",
+      "en": "WUSV Youth Championship 2026"
+    },
+    "location": {
+      "es": "Kaatsheuvel, Países Bajos",
+      "en": "Kaatsheuvel, The Netherlands"
+    },
+    "source": "WUSV",
+    "link": "https://www.wusv.org/veranstaltungen/wusv-jugendmeisterschaft",
+    "judges": {
+      "head": "Marinus Bastiaansen (B)",
+      "tracking": "Wolfgang Rook (D)",
+      "a": "Axel Haleby (RCH)",
+      "b": "Andreas Bender (D)",
+      "c": "Josef Vonarburg (CH)"
+    }
+  },
+  {
     "id": "poa-115-2026",
     "league": "POA",
     "country": "AR",
@@ -245,6 +269,25 @@
     },
     "source": "POA",
     "link": "https://clubpoa.com.ar/calendario"
+  },
+  {
+    "id": "cbkc-igp-2026",
+    "league": "CBKC",
+    "country": "BR",
+    "type": "international",
+    "color": "#FFE5B4",
+    "startDate": "2026-06-26",
+    "endDate": "2026-06-28",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "14° Campeonato Brasileiro de Adestramento IGP 2026 (CBKC)",
+      "en": "14th Brazilian IGP Training Championship 2026 (CBKC)"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=215"
   },
   {
     "id": "rsv2000-18-19-07-18-19-07-2026-i-helper-seminar-with-demis-rsvglobal-2026-07-19",
@@ -576,6 +619,25 @@
     ]
   },
   {
+    "id": "chilcoa-seminario-2027",
+    "league": "CHILCOA",
+    "country": "CL",
+    "type": "international",
+    "color": "#D4E6F1",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
+    "location": {
+      "es": "Chile",
+      "en": "Chile"
+    },
+    "title": {
+      "es": "Seminario de Adiestramiento CHILCOA 2027",
+      "en": "CHILCOA Training Seminar 2027"
+    },
+    "source": "CHILCOA / Oveman",
+    "link": "https://oveman.cl/2026/12/14/campeonato-coapa-de-adiestramiento-2027/"
+  },
+  {
     "id": "rsv2000-helper-2027",
     "league": "RSV2000",
     "country": "DE",
@@ -738,27 +800,22 @@
     }
   },
   {
-    "id": "wusv-jugend-2026",
-    "league": "WUSV",
+    "id": "coapa-adiestramiento-2027",
+    "league": "COAPA",
+    "country": "CL",
     "type": "international",
-    "startDate": "2026-06-19",
-    "endDate": "2026-06-21",
-    "title": {
-      "es": "WUSV Jugendmeisterschaft 2026",
-      "en": "WUSV Youth Championship 2026"
-    },
+    "color": "#E8DAEF",
+    "startDate": "2027-10-27",
+    "endDate": "2027-10-28",
     "location": {
-      "es": "Kaatsheuvel, Países Bajos",
-      "en": "Kaatsheuvel, The Netherlands"
+      "es": "Chile",
+      "en": "Chile"
     },
-    "source": "WUSV",
-    "link": "https://www.wusv.org/veranstaltungen/wusv-jugendmeisterschaft",
-    "judges": {
-      "head": "Marinus Bastiaansen (B)",
-      "tracking": "Wolfgang Rook (D)",
-      "a": "Axel Haleby (RCH)",
-      "b": "Andreas Bender (D)",
-      "c": "Josef Vonarburg (CH)"
-    }
+    "title": {
+      "es": "Campeonato COAPA de Adiestramiento 2027",
+      "en": "COAPA Training Championship 2027"
+    },
+    "source": "COAPA",
+    "link": "https://coapa.org/"
   }
 ]
