@@ -567,7 +567,13 @@
       "en": "POA Exam (January 2027)"
     },
     "source": "Perros en Acción / POA",
-    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027"
+    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027",
+    "judges": [
+      "Monte Grande — BH: Hab. Gonzalo Correa | Fig.: Ariel Novo | Sel.: Marcelo Tarantino | Apto: Daniel Gutiérrez",
+      "Millennium — BH: Hab. Juan M. Saltor | Fig.: Gustavo Domínguez | Sel.: Luis Casasola | Apto: Luis Casasola",
+      "La Plata — BH: Hab. Walter Mena | Fig.: Carlos Iloro | Sel.: Claudio Agustoni | Apto: Claudio Agustoni",
+      "Merlo (Aura Team) — BH: Juez Omar Vidable | Fig.: Eleazar de la Rosa | Sel.: Daniel Di Carlo | Apto: Mariano Queiroz"
+    ]
   },
   {
     "id": "rsv2000-helper-2027",
@@ -629,21 +635,26 @@
   {
     "id": "wusv-universal-2027",
     "league": "WUSV",
-    "country": "IT",
     "type": "international",
-    "color": "#FFDEB4",
     "startDate": "2027-05-04",
     "endDate": "2027-05-09",
-    "location": {
-      "es": "Italia",
-      "en": "Italy"
-    },
     "title": {
-      "es": "WUSV Universal & Youth Championship 2027",
-      "en": "WUSV Universal & Youth Championship 2027"
+      "es": "WUSV Weltmeisterschaft Universal, Agility & Jugend 2027",
+      "en": "WUSV World Championship Universal, Agility & Youth 2027"
+    },
+    "location": {
+      "es": "Codroipo (Udine), Italia",
+      "en": "Codroipo (Udine), Italy"
     },
     "source": "WUSV",
-    "link": "https://www.wusv.org/en/"
+    "link": "https://www.wusv.org/veranstaltungen/universalsiegerwettbewerb",
+    "judges": {
+      "head": "Toine Jonkers (NL)",
+      "tracking": "Hans Graf (CH)",
+      "a": "Johannes Eitler (A)",
+      "b": "Jens-Peter Flügge (D)",
+      "c": "Pedro Luis Gutiérrez Rebolledo (E)"
+    }
   },
   {
     "id": "rsv-kca-2027-fecha-1",
@@ -703,46 +714,51 @@
     "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/"
   },
   {
-    "id": "wusv-2027-tychy",
+    "id": "wusv-wm-ip-2027",
     "league": "WUSV",
-    "country": "PL",
     "type": "international",
-    "color": "#FFDEB4",
     "startDate": "2027-10-11",
     "endDate": "2027-10-17",
+    "title": {
+      "es": "WUSV Weltmeisterschaft IP 2027",
+      "en": "WUSV World Championship IP 2027"
+    },
     "location": {
       "es": "Tychy, Polonia",
       "en": "Tychy, Poland"
     },
-    "title": {
-      "es": "WUSV World Championship IP 2027",
-      "en": "WUSV World Championship IP 2027"
-    },
     "source": "WUSV",
-    "link": "https://www.wusv.org/en/"
-  },
-  {
-    "id": "wusv-wm-ip-2027",
-    "title": "WUSV Weltmeisterschaft IP 2027",
-    "date": "2027-10-11",
-    "end_date": "2027-10-17",
-    "country": "Polonia",
-    "city": "Tychy",
-    "organization": "WUSV / KON",
-    "discipline": "IGP",
-    "url": "https://www.wusv.org/veranstaltungen/weltmeisterschaft",
-    "status": "upcoming"
+    "link": "https://www.wusv.org/veranstaltungen/weltmeisterschaft",
+    "judges": {
+      "head": "Peter Mayerl (A)",
+      "tracking": "NN",
+      "a": "Donald Yelle (USA)",
+      "b": "Leonardo Roman (I)",
+      "c": "Jari Kokkonen (Fin)"
+    }
   },
   {
     "id": "wusv-jugend-2026",
-    "title": "WUSV Jugendmeisterschaft 2026",
-    "date": "2026-06-19",
-    "end_date": "2026-06-21",
-    "country": "Países Bajos",
-    "city": "Kaatsheuvel",
-    "organization": "WUSV",
-    "discipline": "IGP",
-    "url": "https://www.wusv.org/veranstaltungen/wusv-jugendmeisterschaft",
-    "status": "past"
+    "league": "WUSV",
+    "type": "international",
+    "startDate": "2026-06-19",
+    "endDate": "2026-06-21",
+    "title": {
+      "es": "WUSV Jugendmeisterschaft 2026",
+      "en": "WUSV Youth Championship 2026"
+    },
+    "location": {
+      "es": "Kaatsheuvel, Países Bajos",
+      "en": "Kaatsheuvel, The Netherlands"
+    },
+    "source": "WUSV",
+    "link": "https://www.wusv.org/veranstaltungen/wusv-jugendmeisterschaft",
+    "judges": {
+      "head": "Marinus Bastiaansen (B)",
+      "tracking": "Wolfgang Rook (D)",
+      "a": "Axel Haleby (RCH)",
+      "b": "Andreas Bender (D)",
+      "c": "Josef Vonarburg (CH)"
+    }
   }
 ]
