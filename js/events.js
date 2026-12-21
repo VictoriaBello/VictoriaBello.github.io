@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function populateLeagueFilter() {
-    const leagues = [...new Set(events.map(ev => ev.league))];
+    const leagues = [...new Set(events.map(ev => ev.league).filter(Boolean))];
     leagues.forEach(league => {
       const opt = document.createElement('option');
       opt.value = league;
@@ -55,9 +55,51 @@ document.addEventListener('DOMContentLoaded', () => {
     return null;
   }
 
+  function formatGCalDate(dateStr, addDays = 0) {
+    const d = new Date(dateStr + 'T00:00:00');
+    if (addDays) d.setDate(d.getDate() + addDays);
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return `${y}${m}${day}`;
+  }
+
+  function buildGCalUrl(ev, title, loc) {
+    const start = formatGCalDate(ev.startDate, 0);
+    const end = formatGCalDate(ev.endDate || ev.startDate, 1);
+    const params = new URLSearchParams({
+      action: 'TEMPLATE',
+      text: title,
+      dates: `${start}/${end}`,
+      location: loc,
+      details: ev.link ? `${ev.league} — ${ev.link}` : (ev.league || '')
+    });
+    return `https://calendar.google.com/calendar/render?${params.toString()}`;
+  }
+
+  function buildJudgesHtml(ev, lang) {
+    if (!ev.judges) return '';
+    const label = lang === 'en' ? 'Judges' : 'Jueces';
+    if (typeof ev.judges === 'string') {
+      return `<p><strong>${label}:</strong> ${ev.judges}</p>`;
+    }
+    if (Array.isArray(ev.judges)) {
+      return `<p><strong>${label}:</strong> ${ev.judges.join(', ')}</p>`;
+    }
+    const parts = [];
+    if (ev.judges.head) parts.push(`${lang === 'en' ? 'Head' : 'Principal'}: ${ev.judges.head}`);
+    if (ev.judges.tracking) parts.push(`${lang === 'en' ? 'Tracking' : 'Rastro'}: ${ev.judges.tracking}`);
+    if (ev.judges.a) parts.push(`A: ${ev.judges.a}`);
+    if (ev.judges.b) parts.push(`B: ${ev.judges.b}`);
+    if (ev.judges.c) parts.push(`C: ${ev.judges.c}`);
+    if (parts.length === 0) return '';
+    return `<p style="font-size:0.9rem;"><strong>${label}:</strong> ${parts.join(' · ')}</p>`;
+  }
+
   function buildCard(ev, lang, showBadge) {
     const dateLabel = lang === 'en' ? 'Date' : 'Fecha';
     const locLabel = lang === 'en' ? 'Location' : 'Lugar';
+    const gcalLabel = lang === 'en' ? 'Add to Google Calendar' : 'Agregar a Google Calendar';
     const icon = ev.type === 'international' ? '🌍' : '🇦🇷';
     const title = ev.title[lang] || ev.title.es;
     const loc = ev.location[lang] || ev.location.es;
@@ -65,6 +107,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const badgeHtml = badge
       ? `<span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75rem;font-weight:bold;background:${badge.bg};color:${badge.color};margin-left:8px;">${badge.text}</span>`
       : '';
+    const judgesHtml = buildJudgesHtml(ev, lang);
+    const gcalUrl = buildGCalUrl(ev, title, loc);
 
     const card = document.createElement('div');
     card.className = `event-card ${ev.type}`;
@@ -76,7 +120,11 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="event-details">
         <p><strong>${dateLabel}:</strong> ${window.formatDateRange ? window.formatDateRange(ev.startDate, ev.endDate, lang) : ev.startDate + ' → ' + ev.endDate}</p>
         <p><strong>${locLabel}:</strong> ${loc}</p>
-        ${ev.link ? `<p><a href="${ev.link}" target="_blank" rel="noopener">${ev.source || ev.league}</a></p>` : ''}
+        ${judgesHtml}
+        <p style="display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:0.5rem;">
+          ${ev.link ? `<a href="${ev.link}" target="_blank" rel="noopener">${ev.source || ev.league}</a>` : ''}
+          <a href="${gcalUrl}" target="_blank" rel="noopener" style="font-size:0.85rem;">📅 ${gcalLabel}</a>
+        </p>
       </div>
     `;
     return card;
