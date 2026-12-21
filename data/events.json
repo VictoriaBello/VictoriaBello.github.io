@@ -720,5 +720,29 @@
     },
     "source": "WUSV",
     "link": "https://www.wusv.org/en/"
+  },
+  {
+    "id": "wusv-wm-ip-2027",
+    "title": "WUSV Weltmeisterschaft IP 2027",
+    "date": "2027-10-11",
+    "end_date": "2027-10-17",
+    "country": "Polonia",
+    "city": "Tychy",
+    "organization": "WUSV / KON",
+    "discipline": "IGP",
+    "url": "https://www.wusv.org/veranstaltungen/weltmeisterschaft",
+    "status": "upcoming"
+  },
+  {
+    "id": "wusv-jugend-2026",
+    "title": "WUSV Jugendmeisterschaft 2026",
+    "date": "2026-06-19",
+    "end_date": "2026-06-21",
+    "country": "Países Bajos",
+    "city": "Kaatsheuvel",
+    "organization": "WUSV",
+    "discipline": "IGP",
+    "url": "https://www.wusv.org/veranstaltungen/wusv-jugendmeisterschaft",
+    "status": "past"
   }
 ]
