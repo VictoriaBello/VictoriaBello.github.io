@@ -1,8 +1,245 @@
 [
   {
+    "id": "poa-news-395",
+    "date": "2026-08-31",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Resultados Final Campeonato Arg. de Adiestramiento 2026",
+      "en": "Resultados Final Campeonato Arg. de Adiestramiento 2026"
+    },
+    "summary": {
+      "es": "28, 29 y 30 de Agosto 2026 - Buenos Aires",
+      "en": "28, 29 y 30 de Agosto 2026 - Buenos Aires"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/resultados-final-campeonato-arg-de-adiestramiento-2026"
+  },
+  {
+    "id": "poa-news-371",
+    "date": "2026-04-22",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Programa Sieger Argentino de Adiestramiento 2026",
+      "en": "Programa Sieger Argentino de Adiestramiento 2026"
+    },
+    "summary": {
+      "es": "MONTE GRANDE - 8, 9 y 10 de MAYO -\r\nFECHA CLASIFICATORIA PARA WUSV",
+      "en": "MONTE GRANDE - 8, 9 y 10 de MAYO -\r\nFECHA CLASIFICATORIA PARA WUSV"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/programa-sieger-argentino-de-adiestramiento-2026"
+  },
+  {
+    "id": "poa-news-364",
+    "date": "2026-03-16",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Reprogramación Sieger ADIESTRAMIENTO",
+      "en": "Reprogramación Sieger ADIESTRAMIENTO"
+    },
+    "summary": {
+      "es": "Reprogramación Sieger ADIESTRAMIENTO",
+      "en": "Reprogramación Sieger ADIESTRAMIENTO"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/reprogramacin-sieger-adiestramiento"
+  },
+  {
+    "id": "poa-news-359",
+    "date": "2026-02-24",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Sieger Argentino 2026 - PROGRAMA",
+      "en": "Sieger Argentino 2026 - PROGRAMA"
+    },
+    "summary": {
+      "es": "17 al 19 de Abril 2026\r\nPredio Namuncurá - Don Bosco",
+      "en": "17 al 19 de Abril 2026\r\nPredio Namuncurá - Don Bosco"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/sieger-argentino-2026--programa"
+  },
+  {
+    "id": "poa-news-357",
+    "date": "2026-01-28",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Comunicado a socios 28-01-26",
+      "en": "Comunicado a socios 28-01-26"
+    },
+    "summary": {
+      "es": "Ejemplares de adiestramiento y cría.",
+      "en": "Ejemplares de adiestramiento y cría."
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/comunicado-a-socios-280126"
+  },
+  {
+    "id": "poa-news-337",
+    "date": "2025-10-01",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Nuevos Habilitados BH y BH Plus",
+      "en": "Nuevos Habilitados BH y BH Plus"
+    },
+    "summary": {
+      "es": "01-10-2025",
+      "en": "01-10-2025"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/nuevos-habilitados-bh-y-bh-plus"
+  },
+  {
+    "id": "poa-news-331",
+    "date": "2025-08-25",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Resultados Finales del Campeonato Argentino de Adiestramiento",
+      "en": "Resultados Finales del Campeonato Argentino de Adiestramiento"
+    },
+    "summary": {
+      "es": "Año 2025",
+      "en": "Año 2025"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/resultados-finales-del-campeonato-argentino-de-adiestramiento"
+  },
+  {
+    "id": "poa-news-317",
+    "date": "2025-07-27",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Resultados 3ra. Fecha Campeonato Arg. 2025",
+      "en": "Resultados 3ra. Fecha Campeonato Arg. 2025"
+    },
+    "summary": {
+      "es": "Campeonato Argentino de Adiestramiento\r\nSanta Fe",
+      "en": "Campeonato Argentino de Adiestramiento\r\nSanta Fe"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/resultados-3ra-fecha-campeonato-arg-2025"
+  },
+  {
+    "id": "youngstars-2025",
+    "date": "2025-07-01",
+    "category": {
+      "es": "Internacional",
+      "en": "International"
+    },
+    "title": {
+      "es": "IGP Youngstars Camp 2025: Más de 250 jóvenes en Gaimersheim",
+      "en": "IGP Youngstars Camp 2025: Over 250 young handlers in Gaimersheim"
+    },
+    "summary": {
+      "es": "Más de 250 jóvenes competidores de distintas nacionalidades se reunieron en Gaimersheim para entrenar y fomentar el vínculo perro-guía.",
+      "en": "Over 250 young competitors from different countries gathered in Gaimersheim to train and strengthen the dog-handler bond."
+    },
+    "source": "Youngstars Camp Oficial",
+    "link": "https://www.example.com/youngstars2025"
+  },
+  {
+    "id": "poa-news-299",
+    "date": "2025-05-13",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Informes estadísticos Sieger 2025",
+      "en": "Informes estadísticos Sieger 2025"
+    },
+    "summary": {
+      "es": "Informes estadísticos del Sieger Argentino 2025",
+      "en": "Informes estadísticos del Sieger Argentino 2025"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/informes-estadsticos-sieger-2025"
+  },
+  {
+    "id": "poa-news-294",
+    "date": "2025-04-25",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Escuela de Adiestramiento",
+      "en": "Escuela de Adiestramiento"
+    },
+    "summary": {
+      "es": "¡Transforma la Obediencia de Tu Perro! Escuela de Adiestramiento POA",
+      "en": "¡Transforma la Obediencia de Tu Perro! Escuela de Adiestramiento POA"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/escuela-de-adiestramiento"
+  },
+  {
+    "id": "poa-news-288",
+    "date": "2025-04-09",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Canal YOUTUBE de POA oficial",
+      "en": "Canal YOUTUBE de POA oficial"
+    },
+    "summary": {
+      "es": "Preparte para disfrutar del Sieger Argentino 2025",
+      "en": "Preparte para disfrutar del Sieger Argentino 2025"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/canal-youtube-de-poa-oficial"
+  },
+  {
+    "id": "poa-news-292",
+    "date": "2025-04-05",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
+    "title": {
+      "es": "Resultados Sieger Argentino 2025",
+      "en": "Resultados Sieger Argentino 2025"
+    },
+    "summary": {
+      "es": "del 10 al 13 de Abril 2025",
+      "en": "del 10 al 13 de Abril 2025"
+    },
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/resultados-sieger-argentino-2025"
+  },
+  {
     "id": "unesco-2025",
     "date": "2025-03-26",
-    "category": { "es": "Internacional", "en": "International" },
+    "category": {
+      "es": "Internacional",
+      "en": "International"
+    },
     "title": {
       "es": "Patrimonio Cultural Inmaterial: Reconocimiento internacional al trabajo con perros de utilidad",
       "en": "Intangible Cultural Heritage: International recognition for working dog sports"
@@ -15,18 +252,21 @@
     "link": "https://www.gebrauchshundewesen.de/"
   },
   {
-    "id": "youngstars-2025",
-    "date": "2025-07-01",
-    "category": { "es": "Internacional", "en": "International" },
+    "id": "poa-news-279",
+    "date": "2025-02-25",
+    "category": {
+      "es": "Nacional",
+      "en": "National"
+    },
     "title": {
-      "es": "IGP Youngstars Camp 2025: Más de 250 jóvenes en Gaimersheim",
-      "en": "IGP Youngstars Camp 2025: Over 250 young handlers in Gaimersheim"
+      "es": "Sieger Argentino 2025",
+      "en": "Sieger Argentino 2025"
     },
     "summary": {
-      "es": "Más de 250 jóvenes competidores de distintas nacionalidades se reunieron en Gaimersheim para entrenar y fomentar el vínculo perro-guía.",
-      "en": "Over 250 young competitors from different countries gathered in Gaimersheim to train and strengthen the dog-handler bond."
+      "es": "10 al 13 de Abril - Predio Namuncurá",
+      "en": "10 al 13 de Abril - Predio Namuncurá"
     },
-    "source": "Youngstars Camp Oficial",
-    "link": "https://www.example.com/youngstars2025"
+    "source": "Club POA",
+    "link": "https://clubpoa.com.ar/ultimas-noticias/sieger-argentino-2025"
   }
 ]
