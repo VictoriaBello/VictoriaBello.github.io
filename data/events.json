@@ -1,5 +1,157 @@
 [
   {
+    "id": "rsv2000-webinar-with-albert-spreu-rsvglobal-sorunda-seminar-breeding-2026-02-25",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-02-25",
+    "endDate": "2026-02-25",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "Webinar with Albert Spreu - RSVglobal Sorunda Seminar breeding and genetic",
+      "en": "Webinar with Albert Spreu - RSVglobal Sorunda Seminar breeding and genetic"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-gara-di-lavoro-schh-rsvglobal-brescia-via-mantova-n-46-25017-2026-03-29",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-03-29",
+    "endDate": "2026-03-29",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "Gara di lavoro SchH RSVglobal Brescia / Via Mantova n.46, 25017 Gebrauchshundesport Lonato del Garda",
+      "en": "Gara di lavoro SchH RSVglobal Brescia / Via Mantova n.46, 25017 Gebrauchshundesport Lonato del Garda"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-24-25-04-24-25-04-2026-i-1-pfalz-cup-rsv2000-ludwigshafen-e--2026-04-25",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-04-25",
+    "endDate": "2026-04-25",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "24. - 25.04. 24.-25.04.2026 I 1. Pfalz Cup RSV2000 Ludwigshafen e.V. / In den Mondioring Neugärten 9, 67071 Ludwigshafen am Rhein",
+      "en": "24. - 25.04. 24.-25.04.2026 I 1. Pfalz Cup RSV2000 Ludwigshafen e.V. / In den Mondioring Neugärten 9, 67071 Ludwigshafen am Rhein"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-1-pfalz-cup-rsv2000-ludwigshafen-e-v-in-den-mondioring-neug--2026-04-26",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-04-26",
+    "endDate": "2026-04-26",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "1. Pfalz Cup RSV2000 Ludwigshafen e.V. / In den Mondioring Neugärten 9, 67071 Ludwigshafen am Rhein",
+      "en": "1. Pfalz Cup RSV2000 Ludwigshafen e.V. / In den Mondioring Neugärten 9, 67071 Ludwigshafen am Rhein"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-gemeinsames-essen-zur-rsv2000-lugau-vereinsaktivit-ten-rsv20-2026-05-01",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-05-01",
+    "endDate": "2026-05-01",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "Gemeinsames Essen zur RSV2000 Lugau Vereinsaktivitäten RSV2000 Deutschen Meisterschaft 2026",
+      "en": "Gemeinsames Essen zur RSV2000 Lugau Vereinsaktivitäten RSV2000 Deutschen Meisterschaft 2026"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-01-03-05-01-03-05-2026-rsv-deutsche-meisterschaft-sch-ferhun-2026-05-03",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-05-03",
+    "endDate": "2026-05-03",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "01. - 03.05. 01.-03.05.2026 RSV Deutsche Meisterschaft Schäferhundverein RSV2000 e.V / Gebrauchshundesport Sallauminer Str. 73, 09385 Lugau",
+      "en": "01. - 03.05. 01.-03.05.2026 RSV Deutsche Meisterschaft Schäferhundverein RSV2000 e.V / Gebrauchshundesport Sallauminer Str. 73, 09385 Lugau"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "poa-112-2026",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-05-08",
+    "endDate": "2026-05-10",
+    "location": {
+      "es": "Argentina",
+      "en": "Argentina"
+    },
+    "title": {
+      "es": "SIEGER ARGENTINO DE ADIESTRAMIENTO.",
+      "en": "SIEGER ARGENTINO DE ADIESTRAMIENTO."
+    },
+    "source": "POA",
+    "link": "https://clubpoa.com.ar/calendario"
+  },
+  {
+    "id": "poa-113-2026",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-05-08",
+    "endDate": "2026-05-10",
+    "location": {
+      "es": "Argentina",
+      "en": "Argentina"
+    },
+    "title": {
+      "es": "SIEGER ARGENTINO DE ADIESTRAMIENTO (Preselectivo WUSV)",
+      "en": "SIEGER ARGENTINO DE ADIESTRAMIENTO (Preselectivo WUSV)"
+    },
+    "source": "POA",
+    "link": "https://clubpoa.com.ar/calendario"
+  },
+  {
     "id": "fmbb-2026",
     "league": "FMBB",
     "country": "RO",
@@ -17,6 +169,158 @@
     },
     "source": "FMBB",
     "link": "https://www.fmbb.be/"
+  },
+  {
+    "id": "rsv2000-schh-event-rsvglobal-rsvglobal-herrljunga-hybergsvallen-1-ge-2026-05-24",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-05-24",
+    "endDate": "2026-05-24",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "SchH Event RSVglobal RSVglobal Herrljunga / Hybergsvallen 1, Gebrauchshundesport Herrljunga. Hudene, 52492 Herrljunga",
+      "en": "SchH Event RSVglobal RSVglobal Herrljunga / Hybergsvallen 1, Gebrauchshundesport Herrljunga. Hudene, 52492 Herrljunga"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "poa-114-2026",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-05-29",
+    "endDate": "2026-05-31",
+    "location": {
+      "es": "Argentina",
+      "en": "Argentina"
+    },
+    "title": {
+      "es": "Campeonato Arg. de Adiestramiento - LITORAL",
+      "en": "Campeonato Arg. de Adiestramiento - LITORAL"
+    },
+    "source": "POA",
+    "link": "https://clubpoa.com.ar/calendario"
+  },
+  {
+    "id": "rsv2000-09-15-06-09-15-06-2026-i-workshop-and-schutzhund-rsvglobal-g-2026-06-15",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-06-15",
+    "endDate": "2026-06-15",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "09. - 15.06. 09.-15.06.2026 I Workshop and schutzhund Rsvglobal Guayaquil Ecuador / Autopista, Vereinsaktivitäten Vincent Solare En Ecuador 010101 Cuenca",
+      "en": "09. - 15.06. 09.-15.06.2026 I Workshop and schutzhund Rsvglobal Guayaquil Ecuador / Autopista, Vereinsaktivitäten Vincent Solare En Ecuador 010101 Cuenca"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "poa-115-2026",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-06-26",
+    "endDate": "2026-06-28",
+    "location": {
+      "es": "Argentina",
+      "en": "Argentina"
+    },
+    "title": {
+      "es": "Campeonato Arg. de Adiestramiento - CORDOBA",
+      "en": "Campeonato Arg. de Adiestramiento - CORDOBA"
+    },
+    "source": "POA",
+    "link": "https://clubpoa.com.ar/calendario"
+  },
+  {
+    "id": "rsv2000-18-19-07-18-19-07-2026-i-helper-seminar-with-demis-rsvglobal-2026-07-19",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-07-19",
+    "endDate": "2026-07-19",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "18. - 19.07. 18.+19.07.2026 I Helper seminar with Demis RSVglobal Sorunda / 45, 27571 Ledåsa Seminar Benedetti in Sweden - RSVglobal Sorunda",
+      "en": "18. - 19.07. 18.+19.07.2026 I Helper seminar with Demis RSVglobal Sorunda / 45, 27571 Ledåsa Seminar Benedetti in Sweden - RSVglobal Sorunda"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "poa-116-2026",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-07-24",
+    "endDate": "2026-07-26",
+    "location": {
+      "es": "Argentina",
+      "en": "Argentina"
+    },
+    "title": {
+      "es": "Campeonato Arg. de Adiestramiento. MENDOZA",
+      "en": "Campeonato Arg. de Adiestramiento. MENDOZA"
+    },
+    "source": "POA",
+    "link": "https://clubpoa.com.ar/calendario"
+  },
+  {
+    "id": "rsv2000-15-16-08-15-16-08-2026-talentsichtung-125-r-rsvglobal-danmar-2026-08-16",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-08-16",
+    "endDate": "2026-08-16",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "15. - 16.08. 15-16.08.2026 Talentsichtung 125 år RSVglobal Danmark / Sømosevej 46, 4293 Zuchtzulassung fødselsdag Dianalund",
+      "en": "15. - 16.08. 15-16.08.2026 Talentsichtung 125 år RSVglobal Danmark / Sømosevej 46, 4293 Zuchtzulassung fødselsdag Dianalund"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-schh-event-rsvglobal-rsvglobal-herrljunga-k-lleryd-gebrauchs-2026-08-22",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-08-22",
+    "endDate": "2026-08-22",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "SchH-Event RSVglobal RSVglobal Herrljunga / Källeryd Gebrauchshundesport Herrljunga Mossbacken 2, 52493 Herrljunga",
+      "en": "SchH-Event RSVglobal RSVglobal Herrljunga / Källeryd Gebrauchshundesport Herrljunga Mossbacken 2, 52493 Herrljunga"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
   },
   {
     "id": "poa-final-2026",
@@ -76,6 +380,25 @@
     "link": "https://www.rsvglobal.live/"
   },
   {
+    "id": "rsv2000-01-04-10-01-04-10-2026-i-rsv-wm-f-r-deutsche-rsv2000-am-spor-2026-10-04",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-10-04",
+    "endDate": "2026-10-04",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "01. - 04.10. 01.-04.10.2026 I RSV WM für Deutsche - RSV2000 / Am Sportplatz, 72479 Straßberg Gebrauchshundesport und Belgische Schäferhunde",
+      "en": "01. - 04.10. 01.-04.10.2026 I RSV WM für Deutsche - RSV2000 / Am Sportplatz, 72479 Straßberg Gebrauchshundesport und Belgische Schäferhunde"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
     "id": "wusv-2026",
     "league": "WUSV",
     "country": "SI",
@@ -93,6 +416,158 @@
     },
     "source": "WUSV",
     "link": "https://www.wusv.org/en/"
+  },
+  {
+    "id": "rsv2000-vereinsmeisterschaft-im-rsv2000-og-lugau-erzg-hohensteiner-g-2026-10-24",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-10-24",
+    "endDate": "2026-10-24",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "Vereinsmeisterschaft im RSV2000 OG Lugau/Erzg. / Hohensteiner Gebrauchshundesport RSV2000 Lugau Str. 97, 09385 Lugau/Erzg.",
+      "en": "Vereinsmeisterschaft im RSV2000 OG Lugau/Erzg. / Hohensteiner Gebrauchshundesport RSV2000 Lugau Str. 97, 09385 Lugau/Erzg."
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-herbstpr-fung-rsv2000-weende-wasserplatz-34346-gebrauchshund-2026-10-24",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-10-24",
+    "endDate": "2026-10-24",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "Herbstprüfung RSV2000 Weende / Wasserplatz, 34346 Gebrauchshundesport Vereinsmeisterschaft RSv2000 Hann.Münden Weende-Hann.Münden",
+      "en": "Herbstprüfung RSV2000 Weende / Wasserplatz, 34346 Gebrauchshundesport Vereinsmeisterschaft RSv2000 Hann.Münden Weende-Hann.Münden"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-30-01-11-30-10-26-01-11-2026-copa-internacional-de-rsvglobal-2026-11-01",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-01",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "30. - 01.11. 30.10.26-01.11.2026 \"Copa internacional de RSVglobal Buenos Aires y Kennel club Gebrauchshundesport america\", final del campeonato argentino Argentina / Estadio Jose Hernandes, 00000 Ciuddad de Jesus Maria, Provincia de Cordoba, Argentina",
+      "en": "30. - 01.11. 30.10.26-01.11.2026 \"Copa internacional de RSVglobal Buenos Aires y Kennel club Gebrauchshundesport america\", final del campeonato argentino Argentina / Estadio Jose Hernandes, 00000 Ciuddad de Jesus Maria, Provincia de Cordoba, Argentina"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-21-11-22-11-2026-herbstpr-fung-und-rsv2000-bennebek-bellevue-2026-11-22",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-11-22",
+    "endDate": "2026-11-22",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "21.11/22.11.2026 | Herbstprüfung und RSV2000 Bennebek / Bellevue 1, 24848 Gebrauchshundesport Vereinsmeisterschaft 2026 | RSV2000 Klein Bennebek Bennebek",
+      "en": "21.11/22.11.2026 | Herbstprüfung und RSV2000 Bennebek / Bellevue 1, 24848 Gebrauchshundesport Vereinsmeisterschaft 2026 | RSV2000 Klein Bennebek Bennebek"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-25-29-11-25-29-11-2026-i-adventpokal-gala-des-igp-dmc-leichl-2026-11-29",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-11-29",
+    "endDate": "2026-11-29",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "25. - 29.11. 25.-29.11.2026 I Adventpokal | Gala des IGP DMC Leichlingen e.V. / Zechenring 56, 41836 Gebrauchshundesport Sports-Hückelhoven Hückelhoven",
+      "en": "25. - 29.11. 25.-29.11.2026 I Adventpokal | Gala des IGP DMC Leichlingen e.V. / Zechenring 56, 41836 Gebrauchshundesport Sports-Hückelhoven Hückelhoven"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-12-13-12-2026-i-cacit-quest-rsvglobal-rsvglobal-france-ambes-2026-12-13",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-13",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "12.+13.12.2026 I CACIT Quest - RSVglobal RSVglobal France/ Ambes sport canins / Gebrauchshundesport France-Ambes Stade Football Ambes Gironde, 33810 Ambes",
+      "en": "12.+13.12.2026 I CACIT Quest - RSVglobal RSVglobal France/ Ambes sport canins / Gebrauchshundesport France-Ambes Stade Football Ambes Gironde, 33810 Ambes"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "poa-examen-2026-12",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "location": {
+      "es": "Argentina (sedes a confirmar)",
+      "en": "Argentina (venues TBA)"
+    },
+    "title": {
+      "es": "Examen POA (Diciembre 2026)",
+      "en": "POA Exam (December 2026)"
+    },
+    "source": "Perros en Acción / POA",
+    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027"
+  },
+  {
+    "id": "poa-examen-2027-01",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16",
+    "location": {
+      "es": "Argentina (sedes a confirmar)",
+      "en": "Argentina (venues TBA)"
+    },
+    "title": {
+      "es": "Examen POA (Enero 2027)",
+      "en": "POA Exam (January 2027)"
+    },
+    "source": "Perros en Acción / POA",
+    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027"
   },
   {
     "id": "rsv2000-helper-2027",
@@ -171,63 +646,6 @@
     "link": "https://www.wusv.org/en/"
   },
   {
-    "id": "wusv-2027-tychy",
-    "league": "WUSV",
-    "country": "PL",
-    "type": "international",
-    "color": "#FFDEB4",
-    "startDate": "2027-10-11",
-    "endDate": "2027-10-17",
-    "location": {
-      "es": "Tychy, Polonia",
-      "en": "Tychy, Poland"
-    },
-    "title": {
-      "es": "WUSV World Championship IP 2027",
-      "en": "WUSV World Championship IP 2027"
-    },
-    "source": "WUSV",
-    "link": "https://www.wusv.org/en/"
-  },
-  {
-    "id": "poa-examen-2026-12",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "location": {
-      "es": "Argentina (sedes a confirmar)",
-      "en": "Argentina (venues TBA)"
-    },
-    "title": {
-      "es": "Examen POA (Diciembre 2026)",
-      "en": "POA Exam (December 2026)"
-    },
-    "source": "Perros en Acción / POA",
-    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027"
-  },
-  {
-    "id": "poa-examen-2027-01",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2027-01-16",
-    "endDate": "2027-01-16",
-    "location": {
-      "es": "Argentina (sedes a confirmar)",
-      "en": "Argentina (venues TBA)"
-    },
-    "title": {
-      "es": "Examen POA (Enero 2027)",
-      "en": "POA Exam (January 2027)"
-    },
-    "source": "Perros en Acción / POA",
-    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027"
-  },
-  {
     "id": "rsv-kca-2027-fecha-1",
     "league": "RSV",
     "country": "AR",
@@ -283,5 +701,24 @@
     },
     "source": "Kennel Club Argentino",
     "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/"
+  },
+  {
+    "id": "wusv-2027-tychy",
+    "league": "WUSV",
+    "country": "PL",
+    "type": "international",
+    "color": "#FFDEB4",
+    "startDate": "2027-10-11",
+    "endDate": "2027-10-17",
+    "location": {
+      "es": "Tychy, Polonia",
+      "en": "Tychy, Poland"
+    },
+    "title": {
+      "es": "WUSV World Championship IP 2027",
+      "en": "WUSV World Championship IP 2027"
+    },
+    "source": "WUSV",
+    "link": "https://www.wusv.org/en/"
   }
 ]
