@@ -177,11 +177,11 @@
       "es": "RSV2000 World Championship 2026",
       "en": "RSV2000 World Championship 2026"
     },
-    "source": "RSV2000 / working-dog",
-    "link": "https://en.working-dog.com/results/2026-01--04-10-2026-I-RSV-WM-f%C3%BCr-Deutsche---und-Belgische-Sch%C3%A4ferhunde---SchH-3-21374050",
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/interview-mit-der-siegerin-der-rsv-wm-2026/",
     "note": {
-      "es": "Faltan confirmar 2° y 3° puesto.",
-      "en": "2nd and 3rd place pending confirmation."
+      "es": "1° puesto confirmado (primer Malinois campeón mundial RSV). Fuente oficial RSV2000 sin tabla pública de 2° y 3° puesto.",
+      "en": "1st place confirmed (first Malinois RSV World Champion). Official RSV2000 source without public 2nd/3rd place table."
     },
     "podium": [
       {
@@ -203,10 +203,10 @@
     "id": "poa-final-2026",
     "league": "POA",
     "year": 2026,
-    "date": "2026-08-30",
+    "date": "2026-08-28 / 2026-08-30",
     "location": {
-      "es": "Argentina",
-      "en": "Argentina"
+      "es": "Buenos Aires, Argentina",
+      "en": "Buenos Aires, Argentina"
     },
     "title": {
       "es": "Final Campeonato Argentino de Adiestramiento POA 2026",
@@ -215,10 +215,47 @@
     "source": "POA",
     "link": "https://clubpoa.com.ar/resultados",
     "note": {
-      "es": "Cargar podio desde PDF oficial de POA.",
-      "en": "Load podium from official POA PDF."
+      "es": "Campeón Argentino anual: Luis Jara (Uran Von Haus Jaragon). Subcampeón: Fernando Laita (Logan Von Laita).",
+      "en": "Annual Argentine Champion: Luis Jara (Uran Von Haus Jaragon). Runner-up: Fernando Laita (Logan Von Laita)."
     },
-    "podium": [],
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Mariano Bartolomé",
+        "country": "AR",
+        "dog": "Ivano Von Virginia",
+        "breed": "German Shepherd",
+        "a": 89,
+        "b": 92,
+        "c": 92,
+        "total": 273,
+        "rating": "MB"
+      },
+      {
+        "place": 2,
+        "handler": "Luis Jara",
+        "country": "AR",
+        "dog": "Uran Von Haus Jaragon",
+        "breed": "German Shepherd",
+        "a": 83,
+        "b": 90,
+        "c": 98,
+        "total": 271,
+        "rating": "MB"
+      },
+      {
+        "place": 3,
+        "handler": "Fernando Laita",
+        "country": "AR",
+        "dog": "Logan Von Laita",
+        "breed": "German Shepherd",
+        "a": 88,
+        "b": 94,
+        "c": 87,
+        "total": 269,
+        "rating": "B"
+      }
+    ],
     "scope": "national"
   }
 ]
