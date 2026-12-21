@@ -1,4 +1,4 @@
-name: Update event judges
+name: Update IGP data daily
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  update-judges:
+  update-data:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,17 +21,17 @@ jobs:
       - name: Install dependencies
         run: pip install requests beautifulsoup4
 
-      - name: Run scraper
-        run: python scripts/update_judges.py
+      - name: Run unified scraper
+        run: python scripts/update_all.py
 
       - name: Commit changes if any
         run: |
-          if git diff --quiet data/events.json; then
+          if git diff --quiet data/events.json data/news.json; then
             echo "Sin cambios para commitear."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events.json
-          git commit -m "chore: update event judges"
+          git add data/events.json data/news.json
+          git commit -m "chore: daily scraper update"
           git push
