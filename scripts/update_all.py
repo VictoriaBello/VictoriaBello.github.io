@@ -132,10 +132,19 @@ def update_cbkc_events(events: list[dict]) -> bool:
             continue
         try:
             text = fetch_text(ev["link"])
-            judges = parse_generic_judges(text)
-            if merge_judges(ev, judges):
+            m = re.search(r"Ju[ií]zes:\s*(.+?)\s*(?:Figurantes:|Inscri[cç][õo]es|Valores|Prazo)", text, re.I)
+            if not m:
+                print(f"[CBKC CHECK] {ev['id']}: sin bloque Juízes.")
+                continue
+            raw = m.group(1).strip(" .;")
+            if "," in raw or ";" in raw:
+                names = [n.strip(" .;") for n in re.split(r"[,;]", raw) if n.strip(" .;")]
+            else:
+                names = [raw]
+            if names and ev.get("judges") != names:
+                ev["judges"] = names
                 changed = True
-                print(f"[CBKC JUDGES UPDATED] {ev['id']}: {ev.get('judges')}")
+                print(f"[CBKC JUDGES UPDATED] {ev['id']}: {names}")
         except Exception as exc:
             print(f"[ERR CBKC] {ev['id']}: {exc}")
     return changed
