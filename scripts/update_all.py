@@ -353,7 +353,8 @@ def _discover_caniva_rsv_urls() -> list[str]:
         with sync_playwright() as p:
             browser = p.chromium.launch()
             page = browser.new_page()
-            page.goto(CANIVA_RSV_SEARCH_URL, wait_until="networkidle", timeout=30000)
+            page.goto(CANIVA_RSV_SEARCH_URL, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_selector("a[href*=\"/event/\"]", timeout=30000)
             hrefs = {
                 a.get_attribute("href")
                 for a in page.locator("a[href*=\"/event/\"]").all()
