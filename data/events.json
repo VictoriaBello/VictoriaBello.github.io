@@ -407,25 +407,6 @@
     "link": "https://www.fci.be/es/"
   },
   {
-    "id": "rsv2000-2026",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#F5CBA7",
-    "startDate": "2026-10-01",
-    "endDate": "2026-10-04",
-    "location": {
-      "es": "Straßberg, Alemania",
-      "en": "Straßberg, Germany"
-    },
-    "title": {
-      "es": "RSV2000 World Championship 2026",
-      "en": "RSV2000 World Championship 2026"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsvglobal.live/"
-  },
-  {
     "id": "rsv2000-01-04-10-01-04-10-2026-i-rsv-wm-f-r-deutsche-rsv2000-am-spor-2026-10-04",
     "league": "RSV2000",
     "country": "DE",
