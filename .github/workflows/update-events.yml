@@ -35,15 +35,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet data/events.json data/news.json data/facebook_posts.json; then
+          if git diff --quiet data/events.json data/news.json data/facebook_posts.json && [ ! -f data/facebook_posts.json ]; then
             echo "Sin cambios para commitear."
             exit 0
           fi
-          BRANCH="chore/daily-scraper-update"
+          BRANCH="chore/daily-scraper-$(date +%Y%m%d-%H%M%S)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B "$BRANCH"
+          git checkout -b "$BRANCH"
           git add data/events.json data/news.json data/facebook_posts.json
-          git commit -m "chore: daily scraper update"
-          git push -f origin "$BRANCH"
-          gh pr create --base main --head "$BRANCH" --title "chore: daily scraper update" --body "Actualización automática de scrapers." || true
+          git commit -m "chore: daily scraper update" || { echo "Sin cambios para commitear."; exit 0; }
+          git push -u origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" --title "chore: daily scraper update" --body "Actualización automática de scrapers."
