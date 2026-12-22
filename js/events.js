@@ -78,22 +78,26 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function buildJudgesHtml(ev, lang) {
-    if (!ev.judges) return '';
+    const tba = lang === 'en' ? 'TBA' : 'A confirmar';
     const label = lang === 'en' ? 'Judges' : 'Jueces';
+    if (!ev.judges) {
+      return `<p><strong>${label}:</strong> ${tba}</p>`;
+    }
     if (typeof ev.judges === 'string') {
-      return `<p><strong>${label}:</strong> ${ev.judges}</p>`;
+      return `<p><strong>${label}:</strong> ${ev.judges || tba}</p>`;
     }
     if (Array.isArray(ev.judges)) {
-      return `<p><strong>${label}:</strong> ${ev.judges.join(', ')}</p>`;
+      const list = ev.judges.filter(Boolean).join(', ');
+      return `<p><strong>${label}:</strong> ${list || tba}</p>`;
     }
-    const parts = [];
-    if (ev.judges.head) parts.push(`${lang === 'en' ? 'Head' : 'Principal'}: ${ev.judges.head}`);
-    if (ev.judges.tracking) parts.push(`${lang === 'en' ? 'Tracking' : 'Rastro'}: ${ev.judges.tracking}`);
-    if (ev.judges.a) parts.push(`A: ${ev.judges.a}`);
-    if (ev.judges.b) parts.push(`B: ${ev.judges.b}`);
-    if (ev.judges.c) parts.push(`C: ${ev.judges.c}`);
-    if (parts.length === 0) return '';
-    return `<p style="font-size:0.9rem;"><strong>${label}:</strong> ${parts.join(' · ')}</p>`;
+    const parts = [
+      `${lang === 'en' ? 'Head' : 'Principal'}: ${ev.judges.head || tba}`,
+      `${lang === 'en' ? 'Tracking' : 'Rastro'}: ${ev.judges.tracking || tba}`,
+      `A: ${ev.judges.a || tba}`,
+      `B: ${ev.judges.b || tba}`,
+      `C: ${ev.judges.c || tba}`,
+    ];
+    return `<p><strong>${label}:</strong> ${parts.join(' · ')}</p>`;
   }
 
   function buildCard(ev, lang, showBadge) {
