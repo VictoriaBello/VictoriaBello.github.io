@@ -442,7 +442,16 @@
       "en": "01. - 04.10. 01.-04.10.2026 I RSV WM für Deutsche - RSV2000 / Am Sportplatz, 72479 Straßberg Gebrauchshundesport und Belgische Schäferhunde"
     },
     "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
+    "link": "https://www.rsv2000.de/",
+    "judges": [
+      "Albert Spreu",
+      "Freddy Hauck",
+      "Dirk Edler",
+      "Rienk Herrsma",
+      "Helmut Raiser",
+      "Lutz Klang",
+      "Hans-Gunter Platzer"
+    ]
   },
   {
     "id": "wusv-2026",
@@ -660,6 +669,25 @@
     "link": "https://www.rsvglobal.live/"
   },
   {
+    "id": "poa-igp-2027-fecha-1",
+    "league": "POA",
+    "type": "national",
+    "title": {
+      "es": "1ra. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
+      "en": "1st Round Argentine IGP Championship 2027"
+    },
+    "startDate": "2027-03-26",
+    "endDate": "2027-03-28",
+    "location": {
+      "es": "Mendoza, Argentina",
+      "en": "Mendoza, Argentina"
+    },
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Fernando Moyano"
+    ]
+  },
+  {
     "id": "rsv2000-cup-2027",
     "league": "RSV2000",
     "country": "DK",
@@ -741,6 +769,44 @@
     "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/"
   },
   {
+    "id": "poa-igp-2027-fecha-2",
+    "league": "POA",
+    "type": "national",
+    "title": {
+      "es": "2da. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
+      "en": "2nd Round Argentine IGP Championship 2027"
+    },
+    "startDate": "2027-05-28",
+    "endDate": "2027-05-30",
+    "location": {
+      "es": "Buenos Aires, Argentina",
+      "en": "Buenos Aires, Argentina"
+    },
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Marcelo Moreno"
+    ]
+  },
+  {
+    "id": "poa-igp-2027-fecha-3",
+    "league": "POA",
+    "type": "national",
+    "title": {
+      "es": "3ra. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
+      "en": "3rd Round Argentine IGP Championship 2027"
+    },
+    "startDate": "2027-06-25",
+    "endDate": "2027-06-27",
+    "location": {
+      "es": "Córdoba, Argentina",
+      "en": "Córdoba, Argentina"
+    },
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Omar Vidable"
+    ]
+  },
+  {
     "id": "rsv-kca-2027-fecha-2",
     "league": "RSV",
     "country": "AR",
@@ -758,6 +824,25 @@
     },
     "source": "Kennel Club Argentino",
     "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/"
+  },
+  {
+    "id": "poa-igp-2027-fecha-4",
+    "league": "POA",
+    "type": "national",
+    "title": {
+      "es": "4ta. Fecha Campeonato Argentino de Adiestramiento IGP 2027 (Final)",
+      "en": "4th Round Argentine IGP Championship 2027 (Final)"
+    },
+    "startDate": "2027-07-30",
+    "endDate": "2027-08-01",
+    "location": {
+      "es": "Litoral, Argentina",
+      "en": "Litoral, Argentina"
+    },
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Peter Verachert (Chile)"
+    ]
   },
   {
     "id": "rsv-kca-2027-rastro",
@@ -819,81 +904,5 @@
     },
     "source": "COAPA",
     "link": "https://coapa.org/"
-  },
-  {
-    "id": "poa-igp-2027-fecha-1",
-    "league": "POA",
-    "type": "national",
-    "title": {
-      "es": "1ra. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
-      "en": "1st Round Argentine IGP Championship 2027"
-    },
-    "startDate": "2027-03-26",
-    "endDate": "2027-03-28",
-    "location": {
-      "es": "Mendoza, Argentina",
-      "en": "Mendoza, Argentina"
-    },
-    "link": "https://clubpoa.com.ar",
-    "judges": [
-      "Fernando Moyano"
-    ]
-  },
-  {
-    "id": "poa-igp-2027-fecha-2",
-    "league": "POA",
-    "type": "national",
-    "title": {
-      "es": "2da. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
-      "en": "2nd Round Argentine IGP Championship 2027"
-    },
-    "startDate": "2027-05-28",
-    "endDate": "2027-05-30",
-    "location": {
-      "es": "Buenos Aires, Argentina",
-      "en": "Buenos Aires, Argentina"
-    },
-    "link": "https://clubpoa.com.ar",
-    "judges": [
-      "Marcelo Moreno"
-    ]
-  },
-  {
-    "id": "poa-igp-2027-fecha-3",
-    "league": "POA",
-    "type": "national",
-    "title": {
-      "es": "3ra. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
-      "en": "3rd Round Argentine IGP Championship 2027"
-    },
-    "startDate": "2027-06-25",
-    "endDate": "2027-06-27",
-    "location": {
-      "es": "Córdoba, Argentina",
-      "en": "Córdoba, Argentina"
-    },
-    "link": "https://clubpoa.com.ar",
-    "judges": [
-      "Omar Vidable"
-    ]
-  },
-  {
-    "id": "poa-igp-2027-fecha-4",
-    "league": "POA",
-    "type": "national",
-    "title": {
-      "es": "4ta. Fecha Campeonato Argentino de Adiestramiento IGP 2027 (Final)",
-      "en": "4th Round Argentine IGP Championship 2027 (Final)"
-    },
-    "startDate": "2027-07-30",
-    "endDate": "2027-08-01",
-    "location": {
-      "es": "Litoral, Argentina",
-      "en": "Litoral, Argentina"
-    },
-    "link": "https://clubpoa.com.ar",
-    "judges": [
-      "Peter Verachert (Chile)"
-    ]
   }
 ]
