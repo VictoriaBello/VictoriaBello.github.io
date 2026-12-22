@@ -766,7 +766,10 @@
       "en": "RSV–KCA Argentine Training Championship 2027 (Round 1)"
     },
     "source": "Kennel Club Argentino",
-    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/"
+    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/",
+    "judges": [
+      "M. Fusaro"
+    ]
   },
   {
     "id": "poa-igp-2027-fecha-2",
@@ -823,7 +826,10 @@
       "en": "RSV–KCA Argentine Training Championship 2027 (Round 2)"
     },
     "source": "Kennel Club Argentino",
-    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/"
+    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/",
+    "judges": [
+      "Gary Terrazas"
+    ]
   },
   {
     "id": "poa-igp-2027-fecha-4",
@@ -861,7 +867,11 @@
       "en": "RSV–KCA Argentine Championship 2027 (Tracking Day)"
     },
     "source": "Kennel Club Argentino",
-    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/"
+    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/",
+    "judges": [
+      "Rafael González",
+      "Miguel Colella"
+    ]
   },
   {
     "id": "wusv-wm-ip-2027",
@@ -903,6 +913,9 @@
       "en": "COAPA Training Championship 2027"
     },
     "source": "COAPA",
-    "link": "https://coapa.org/"
+    "link": "https://coapa.org/",
+    "judges": [
+      "Christoph Ludwig (Alemania)"
+    ]
   }
 ]
