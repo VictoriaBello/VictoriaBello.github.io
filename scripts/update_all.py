@@ -9,12 +9,17 @@ from bs4 import BeautifulSoup
 EVENTS_PATH = Path("data/events.json")
 NEWS_PATH = Path("data/news.json")
 RESULTS_PATH = Path("data/results.json")
-HEADERS = {"User-Agent": "Mozilla/5.0"}
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
 
 POA_CALENDAR_URL = "https://back.clubpoa.com.ar/calendario"
 POA_NEWS_URL = "https://back.clubpoa.com.ar/contenidos/ultimas-noticias"
 FCI_CHAMPIONSHIPS_URL = "https://www.fci.be/schedules/championships.aspx"
 FCI_RESULTS_URL = "https://www.fci.be/Results/SearchResults.aspx?type=1"
+COAPA_URL = "https://coapa.org/"
+OVEMAN_URL = "https://oveman.cl/"
+RSV2000_WM_URL = "https://www.rsv2000.de/rsv-weltmeisterschaft-2026/"
 
 LEAGUE_COLORS = {
     "POA": "#A8D5BA",
@@ -43,10 +48,22 @@ def clean_judges(judges: dict | None) -> dict | None:
         if not v:
             continue
         val = str(v).strip()
-        if val.lower() in ("a confirmar", "tba", "tbd", "pendiente", "-", "none"):
+        if val.lower() in ("a confirmar", "tba", "tbd", "pendiente", "-", "none", "nn"):
             continue
         cleaned[k] = val
     return cleaned if cleaned else None
+
+
+def merge_judges(ev: dict, new_judges: dict | None) -> bool:
+    if not new_judges:
+        return False
+    merged = dict(ev.get("judges") or {})
+    merged.update(new_judges)
+    merged = clean_judges(merged)
+    if merged and merged != ev.get("judges"):
+        ev["judges"] = merged
+        return True
+    return False
 
 
 def parse_wusv_judges(text: str) -> dict | None:
@@ -75,16 +92,18 @@ def parse_poa_end_date(start_iso: str, info: str) -> str:
     return f"{year}-{month:02d}-{day_end:02d}"
 
 
-def parse_poa_judges(info: str) -> dict | None:
-    if not info:
+def parse_generic_judges(text: str) -> dict | None:
+    if not text:
         return None
-    m = re.search(r"(?:juez|jueces|judge|judges)\s*[:\-]\s*([^\n\r|;]+)", info, flags=re.IGNORECASE)
+    m = re.search(
+        r"(?:juez|jueces|ju[ií]z|ju[ií]zes|[aá]rbitro|[aá]rbitros|judge|judges)\s*[:\-]\s*([^\n\r|;]+?)(?=\s+(?:localiza[cç][aã]o|data|fecha|superintendente|modalidades|close|doc-|\d{1,2}\s+de\s+|$))",
+        text,
+        flags=re.IGNORECASE,
+    )
     if not m:
         return None
-    raw = m.group(1).strip()
-    if not raw:
-        return None
-    return clean_judges({"head": raw})
+    raw = m.group(1).strip(" .,-")
+    return clean_judges({"head": raw}) if raw else None
 
 
 def update_wusv_judges(events: list[dict]) -> bool:
@@ -96,18 +115,39 @@ def update_wusv_judges(events: list[dict]) -> bool:
         if ev.get("league") == "WUSV" and "wusv.org" in ev["link"]:
             try:
                 text = fetch_text(ev["link"])
-                new_judges = parse_wusv_judges(text)
-                if new_judges and new_judges != ev.get("judges"):
-                    merged = dict(ev.get("judges") or {})
-                    merged.update(new_judges)
-                    merged = clean_judges(merged)
-                    if merged and merged != ev.get("judges"):
-                        ev["judges"] = merged
-                        changed = True
-                        print(f"[WUSV JUDGES UPDATED] {ev['id']}")
+                if merge_judges(ev, parse_wusv_judges(text)):
+                    changed = True
+                    print(f"[WUSV JUDGES UPDATED] {ev['id']}")
             except Exception as exc:
                 print(f"[ERR WUSV] {ev['id']}: {exc}")
     return changed
+
+
+def update_cbkc_events(events: list[dict]) -> bool:
+    changed = False
+    for ev in events:
+        if ev.get("league") != "CBKC" or not ev.get("link"):
+            continue
+        if "cnacbkc.com.br" not in ev["link"]:
+            continue
+        try:
+            text = fetch_text(ev["link"])
+            judges = parse_generic_judges(text)
+            if merge_judges(ev, judges):
+                changed = True
+                print(f"[CBKC JUDGES UPDATED] {ev['id']}: {ev.get('judges')}")
+        except Exception as exc:
+            print(f"[ERR CBKC] {ev['id']}: {exc}")
+    return changed
+
+
+def update_coapa_events(events: list[dict]) -> bool:
+    try:
+        text = fetch_text(COAPA_URL)
+        print(f"[COAPA CHECK] HTTP 200 | {len(text)} chars en home.")
+    except Exception as exc:
+        print(f"[ERR COAPA] {exc}")
+    return False
 
 
 def update_poa_events(events: list[dict]) -> bool:
@@ -137,18 +177,11 @@ def update_poa_events(events: list[dict]) -> bool:
             ev_id = f"poa-final-{start[:4]}"
 
         end = parse_poa_end_date(start, info)
-        judges = parse_poa_judges(info)
+        judges = parse_generic_judges(info)
 
         if ev_id in by_id:
             ev = by_id[ev_id]
-            ev_updated = False
-            if judges and judges != ev.get("judges"):
-                merged = dict(ev.get("judges") or {})
-                merged.update(judges)
-                merged = clean_judges(merged)
-                if merged and merged != ev.get("judges"):
-                    ev["judges"] = merged
-                    ev_updated = True
+            ev_updated = merge_judges(ev, judges)
             if end > ev.get("endDate", ""):
                 ev["endDate"] = end
                 ev_updated = True
@@ -265,15 +298,39 @@ def check_fci_results(year: str) -> None:
         print(f"[ERR FCI RESULTS {year}] {exc}")
 
 
+def check_oveman() -> None:
+    try:
+        text = fetch_text(OVEMAN_URL)
+        hits = len(re.findall(r"adiestramiento|chilcoa|coapa", text, flags=re.I))
+        print(f"[OVEMAN CHECK] HTTP 200 | {hits} menciones de adiestramiento/CHILCOA/COAPA.")
+    except Exception as exc:
+        print(f"[ERR OVEMAN] {exc}")
+
+
+def check_rsv2000() -> None:
+    try:
+        text = fetch_text(RSV2000_WM_URL)
+        print(f"[RSV2000 CHECK] HTTP 200 | {len(text)} chars en página WM 2026.")
+    except Exception as exc:
+        print(f"[ERR RSV2000] {exc}")
+
+
 def main() -> None:
     events = json.loads(EVENTS_PATH.read_text(encoding="utf-8"))
     news = json.loads(NEWS_PATH.read_text(encoding="utf-8"))
 
-    ev_changed = update_wusv_judges(events) | update_poa_events(events)
+    ev_changed = (
+        update_wusv_judges(events)
+        | update_poa_events(events)
+        | update_cbkc_events(events)
+        | update_coapa_events(events)
+    )
     nw_changed = update_poa_news(news)
 
     check_fci_championships()
     check_fci_results(str(date.today().year))
+    check_oveman()
+    check_rsv2000()
 
     if ev_changed:
         events.sort(key=lambda r: r.get("startDate", ""))
