@@ -1,24 +1,5 @@
 [
   {
-    "id": "rsv2000-webinar-with-albert-spreu-rsvglobal-sorunda-seminar-breeding-2026-02-25",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-02-25",
-    "endDate": "2026-02-25",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "Webinar with Albert Spreu - RSVglobal Sorunda Seminar breeding and genetic",
-      "en": "Webinar with Albert Spreu - RSVglobal Sorunda Seminar breeding and genetic"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
     "id": "rsv2000-gara-di-lavoro-schh-rsvglobal-brescia-via-mantova-n-46-25017-2026-03-29",
     "league": "RSV2000",
     "country": "DE",
@@ -38,25 +19,6 @@
     "link": "https://www.rsv2000.de/"
   },
   {
-    "id": "rsv2000-24-25-04-24-25-04-2026-i-1-pfalz-cup-rsv2000-ludwigshafen-e--2026-04-25",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-04-25",
-    "endDate": "2026-04-25",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "24. - 25.04. 24.-25.04.2026 I 1. Pfalz Cup RSV2000 Ludwigshafen e.V. / In den Mondioring Neugärten 9, 67071 Ludwigshafen am Rhein",
-      "en": "24. - 25.04. 24.-25.04.2026 I 1. Pfalz Cup RSV2000 Ludwigshafen e.V. / In den Mondioring Neugärten 9, 67071 Ludwigshafen am Rhein"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
     "id": "rsv2000-1-pfalz-cup-rsv2000-ludwigshafen-e-v-in-den-mondioring-neug--2026-04-26",
     "league": "RSV2000",
     "country": "DE",
@@ -71,25 +33,6 @@
     "title": {
       "es": "1. Pfalz Cup RSV2000 Ludwigshafen e.V. / In den Mondioring Neugärten 9, 67071 Ludwigshafen am Rhein",
       "en": "1. Pfalz Cup RSV2000 Ludwigshafen e.V. / In den Mondioring Neugärten 9, 67071 Ludwigshafen am Rhein"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
-    "id": "rsv2000-gemeinsames-essen-zur-rsv2000-lugau-vereinsaktivit-ten-rsv20-2026-05-01",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-05-01",
-    "endDate": "2026-05-01",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "Gemeinsames Essen zur RSV2000 Lugau Vereinsaktivitäten RSV2000 Deutschen Meisterschaft 2026",
-      "en": "Gemeinsames Essen zur RSV2000 Lugau Vereinsaktivitäten RSV2000 Deutschen Meisterschaft 2026"
     },
     "source": "RSV2000",
     "link": "https://www.rsv2000.de/"
@@ -209,25 +152,6 @@
     "link": "https://clubpoa.com.ar/calendario"
   },
   {
-    "id": "rsv2000-09-15-06-09-15-06-2026-i-workshop-and-schutzhund-rsvglobal-g-2026-06-15",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-06-15",
-    "endDate": "2026-06-15",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "09. - 15.06. 09.-15.06.2026 I Workshop and schutzhund Rsvglobal Guayaquil Ecuador / Autopista, Vereinsaktivitäten Vincent Solare En Ecuador 010101 Cuenca",
-      "en": "09. - 15.06. 09.-15.06.2026 I Workshop and schutzhund Rsvglobal Guayaquil Ecuador / Autopista, Vereinsaktivitäten Vincent Solare En Ecuador 010101 Cuenca"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
     "id": "wusv-jugend-2026",
     "league": "WUSV",
     "type": "international",
@@ -291,25 +215,6 @@
     "judges": [
       "Sue Chandraratne (Alemanha) João Batista Gilson Ferreira Alves Fernando Bigeschi"
     ]
-  },
-  {
-    "id": "rsv2000-18-19-07-18-19-07-2026-i-helper-seminar-with-demis-rsvglobal-2026-07-19",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-07-19",
-    "endDate": "2026-07-19",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "18. - 19.07. 18.+19.07.2026 I Helper seminar with Demis RSVglobal Sorunda / 45, 27571 Ledåsa Seminar Benedetti in Sweden - RSVglobal Sorunda",
-      "en": "18. - 19.07. 18.+19.07.2026 I Helper seminar with Demis RSVglobal Sorunda / 45, 27571 Ledåsa Seminar Benedetti in Sweden - RSVglobal Sorunda"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
   },
   {
     "id": "poa-116-2026",
