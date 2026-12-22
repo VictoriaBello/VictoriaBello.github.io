@@ -1,5 +1,16 @@
 [
   {
+    "id": "chilcoa-seminario-2027",
+    "date": "2027-01-23",
+    "league": "CHILCOA",
+    "title": {
+      "es": "Seminario de Adiestramiento CHILCOA 2027 (Axel Haleby, Peter Verachtert y Luis Jara)",
+      "en": "CHILCOA 2027 Training Seminar (Axel Haleby, Peter Verachtert & Luis Jara)"
+    },
+    "source": "CHILCOA / Oveman",
+    "link": "https://oveman.cl/2026/12/14/seminario-de-adiestramiento-23-enero-2027-chilcoa/"
+  },
+  {
     "id": "poa-news-395",
     "date": "2026-08-31",
     "category": {
