@@ -316,13 +316,30 @@ def check_oveman() -> None:
         print(f"[ERR OVEMAN] {exc}")
 
 
-def check_rsv2000() -> None:
+def update_rsv2000_events(events: list[dict]) -> bool:
+    changed = False
+    url = "https://rsv2000.caniva.com/event/22018/01--04-10-2026-I-RSV-WM-f%C3%BCr-Deutsche---und-Belgische-Sch%C3%A4ferhunde/"
     try:
-        text = fetch_text(RSV2000_WM_URL)
-        print(f"[RSV2000 CHECK] HTTP 200 | {len(text)} chars en página WM 2026.")
+        text = fetch_text(url)
+        m = re.search(r"Richter und Helfer\s*(.+?)\s*Schutzdiensthelfer", text, re.I)
+        if not m:
+            print("[RSV2000 CHECK] Sin bloque Richter und Helfer.")
+            return False
+        names = re.findall(
+            r"Richter\s+([A-ZÄÖÜa-zäöüß\-\s]+?)\s+(?:Deutschland|Österreich|Schweiz|Polen|Russland|Schweden|Frankreich|USA|Belgien|Niederlande|Italien|Tschechien|Ungarn|Dänemark|Norwegen)",
+            m.group(1),
+        )
+        names = [n.strip() for n in names if n.strip()]
+        if names:
+            for ev in events:
+                if ev.get("league") == "RSV2000" and "wm" in str(ev.get("id", "")).lower() and "2026" in str(ev.get("id", "")):
+                    if ev.get("judges") != names:
+                        ev["judges"] = names
+                        changed = True
+                        print(f"[RSV2000 JUDGES UPDATED] {ev['id']}: {names}")
     except Exception as exc:
         print(f"[ERR RSV2000] {exc}")
-
+    return changed
 
 def main() -> None:
     events = json.loads(EVENTS_PATH.read_text(encoding="utf-8"))
@@ -332,6 +349,7 @@ def main() -> None:
         update_wusv_judges(events)
         | update_poa_events(events)
         | update_cbkc_events(events)
+        | update_rsv2000_events(events)
         | update_coapa_events(events)
     )
     nw_changed = update_poa_news(news)
@@ -339,7 +357,7 @@ def main() -> None:
     check_fci_championships()
     check_fci_results(str(date.today().year))
     check_oveman()
-    check_rsv2000()
+    
 
     if ev_changed:
         events.sort(key=lambda r: r.get("startDate", ""))
