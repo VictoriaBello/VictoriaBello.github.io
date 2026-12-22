@@ -354,6 +354,10 @@ def _discover_caniva_rsv_urls() -> list[str]:
             browser = p.chromium.launch()
             page = browser.new_page()
             page.goto(CANIVA_RSV_SEARCH_URL, wait_until="domcontentloaded", timeout=60000)
+            try:
+                page.get_by_role("button", name="Accept").click(timeout=5000)
+            except Exception:
+                pass
             page.wait_for_selector("a[href*=\"/event/\"]", timeout=30000)
             hrefs = {
                 a.get_attribute("href")
