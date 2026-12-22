@@ -57,25 +57,6 @@
     "link": "https://www.rsv2000.de/"
   },
   {
-    "id": "poa-112-2026",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2026-05-08",
-    "endDate": "2026-05-10",
-    "location": {
-      "es": "Argentina",
-      "en": "Argentina"
-    },
-    "title": {
-      "es": "SIEGER ARGENTINO DE ADIESTRAMIENTO.",
-      "en": "SIEGER ARGENTINO DE ADIESTRAMIENTO."
-    },
-    "source": "POA",
-    "link": "https://clubpoa.com.ar/calendario"
-  },
-  {
     "id": "poa-113-2026",
     "league": "POA",
     "country": "AR",
