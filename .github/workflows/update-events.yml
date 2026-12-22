@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   update-data:
@@ -30,14 +31,19 @@ jobs:
           python scripts/fetch_facebook.py
           python scripts/update_all.py
 
-      - name: Commit changes if any
+      - name: Commit changes via PR if any
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet data/events.json data/news.json data/facebook_posts.json; then
             echo "Sin cambios para commitear."
             exit 0
           fi
+          BRANCH="chore/daily-scraper-update"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
           git add data/events.json data/news.json data/facebook_posts.json
           git commit -m "chore: daily scraper update"
-          git push
+          git push -f origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" --title "chore: daily scraper update" --body "Actualización automática de scrapers." || true
