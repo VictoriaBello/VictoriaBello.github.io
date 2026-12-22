@@ -287,7 +287,10 @@
       "en": "14th Brazilian IGP Training Championship 2026 (CBKC)"
     },
     "source": "CBKC",
-    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=215"
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=215",
+    "judges": [
+      "Sue Chandraratne (Alemanha) João Batista Gilson Ferreira Alves Fernando Bigeschi"
+    ]
   },
   {
     "id": "rsv2000-18-19-07-18-19-07-2026-i-helper-seminar-with-demis-rsvglobal-2026-07-19",
@@ -816,5 +819,57 @@
     },
     "source": "COAPA",
     "link": "https://coapa.org/"
+  },
+  {
+    "id": "poa-igp-2027-fecha-1",
+    "league": "POA",
+    "name": "1ra. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
+    "date": "2027-03-26",
+    "endDate": "2027-03-28",
+    "location": "Mendoza, Argentina",
+    "country": "AR",
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Fernando Moyano"
+    ]
+  },
+  {
+    "id": "poa-igp-2027-fecha-2",
+    "league": "POA",
+    "name": "2da. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
+    "date": "2027-05-28",
+    "endDate": "2027-05-30",
+    "location": "Buenos Aires, Argentina",
+    "country": "AR",
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Marcelo Moreno"
+    ]
+  },
+  {
+    "id": "poa-igp-2027-fecha-3",
+    "league": "POA",
+    "name": "3ra. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
+    "date": "2027-06-25",
+    "endDate": "2027-06-27",
+    "location": "Córdoba, Argentina",
+    "country": "AR",
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Omar Vidable"
+    ]
+  },
+  {
+    "id": "poa-igp-2027-fecha-4",
+    "league": "POA",
+    "name": "4ta. Fecha Campeonato Argentino de Adiestramiento IGP 2027 (Final)",
+    "date": "2027-07-30",
+    "endDate": "2027-08-01",
+    "location": "Litoral, Argentina",
+    "country": "AR",
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Peter Verachert (Chile)"
+    ]
   }
 ]
