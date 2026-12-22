@@ -612,25 +612,6 @@
     ]
   },
   {
-    "id": "chilcoa-seminario-2027",
-    "league": "CHILCOA",
-    "country": "CL",
-    "type": "international",
-    "color": "#D4E6F1",
-    "startDate": "2027-01-23",
-    "endDate": "2027-01-23",
-    "location": {
-      "es": "Chile",
-      "en": "Chile"
-    },
-    "title": {
-      "es": "Seminario de Adiestramiento CHILCOA 2027",
-      "en": "CHILCOA Training Seminar 2027"
-    },
-    "source": "CHILCOA / Oveman",
-    "link": "https://oveman.cl/2026/12/14/campeonato-coapa-de-adiestramiento-2027/"
-  },
-  {
     "id": "rsv2000-helper-2027",
     "league": "RSV2000",
     "country": "DE",
