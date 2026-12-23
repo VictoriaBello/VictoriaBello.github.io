@@ -52,7 +52,8 @@
         "rating": "SG"
       }
     ],
-    "scope": "international"
+    "scope": "international",
+    "category": "IGP 3"
   },
   {
     "id": "wusv-2026",
@@ -107,7 +108,8 @@
         "rating": "SG"
       }
     ],
-    "scope": "international"
+    "scope": "international",
+    "category": "IGP 3"
   },
   {
     "id": "fmbb-2026",
@@ -162,7 +164,8 @@
         "rating": "SG"
       }
     ],
-    "scope": "international"
+    "scope": "international",
+    "category": "IGP 3"
   },
   {
     "id": "rsv2000-2026",
@@ -197,7 +200,8 @@
         "rating": ""
       }
     ],
-    "scope": "international"
+    "scope": "international",
+    "category": "IGP 3"
   },
   {
     "id": "poa-final-2026",
@@ -256,6 +260,7 @@
         "rating": "B"
       }
     ],
-    "scope": "national"
+    "scope": "national",
+    "category": "IGP 3"
   }
 ]
