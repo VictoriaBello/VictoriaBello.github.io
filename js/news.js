@@ -34,7 +34,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const newsData = newsRes && newsRes.ok ? await newsRes.json() : [];
       const fbJson = fbRes && fbRes.ok ? await fbRes.json() : { posts: [] };
-      const fbItems = Array.isArray(fbJson.posts) ? fbJson.posts.map(mapFacebookPost) : [];
+      const EXCLUDED_RE = /\b(seminari[oa]|seminar|workshop|cl[ií]nica|curso|taller)\b/i;
+      const fbItems = Array.isArray(fbJson.posts)
+        ? fbJson.posts.filter(p => !EXCLUDED_RE.test(p.text || '')).map(mapFacebookPost)
+        : [];
 
       items = [...newsData, ...fbItems];
       items.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
