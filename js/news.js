@@ -6,14 +6,41 @@ document.addEventListener('DOMContentLoaded', () => {
   let items = [];
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
 
+  function mapFacebookPost(p) {
+    const date = (p.time || '').slice(0, 10);
+    const text = (p.text || '').trim();
+    const firstLine = text.split('\n')[0] || 'Facebook update';
+    const title = firstLine.length > 90 ? `${firstLine.slice(0, 87)}...` : firstLine;
+    const sourceName = (p.source_url || '')
+      .replace(/^https?:\/\/(www\.)?facebook\.com\//, '')
+      .replace(/\/$/, '') || 'Facebook';
+
+    return {
+      date,
+      category: { es: 'Facebook', en: 'Facebook' },
+      title: { es: title, en: title },
+      summary: { es: text, en: text },
+      link: p.post_url || p.source_url || '',
+      source: sourceName
+    };
+  }
+
   async function loadNews() {
     try {
-      const res = await fetch('data/news.json');
-      items = await res.json();
+      const [newsRes, fbRes] = await Promise.all([
+        fetch('data/news.json'),
+        fetch('data/facebook_posts.json').catch(() => null)
+      ]);
+
+      const newsData = newsRes && newsRes.ok ? await newsRes.json() : [];
+      const fbJson = fbRes && fbRes.ok ? await fbRes.json() : { posts: [] };
+      const fbItems = Array.isArray(fbJson.posts) ? fbJson.posts.map(mapFacebookPost) : [];
+
+      items = [...newsData, ...fbItems];
       items.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
       renderNews();
     } catch (err) {
-      console.error('Error cargando news.json:', err);
+      console.error('Error cargando noticias:', err);
     }
   }
 
