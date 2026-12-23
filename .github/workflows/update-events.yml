@@ -46,4 +46,5 @@ jobs:
           git add data/events.json data/news.json data/facebook_posts.json
           git commit -m "chore: daily scraper update" || { echo "Sin cambios para commitear."; exit 0; }
           git push -u origin "$BRANCH"
-          gh pr create --base main --head "$BRANCH" --title "chore: daily scraper update" --body "Actualización automática de scrapers."
+          PR_URL=$(gh pr create --base main --head "$BRANCH" --title "chore: daily scraper update" --body "Actualización automática de scrapers.")
+          gh pr merge "$PR_URL" --auto --merge --delete-branch
