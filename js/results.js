@@ -51,6 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const title = item.title[lang] || item.title.es;
       const loc = item.location[lang] || item.location.es;
       const note = item.note ? `<p style="font-size:0.85rem;color:#777;"><em>${item.note[lang] || item.note.es}</em></p>` : '';
+      const catBadge = item.category ? `<span style="display:inline-block;padding:2px 8px;border-radius:4px;background:#e3f2fd;color:#1565c0;font-size:0.75rem;font-weight:bold;margin-left:8px;">${item.category}</span>` : '';
 
       let rows = '';
       if (item.podium && item.podium.length > 0) {
@@ -82,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       card.innerHTML = `
         <div class="event-header">
-          <h4 class="event-title">${title}</h4>
+          <h4 class="event-title">${title}${catBadge}</h4>
           <span class="event-icon">${item.league}</span>
         </div>
         <div class="event-details">
