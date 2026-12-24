@@ -19,6 +19,25 @@
     "link": "https://www.rsv2000.de/"
   },
   {
+    "id": "acrr-acrr-exp-n-187-exp-n-188-2026-04-25",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-04-25",
+    "endDate": "2026-04-25",
+    "location": {
+      "es": "Predio POA Monte Grande, Buenos Aires, Argentina",
+      "en": "Predio POA Monte Grande, Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "ACRR Exp. Nº 187 / Exp. Nº 188",
+      "en": "ACRR Exp. Nº 187 / Exp. Nº 188"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
+  },
+  {
     "id": "rsv2000-1-pfalz-cup-rsv2000-ludwigshafen-e-v-in-den-mondioring-neug--2026-04-26",
     "league": "RSV2000",
     "country": "DE",
@@ -114,6 +133,25 @@
     "link": "https://www.fmbb.be/"
   },
   {
+    "id": "ifr-ifr-world-winner-show-2026-2026-05-16",
+    "league": "IFR",
+    "country": "INT",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2026-05-16",
+    "endDate": "2026-05-17",
+    "location": {
+      "es": "Jakabszállás, Hungría",
+      "en": "Jakabszállás, Hungría"
+    },
+    "title": {
+      "es": "IFR World Winner Show 2026",
+      "en": "IFR World Winner Show 2026"
+    },
+    "source": "Amigos del Rottweiler (IFR)",
+    "link": "https://www.ifrrottweilers.org/news/future-events/"
+  },
+  {
     "id": "rsv2000-schh-event-rsvglobal-rsvglobal-herrljunga-hybergsvallen-1-ge-2026-05-24",
     "league": "RSV2000",
     "country": "DE",
@@ -150,6 +188,25 @@
     },
     "source": "POA",
     "link": "https://clubpoa.com.ar/calendario"
+  },
+  {
+    "id": "acrr-acrr-exp-n-189-exp-n-190-2026-06-14",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-06-14",
+    "endDate": "2026-06-14",
+    "location": {
+      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
+      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "ACRR Exp. Nº 189 / Exp. Nº 190",
+      "en": "ACRR Exp. Nº 189 / Exp. Nº 190"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
   },
   {
     "id": "wusv-jugend-2026",
@@ -217,6 +274,25 @@
     ]
   },
   {
+    "id": "acrr-acrr-exp-n-191-exp-n-192-2026-07-05",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-07-05",
+    "endDate": "2026-07-05",
+    "location": {
+      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
+      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "ACRR Exp. Nº 191 / Exp. Nº 192",
+      "en": "ACRR Exp. Nº 191 / Exp. Nº 192"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
+  },
+  {
     "id": "poa-116-2026",
     "league": "POA",
     "country": "AR",
@@ -236,6 +312,44 @@
     "link": "https://clubpoa.com.ar/calendario"
   },
   {
+    "id": "ifr-ifr-campeonato-mundial-igp-ifh-2026-08-03",
+    "league": "IFR",
+    "country": "INT",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2026-08-03",
+    "endDate": "2026-08-08",
+    "location": {
+      "es": "Paimio, Finlandia",
+      "en": "Paimio, Finlandia"
+    },
+    "title": {
+      "es": "IFR Campeonato Mundial (IGP + IFH)",
+      "en": "IFR Campeonato Mundial (IGP + IFH)"
+    },
+    "source": "Amigos del Rottweiler (IFR)",
+    "link": "https://www.ifrrottweilers.org/news/future-events/"
+  },
+  {
+    "id": "acrr-nacional-de-cr-a-acrr-2026-2026-08-15",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-08-15",
+    "endDate": "2026-08-15",
+    "location": {
+      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
+      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "Nacional de Cría ACRR 2026",
+      "en": "Nacional de Cría ACRR 2026"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
+  },
+  {
     "id": "rsv2000-15-16-08-15-16-08-2026-talentsichtung-125-r-rsvglobal-danmar-2026-08-16",
     "league": "RSV2000",
     "country": "DE",
@@ -253,6 +367,25 @@
     },
     "source": "RSV2000",
     "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "acrr-primera-copa-sudamericana-del-rottweiler-2026-2026-08-16",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-08-16",
+    "endDate": "2026-08-16",
+    "location": {
+      "es": "Buenos Aires, Argentina",
+      "en": "Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "Primera Copa Sudamericana del Rottweiler 2026",
+      "en": "Primera Copa Sudamericana del Rottweiler 2026"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
   },
   {
     "id": "rsv2000-schh-event-rsvglobal-rsvglobal-herrljunga-k-lleryd-gebrauchs-2026-08-22",
@@ -312,6 +445,44 @@
     "link": "https://www.fci.be/es/"
   },
   {
+    "id": "adrk-54-klubsieger-zuchtschau-adrk-2026-09-19",
+    "league": "ADRK",
+    "country": "DE",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2026-09-19",
+    "endDate": "2026-09-20",
+    "location": {
+      "es": "Neunkirchen-Heinitz, Alemania",
+      "en": "Neunkirchen-Heinitz, Alemania"
+    },
+    "title": {
+      "es": "54.ª Klubsieger-Zuchtschau (ADRK)",
+      "en": "54.ª Klubsieger-Zuchtschau (ADRK)"
+    },
+    "source": "Amigos del Rottweiler (ADRK)",
+    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
+  },
+  {
+    "id": "adrk-74-campeonato-alem-n-de-igp-adrk-2026-10-03",
+    "league": "ADRK",
+    "country": "DE",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2026-10-03",
+    "endDate": "2026-10-04",
+    "location": {
+      "es": "Oldenburg, Alemania",
+      "en": "Oldenburg, Alemania"
+    },
+    "title": {
+      "es": "74.º Campeonato Alemán de IGP (ADRK)",
+      "en": "74.º Campeonato Alemán de IGP (ADRK)"
+    },
+    "source": "Amigos del Rottweiler (ADRK)",
+    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
+  },
+  {
     "id": "rsv2000-01-04-10-01-04-10-2026-i-rsv-wm-f-r-deutsche-rsv2000-am-spor-2026-10-04",
     "league": "RSV2000",
     "country": "DE",
@@ -359,6 +530,44 @@
     "link": "https://www.wusv.org/en/"
   },
   {
+    "id": "acrr-acrr-exp-n-195-exp-n-196-2026-10-11",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-10-11",
+    "endDate": "2026-10-11",
+    "location": {
+      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
+      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "ACRR Exp. Nº 195 / Exp. Nº 196",
+      "en": "ACRR Exp. Nº 195 / Exp. Nº 196"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
+  },
+  {
+    "id": "adrk-k-rung-de-oto-o-adrk-2026-10-18",
+    "league": "ADRK",
+    "country": "DE",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2026-10-18",
+    "endDate": "2026-10-18",
+    "location": {
+      "es": "Bad Essen, Alemania",
+      "en": "Bad Essen, Alemania"
+    },
+    "title": {
+      "es": "Körung de otoño (ADRK)",
+      "en": "Körung de otoño (ADRK)"
+    },
+    "source": "Amigos del Rottweiler (ADRK)",
+    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
+  },
+  {
     "id": "rsv2000-vereinsmeisterschaft-im-rsv2000-og-lugau-erzg-hohensteiner-g-2026-10-24",
     "league": "RSV2000",
     "country": "DE",
@@ -395,6 +604,25 @@
     },
     "source": "RSV2000",
     "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "adrk-46-campeonato-alem-n-de-fh-adrk-2026-10-24",
+    "league": "ADRK",
+    "country": "DE",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2026-10-24",
+    "endDate": "2026-10-25",
+    "location": {
+      "es": "Hessen, Alemania",
+      "en": "Hessen, Alemania"
+    },
+    "title": {
+      "es": "46.º Campeonato Alemán de FH (ADRK)",
+      "en": "46.º Campeonato Alemán de FH (ADRK)"
+    },
+    "source": "Amigos del Rottweiler (ADRK)",
+    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
   },
   {
     "id": "rsv2000-30-01-11-30-10-26-01-11-2026-copa-internacional-de-rsvglobal-2026-11-01",
@@ -563,6 +791,25 @@
     "link": "https://oekv.caniva.com/event/23590/Ortsgruppenpr%C3%BCfung-Funny-Bones---MHTPIBGH-Winter-2027"
   },
   {
+    "id": "adrk-primera-ztp-del-adrk-2027-2027-03-14",
+    "league": "ADRK",
+    "country": "DE",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2027-03-14",
+    "endDate": "2027-03-14",
+    "location": {
+      "es": "Alemania",
+      "en": "Alemania"
+    },
+    "title": {
+      "es": "Primera ZTP del ADRK 2027",
+      "en": "Primera ZTP del ADRK 2027"
+    },
+    "source": "Amigos del Rottweiler (ADRK)",
+    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
+  },
+  {
     "id": "poa-igp-2027-fecha-1",
     "league": "POA",
     "type": "national",
@@ -668,6 +915,25 @@
     "judges": [
       "M. Fusaro"
     ]
+  },
+  {
+    "id": "fci-world-dog-show-2027-fci-2027-05-27",
+    "league": "FCI",
+    "country": "INT",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2027-05-27",
+    "endDate": "2027-05-30",
+    "location": {
+      "es": "Tulln, Austria",
+      "en": "Tulln, Austria"
+    },
+    "title": {
+      "es": "World Dog Show 2027 (FCI)",
+      "en": "World Dog Show 2027 (FCI)"
+    },
+    "source": "Amigos del Rottweiler (FCI)",
+    "link": "https://www.wds2027.at/"
   },
   {
     "id": "poa-igp-2027-fecha-2",
@@ -793,6 +1059,25 @@
       "b": "Leonardo Roman (I)",
       "c": "Jari Kokkonen (Fin)"
     }
+  },
+  {
+    "id": "ifr-ifr-campeonato-mundial-2027-igp-ifh-2027-10-25",
+    "league": "IFR",
+    "country": "INT",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2027-10-25",
+    "endDate": "2027-10-30",
+    "location": {
+      "es": "sede a anunciar",
+      "en": "sede a anunciar"
+    },
+    "title": {
+      "es": "IFR Campeonato Mundial 2027 (IGP + IFH)",
+      "en": "IFR Campeonato Mundial 2027 (IGP + IFH)"
+    },
+    "source": "Amigos del Rottweiler (IFR)",
+    "link": "https://www.ifrrottweilers.org/news/future-events/"
   },
   {
     "id": "coapa-adiestramiento-2027",
