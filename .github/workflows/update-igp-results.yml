@@ -29,8 +29,7 @@ jobs:
           key: easyocr-models-v1
 
       - name: Install dependencies
-        run: |
-          pip install requests beautifulsoup4 openpyxl pypdf easyocr
+        run: pip install -r requirements.txt
 
       - name: Run Caniva scraper (últimos 7 días)
         continue-on-error: true
