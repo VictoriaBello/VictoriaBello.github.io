@@ -1,0 +1,55 @@
+name: Update IGP Results
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # Diario 06:00 UTC (03:00 ART)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Cache EasyOCR models
+        uses: actions/cache@v4
+        with:
+          path: ~/.EasyOCR
+          key: easyocr-models-v1
+
+      - name: Install dependencies
+        run: |
+          pip install requests beautifulsoup4 openpyxl pypdf easyocr
+
+      - name: Run Caniva scraper (últimos 7 días)
+        continue-on-error: true
+        run: |
+          SINCE=$(date -u -d "7 days ago" +%Y-%m-%d)
+          python3 scripts/fetch_caniva_results.py --since "$SINCE" --max-pages 2 --out data/results.json
+
+      - name: Run POA scraper
+        continue-on-error: true
+        run: |
+          python3 scripts/fetch_poa_results.py
+
+      - name: Create PR if data changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore(data): update IGP results"
+          branch: bot/update-igp-results
+          delete-branch: true
+          title: "chore(data): update IGP results"
+          body: "Actualización automática diaria de resultados IGP (Caniva + POA)."
+          add-paths: |
+            data/results.json
