@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', () => {
                   <td style="padding:4px;">${p.handler} (${p.country})</td>
                   <td style="padding:4px;">${p.dog}</td>
                   <td style="padding:4px;">${p.a ?? '-'} / ${p.b ?? '-'} / ${p.c ?? '-'}</td>
-                  <td style="padding:4px;"><strong>${p.total ?? '-'}</strong> ${p.rating || ''}</td>
+                  <td style="padding:4px;"><strong>${p.total ?? '-'}</strong> ${p.rating || ''}${p.scoreWarning ? ` <span title="${p.scoreWarning}" style="display:inline-block;margin-left:4px;padding:1px 6px;border-radius:4px;font-size:0.75em;background:#fff3cd;color:#856404;border:1px solid #ffeeba;">⚠ ${p.computedTotal} calc.</span>` : ''}${p.scoreWarning && item.link ? ` <a href="${item.link}" target="_blank" rel="noopener noreferrer" style="font-size:0.75em;margin-left:4px;">fuente oficial</a>` : ''}</td>
                 </tr>
               `).join('')}
             </tbody>
