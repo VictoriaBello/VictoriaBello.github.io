@@ -544,6 +544,25 @@
     ]
   },
   {
+    "id": "caniva-ortsgruppenpr-fung-funny-bones-mhtp-ibgh-winter-2027-2027-02-20",
+    "league": "Caniva",
+    "country": "AT",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-02-20",
+    "endDate": "2027-02-20",
+    "location": {
+      "es": "Stockerau, AT",
+      "en": "Stockerau, AT"
+    },
+    "title": {
+      "es": "Ortsgruppenprüfung Funny Bones - MHTP/IBGH Winter 2027",
+      "en": "Ortsgruppenprüfung Funny Bones - MHTP/IBGH Winter 2027"
+    },
+    "source": "Caniva",
+    "link": "https://oekv.caniva.com/event/23590/Ortsgruppenpr%C3%BCfung-Funny-Bones---MHTPIBGH-Winter-2027"
+  },
+  {
     "id": "poa-igp-2027-fecha-1",
     "league": "POA",
     "type": "national",
@@ -796,5 +815,43 @@
     "judges": [
       "Christoph Ludwig (Alemania)"
     ]
+  },
+  {
+    "id": "caniva-avelskorning-eksj-2027-10-30",
+    "league": "Caniva",
+    "country": "SE",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-10-30",
+    "endDate": "2027-10-30",
+    "location": {
+      "es": "Eksjö, SE",
+      "en": "Eksjö, SE"
+    },
+    "title": {
+      "es": "Avelskorning-Eksjö",
+      "en": "Avelskorning-Eksjö"
+    },
+    "source": "Caniva",
+    "link": "https://schaferhundklubben.caniva.com/event/24127/Avelskorning-Eksj%C3%B6"
+  },
+  {
+    "id": "caniva-igp-fh-danmarksmesterskab-2027-odense-m-2027-11-13",
+    "league": "Caniva",
+    "country": "DK",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-11-13",
+    "endDate": "2027-11-14",
+    "location": {
+      "es": "Odense M, DK",
+      "en": "Odense M, DK"
+    },
+    "title": {
+      "es": "IGP-FH Danmarksmesterskab 2027-Odense M",
+      "en": "IGP-FH Danmarksmesterskab 2027-Odense M"
+    },
+    "source": "Caniva",
+    "link": "https://schaeferhundeklubben.caniva.com/event/24158/IGP-FH-Danmarksmesterskab-2027-Odense-M"
   }
 ]
