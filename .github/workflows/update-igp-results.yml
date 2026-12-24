@@ -59,6 +59,7 @@ jobs:
         with:
           commit-message: "chore(data): update IGP events, news, facebook and results"
           branch: bot/update-igp-results
+          branch-suffix: timestamp
           delete-branch: true
           title: "chore(data): update IGP events, news, facebook and results"
           body: "Actualización automática diaria de eventos, noticias, Facebook y resultados IGP."
