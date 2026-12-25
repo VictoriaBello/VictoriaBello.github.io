@@ -7,7 +7,7 @@ import argparse
 import json
 import re
 import time
-from datetime import datetime, timezone
+from datetime import timedelta, datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 from urllib.parse import urlparse
@@ -307,8 +307,9 @@ def merge_into_json(out_path: Path, new_records: List[Dict[str, Any]]) -> None:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--since", default="2025-01-01", help="Fecha mínima YYYY-MM-DD")
-    parser.add_argument("--max-pages", type=int, default=10, help="Máximo de páginas del archive")
+    default_since = (datetime.now() - timedelta(days=30)).strftime("%Y-%m-%d")
+    parser.add_argument("--since", default=default_since, help="Fecha mínima YYYY-MM-DD (default: últimos 30 días)")
+    parser.add_argument("--max-pages", type=int, default=2, help="Máximo de páginas del archive (default: 2)")
     parser.add_argument("--event-url", help="Probar un solo evento (/resultAll)")
     parser.add_argument("--out", default="data/results.json", help="Archivo JSON de salida")
     args = parser.parse_args()
