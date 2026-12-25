@@ -871,6 +871,25 @@
     "link": "https://www.clubpoa.com.ar"
   },
   {
+    "id": "caniva-st-ber-turnier-fr-hling-2027-g-tzis-2027-04-16",
+    "league": "Caniva",
+    "country": "AT",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-04-16",
+    "endDate": "2027-04-18",
+    "location": {
+      "es": "Götzis, AT",
+      "en": "Götzis, AT"
+    },
+    "title": {
+      "es": "Stöber Turnier Frühling 2027-Götzis",
+      "en": "Stöber Turnier Frühling 2027-Götzis"
+    },
+    "source": "Caniva",
+    "link": "https://oekv.caniva.com/event/24194/St%C3%B6ber-Turnier-Fr%C3%BChling-2027-G%C3%B6tzis"
+  },
+  {
     "id": "wusv-universal-2027",
     "league": "WUSV",
     "type": "international",
@@ -915,6 +934,25 @@
     "judges": [
       "M. Fusaro"
     ]
+  },
+  {
+    "id": "ifr-ifr-world-winner-show-2027-05-22",
+    "league": "IFR",
+    "country": "INT",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2027-05-22",
+    "endDate": "2027-05-23",
+    "location": {
+      "es": "Slovakia — www.rtwklub.sk",
+      "en": "Slovakia — www.rtwklub.sk"
+    },
+    "title": {
+      "es": "IFR World Winner Show",
+      "en": "IFR World Winner Show"
+    },
+    "source": "IFR Official (ifrrottweilers.org)",
+    "link": "https://www.ifrrottweilers.org/news/future-events/"
   },
   {
     "id": "fci-world-dog-show-2027-fci-2027-05-27",
@@ -1077,6 +1115,25 @@
       "en": "IFR Campeonato Mundial 2027 (IGP + IFH)"
     },
     "source": "Amigos del Rottweiler (IFR)",
+    "link": "https://www.ifrrottweilers.org/news/future-events/"
+  },
+  {
+    "id": "ifr-ifr-world-championships-igp-ifh-2027-10-25",
+    "league": "IFR",
+    "country": "INT",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2027-10-25",
+    "endDate": "2027-10-30",
+    "location": {
+      "es": "Germany (ADRK)",
+      "en": "Germany (ADRK)"
+    },
+    "title": {
+      "es": "IFR World Championships IGP + IFH",
+      "en": "IFR World Championships IGP + IFH"
+    },
+    "source": "IFR Official (ifrrottweilers.org)",
     "link": "https://www.ifrrottweilers.org/news/future-events/"
   },
   {
