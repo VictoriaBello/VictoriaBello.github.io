@@ -1099,25 +1099,6 @@
     }
   },
   {
-    "id": "ifr-ifr-campeonato-mundial-2027-igp-ifh-2027-10-25",
-    "league": "IFR",
-    "country": "INT",
-    "type": "international",
-    "color": "#D7BDE2",
-    "startDate": "2027-10-25",
-    "endDate": "2027-10-30",
-    "location": {
-      "es": "sede a anunciar",
-      "en": "sede a anunciar"
-    },
-    "title": {
-      "es": "IFR Campeonato Mundial 2027 (IGP + IFH)",
-      "en": "IFR Campeonato Mundial 2027 (IGP + IFH)"
-    },
-    "source": "Amigos del Rottweiler (IFR)",
-    "link": "https://www.ifrrottweilers.org/news/future-events/"
-  },
-  {
     "id": "ifr-ifr-world-championships-igp-ifh-2027-10-25",
     "league": "IFR",
     "country": "INT",
