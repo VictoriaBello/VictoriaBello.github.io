@@ -94,7 +94,13 @@
       "cbpaDesc": "Representante oficial de la WUSV en Brasil para la raza Pastor Alemán. Organiza exposiciones y pruebas de adiestramiento en el país.",
       "cbpaLink": "Sitio oficial del CBPA",
       "cbrpbmDesc": "Consejo de la raza Pastor Belga Malinois en Brasil, miembro activo de la FMBB dentro de la órbita de la CBKC.",
-      "cbrpbmLink": "Referencia en FMBB"
+      "cbrpbmLink": "Referencia en FMBB",
+      "acrrDesc": "Club oficial de la raza Rottweiler en Argentina, afiliado a FCA/FCI y miembro de ADRK e IFR. Organiza exposiciones, pruebas y la Nacional de Cría.",
+      "acrrLink": "Comunidad oficial ACRR",
+      "adrkDesc": "Club matriz de la raza Rottweiler en Alemania. Establece el estándar, la crianza y los campeonatos nacionales de IGP y morfología.",
+      "adrkLink": "Sitio oficial de ADRK",
+      "ifrDesc": "Federación internacional que nuclea a los clubes de Rottweiler del mundo y organiza el Campeonato Mundial de IGP e IFH.",
+      "ifrLink": "Sitio oficial de IFR"
     },
     "resources": {
       "title": "Recursos",
@@ -208,7 +214,13 @@
       "cbpaDesc": "Official WUSV representative in Brazil for the German Shepherd breed. Organizes shows and training trials in the country.",
       "cbpaLink": "Official CBPA website",
       "cbrpbmDesc": "Council for the Belgian Shepherd Malinois breed in Brazil, active FMBB member operating under CBKC.",
-      "cbrpbmLink": "Reference at FMBB"
+      "cbrpbmLink": "Reference at FMBB",
+      "acrrDesc": "Official Rottweiler breed club in Argentina, affiliated with FCA/FCI and member of ADRK and IFR. Organizes shows, trials, and the National Championship.",
+      "acrrLink": "ACRR official community",
+      "adrkDesc": "Parent club of the Rottweiler breed in Germany. Sets the standard, breeding rules, and national IGP and conformation championships.",
+      "adrkLink": "ADRK official website",
+      "ifrDesc": "International federation uniting Rottweiler clubs worldwide and organizing the IGP and IFH World Championships.",
+      "ifrLink": "IFR official website"
     },
     "resources": {
       "title": "Resources",
