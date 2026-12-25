@@ -226,10 +226,27 @@ def merge_events(existing_path: Path, new_events: List[Dict[str, Any]]) -> int:
 
     by_id = {ev["id"]: ev for ev in existing if "id" in ev}
     added = 0
+    def _dedup_key(e: Dict[str, Any]):
+        return (e.get("league"), e.get("startDate"), e.get("endDate"))
+
+    def _is_official_ifr(e: Dict[str, Any]) -> bool:
+        return "ifrrottweilers.org" in str(e.get("source", "")).lower()
+
+    by_key: Dict[Any, Dict[str, Any]] = {}
+    for ev in by_id.values():
+        k = _dedup_key(ev)
+        if k not in by_key or (_is_official_ifr(ev) and not _is_official_ifr(by_key[k])):
+            by_key[k] = ev
+
     for ev in new_events:
-        if ev["id"] not in by_id:
-            by_id[ev["id"]] = ev
+        k = _dedup_key(ev)
+        if k not in by_key:
+            by_key[k] = ev
             added += 1
+        elif _is_official_ifr(ev) and not _is_official_ifr(by_key[k]):
+            by_key[k] = ev
+
+    by_id = {ev["id"]: ev for ev in by_key.values()}
 
     merged = sorted(by_id.values(), key=lambda x: x.get("startDate", ""))
     existing_path.write_text(
