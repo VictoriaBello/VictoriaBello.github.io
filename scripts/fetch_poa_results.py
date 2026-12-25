@@ -1,4 +1,5 @@
 import argparse
+from datetime import datetime
 import io
 import json
 import re
@@ -12,7 +13,7 @@ from pypdf import PdfReader
 
 API_URL = "https://back.clubpoa.com.ar/sistema/noticias/all"
 RESULTS_PATH = Path("data/results.json")
-MIN_YEAR = 2025
+MIN_YEAR = datetime.now().year
 
 KEYWORDS = ("adiestramiento", "igp", "selectiv", "campeonato arg")
 IGNORE_WORDS = ("escuela", "aranceles", "programa", "programacion", "catalogo", "reprogramacion", "pelo corto", "pelo largo", "grupos")
@@ -251,7 +252,7 @@ def validate_totals(items: list[dict]) -> None:
                 )
 
 
-def fetch_poa_results() -> list[dict]:
+def fetch_poa_results(min_year: int = MIN_YEAR) -> list[dict]:
     resp = requests.get(API_URL, timeout=20)
     resp.raise_for_status()
     items = resp.json() if isinstance(resp.json(), list) else resp.json().get("data", [])
@@ -259,7 +260,7 @@ def fetch_poa_results() -> list[dict]:
     collected: list[dict] = []
     for x in items:
         date_str = (x.get("desde") or "")[:10]
-        if not date_str or int(date_str[:4]) < MIN_YEAR:
+        if not date_str or int(date_str[:4]) < min_year:
             continue
 
         titulo = (x.get("titulo") or "").strip()
@@ -321,9 +322,9 @@ def fetch_poa_results() -> list[dict]:
     return collected
 
 
-def merge_into_results(new_items: list[dict]) -> None:
+def merge_into_results(new_items: list[dict], min_year: int = MIN_YEAR) -> None:
     existing = json.loads(RESULTS_PATH.read_text(encoding="utf-8")) if RESULTS_PATH.exists() else []
-    kept = [e for e in existing if not (e.get("league") == "POA" and int(e.get("year") or 0) >= MIN_YEAR)]
+    kept = [e for e in existing if not (e.get("league") == "POA" and int(e.get("year") or 0) >= min_year)]
     combined = kept + new_items
     RESULTS_PATH.write_text(json.dumps(combined, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"POA 2025+: {len(new_items)} bloques | Total en {RESULTS_PATH}: {len(combined)}")
@@ -331,17 +332,18 @@ def merge_into_results(new_items: list[dict]) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Scraper de resultados POA (2025+) usando PDF, Excel y OCR.")
+    parser.add_argument("--since-year", type=int, default=MIN_YEAR, help="Año mínimo a procesar (default: año actual)")
     parser.add_argument("--dry-run", action="store_true", help="Ejecuta el scraper y validaciones sin modificar data/results.json")
     args = parser.parse_args()
 
-    items = fetch_poa_results()
+    items = fetch_poa_results(min_year=args.since_year)
     for it in items:
         print(f"- {it['id']} | {it['year']} | {it['category']} | {len(it['podium'])} filas | {it['title']['es']}")
     validate_totals(items)
     if args.dry_run:
         print(f"[DRY-RUN] {len(items)} bloques procesados; no se modificó {RESULTS_PATH}")
     else:
-        merge_into_results(items)
+        merge_into_results(items, min_year=args.since_year)
 
 
 if __name__ == "__main__":
