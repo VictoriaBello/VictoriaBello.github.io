@@ -1,3 +1,4 @@
+import argparse
 import io
 import json
 import re
@@ -328,9 +329,20 @@ def merge_into_results(new_items: list[dict]) -> None:
     print(f"POA 2025+: {len(new_items)} bloques | Total en {RESULTS_PATH}: {len(combined)}")
 
 
-if __name__ == "__main__":
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Scraper de resultados POA (2025+) usando PDF, Excel y OCR.")
+    parser.add_argument("--dry-run", action="store_true", help="Ejecuta el scraper y validaciones sin modificar data/results.json")
+    args = parser.parse_args()
+
     items = fetch_poa_results()
     for it in items:
         print(f"- {it['id']} | {it['year']} | {it['category']} | {len(it['podium'])} filas | {it['title']['es']}")
     validate_totals(items)
-    merge_into_results(items)
+    if args.dry_run:
+        print(f"[DRY-RUN] {len(items)} bloques procesados; no se modificó {RESULTS_PATH}")
+    else:
+        merge_into_results(items)
+
+
+if __name__ == "__main__":
+    main()
