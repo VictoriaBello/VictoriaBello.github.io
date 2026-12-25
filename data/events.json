@@ -871,6 +871,25 @@
     "link": "https://www.clubpoa.com.ar"
   },
   {
+    "id": "caniva-st-ber-turnier-fr-hling-2027-g-tzis-2027-04-16",
+    "league": "Caniva",
+    "country": "AT",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-04-16",
+    "endDate": "2027-04-18",
+    "location": {
+      "es": "Götzis, AT",
+      "en": "Götzis, AT"
+    },
+    "title": {
+      "es": "Stöber Turnier Frühling 2027-Götzis",
+      "en": "Stöber Turnier Frühling 2027-Götzis"
+    },
+    "source": "Caniva",
+    "link": "https://oekv.caniva.com/event/24194/St%C3%B6ber-Turnier-Fr%C3%BChling-2027-G%C3%B6tzis"
+  },
+  {
     "id": "wusv-universal-2027",
     "league": "WUSV",
     "type": "international",
