@@ -164,6 +164,61 @@ def parse_international_events(soup: BeautifulSoup) -> List[Dict[str, Any]]:
     return events
 
 
+
+IFR_URL = "https://www.ifrrottweilers.org/news/future-events/"
+
+EN_MONTHS = {
+    "january": "01", "february": "02", "march": "03", "april": "04",
+    "may": "05", "june": "06", "july": "07", "august": "08",
+    "september": "09", "october": "10", "november": "11", "december": "12",
+}
+
+
+def parse_ifr_official_events() -> List[Dict[str, Any]]:
+    html = subprocess.check_output(
+        ["curl", "-sL", "--max-time", "20", IFR_URL],
+        text=True,
+        encoding="utf-8",
+    )
+    soup = BeautifulSoup(html, "html.parser")
+    events: List[Dict[str, Any]] = []
+
+    for tr in soup.find_all("tr"):
+        cols = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
+        if len(cols) < 4:
+            continue
+        year, title, location, dates = cols[0], cols[1], re.sub(r"\s+", " ", cols[2]), cols[3]
+        if not re.fullmatch(r"20\d{2}", year) or "upcoming" in dates.lower():
+            continue
+
+        m = re.search(r"(\d{1,2})\s*[–\-]\s*(\d{1,2})\s+([A-Za-z]+)", dates)
+        if not m:
+            continue
+        d1, d2, mon = m.groups()
+        mm = EN_MONTHS.get(mon.lower())
+        if not mm:
+            continue
+
+        start_date = f"{year}-{mm}-{int(d1):02d}"
+        end_date = f"{year}-{mm}-{int(d2):02d}"
+        ev_id = f"ifr-{slugify(title)}-{start_date}"
+
+        events.append({
+            "id": ev_id,
+            "league": "IFR",
+            "country": "INT",
+            "type": "international",
+            "color": "#D7BDE2",
+            "startDate": start_date,
+            "endDate": end_date,
+            "location": {"es": location, "en": location},
+            "title": {"es": title, "en": title},
+            "source": "IFR Official (ifrrottweilers.org)",
+            "link": IFR_URL,
+        })
+
+    return events
+
 def merge_events(existing_path: Path, new_events: List[Dict[str, Any]]) -> int:
     existing: List[Dict[str, Any]] = []
     if existing_path.exists():
@@ -198,9 +253,10 @@ def main():
 
     acrr = parse_acrr_events(soup)
     intl = parse_international_events(soup)
-    all_events = acrr + intl
+    ifr_official = parse_ifr_official_events()
+    all_events = acrr + intl + ifr_official
 
-    print(f"ACRR: {len(acrr)} | Internacional (ADRK/IFR/FCI): {len(intl)} | Total: {len(all_events)}")
+    print(f"ACRR: {len(acrr)} | Intl (ADRK/IFR/FCI): {len(intl)} | IFR Official: {len(ifr_official)} | Total: {len(all_events)}")
     if args.dry_run:
         for ev in all_events:
             print(f"  [{ev['league']}] {ev['startDate']} -> {ev['title']['es']}")
