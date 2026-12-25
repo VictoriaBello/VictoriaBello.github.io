@@ -199,6 +199,14 @@ def parse_igp_tables(html_content: str, source_url: str) -> List[Dict[str, Any]]
             "total": total_score,
             "grade": cell(idx_grade).get_text(" ", strip=True) if cell(idx_grade) else None,
             "score_valid": score_valid,
+            **(
+                {
+                    "computedTotal": a_score + b_score + c_score,
+                    "scoreWarning": f"Suma A+B+C = {a_score + b_score + c_score}; total oficial publicado = {total_score}",
+                }
+                if all(isinstance(v, int) for v in (a_score, b_score, c_score, total_score)) and (a_score + b_score + c_score != total_score)
+                else {}
+            ),
         }
         results.append(record)
 
