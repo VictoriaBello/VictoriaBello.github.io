@@ -13,6 +13,7 @@ PAGE_URLS = [
 
 GROUP_URLS = [
     "https://www.facebook.com/groups/2907105262864444",
+    "https://www.facebook.com/groups/acrr.argentina",
 ]
 
 OUTPUT_FILE = Path("data/facebook_posts.json")
