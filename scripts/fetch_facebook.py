@@ -32,17 +32,67 @@ def run_actor(actor_id: str, payload: dict) -> list[dict]:
         return json.loads(resp.read().decode("utf-8"))
 
 
+NOISE_KEYWORDS = (
+    "feliz navidad",
+    "felices fiestas",
+    "feliz año",
+    "feliz ano",
+    "feliz dia",
+    "feliz día",
+    "buen comienzo",
+)
+
+RANKING_KEYWORDS = ("ranking", "n°1", "nº1", "1°", "podio", "campeón", "campeon")
+RESULT_KEYWORDS = ("resultado", "resultados", "puntaje", "puntuación", "calificación", "exposici", "sieger", "klubsieger", "igp", "bh", "zdp")
+ANNOUNCEMENT_KEYWORDS = ("comunicado", "fe de erratas", "reglamento", "asamblea", "inscripci", "fecha", "juez", "figurante")
+
+
+def extract_images(item: dict) -> list[str]:
+    urls: list[str] = []
+    for m in item.get("media") or []:
+        if isinstance(m, dict):
+            u = m.get("thumbnail") or m.get("image") or m.get("url") or (m.get("photo_image") or {}).get("uri")
+            if u:
+                urls.append(u)
+    for a in item.get("attachments") or []:
+        if isinstance(a, dict):
+            u = a.get("thumbnail") or a.get("image") or (a.get("media") or {}).get("image", {}).get("uri")
+            if u:
+                urls.append(u)
+    # deduplicar manteniendo orden
+    return list(dict.fromkeys(urls))
+
+
+def classify_post(text: str, has_images: bool) -> str | None:
+    t = text.lower()
+    if any(k in t for k in NOISE_KEYWORDS) and not any(k in t for k in RANKING_KEYWORDS + RESULT_KEYWORDS):
+        return None
+    if any(k in t for k in RANKING_KEYWORDS):
+        return "ranking"
+    if any(k in t for k in RESULT_KEYWORDS):
+        return "result"
+    if any(k in t for k in ANNOUNCEMENT_KEYWORDS):
+        return "announcement"
+    return "image_pending_ocr" if has_images else None
+
+
 def normalize_posts(items: list[dict], source_type: str) -> list[dict]:
     results = []
     for item in items:
         text = (item.get("text") or "").strip()
-        if not text:
+        images = extract_images(item)
+        if not text and not images:
+            continue
+        category = classify_post(text, bool(images))
+        if category is None:
             continue
         results.append({
             "source_type": source_type,
+            "category": category,
             "source_url": item.get("facebookUrl") or item.get("pageName") or "",
             "post_url": item.get("url") or item.get("topLevelUrl") or "",
             "text": text,
+            "images": images,
             "time": item.get("time") or item.get("timestamp") or "",
             "likes": item.get("likes") or item.get("likesCount") or 0,
             "comments": item.get("comments") or item.get("commentsCount") or 0,
