@@ -30,6 +30,16 @@
     <main class="container">
         <div class="content">
             <h2 data-i18n="news.title">Últimas noticias del mundo IGP</h2>
+            <div id="news-filters" style="display:flex;flex-wrap:wrap;gap:0.5rem;margin:1rem 0 1.2rem 0;">
+                <input type="search" id="news-search" placeholder="Buscar noticia, fuente..." style="flex:1 1 220px;min-width:0;padding:0.45rem 0.65rem;border:1px solid #ccc;border-radius:6px;font-size:0.95rem;">
+                <select id="news-category" style="padding:0.45rem 0.65rem;border:1px solid #ccc;border-radius:6px;font-size:0.95rem;background:#fff;">
+                    <option value="">Todas las categorías</option>
+                </select>
+                <select id="news-source" style="padding:0.45rem 0.65rem;border:1px solid #ccc;border-radius:6px;font-size:0.95rem;background:#fff;">
+                    <option value="">Todas las fuentes</option>
+                </select>
+                <button type="button" id="news-reset" style="padding:0.45rem 0.8rem;border:1px solid #ccc;border-radius:6px;background:#f5f5f5;cursor:pointer;font-size:0.9rem;">Limpiar</button>
+            </div>
             <div id="news-list"></div>
         </div>
     </main>

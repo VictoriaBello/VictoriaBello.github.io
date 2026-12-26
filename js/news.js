@@ -1,10 +1,73 @@
 document.addEventListener('DOMContentLoaded', () => {
   const list = document.getElementById('news-list');
+  const searchInput = document.getElementById('news-search');
+  const categorySelect = document.getElementById('news-category');
+  const sourceSelect = document.getElementById('news-source');
+  const resetBtn = document.getElementById('news-reset');
   if (!list) return;
   const limit = parseInt(list.dataset.limit || '0', 10);
 
   let items = [];
+  let activeQuery = '';
+  let activeCategory = '';
+  let activeSource = '';
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
+
+  const labels = {
+    es: {
+      searchPlaceholder: 'Buscar noticia, fuente...',
+      allCategories: 'Todas las categorías',
+      allSources: 'Todas las fuentes',
+      reset: 'Limpiar',
+      source: 'Fuente:',
+      empty: 'No hay noticias cargadas todavía.',
+      noResults: 'No hay noticias para este filtro.'
+    },
+    en: {
+      searchPlaceholder: 'Search news, source...',
+      allCategories: 'All categories',
+      allSources: 'All sources',
+      reset: 'Clear',
+      source: 'Source:',
+      empty: 'No news posted yet.',
+      noResults: 'No news for this filter.'
+    }
+  };
+
+  function getCategory(n, lang) {
+    if (!n.category) return '';
+    return typeof n.category === 'object' ? (n.category[lang] || n.category.es || '') : n.category;
+  }
+
+  function updateFilterLabels() {
+    const lang = activeLang === 'en' ? 'en' : 'es';
+    const t = labels[lang];
+    if (searchInput) searchInput.placeholder = t.searchPlaceholder;
+    if (categorySelect && categorySelect.options.length > 0) categorySelect.options[0].textContent = t.allCategories;
+    if (sourceSelect && sourceSelect.options.length > 0) sourceSelect.options[0].textContent = t.allSources;
+    if (resetBtn) resetBtn.textContent = t.reset;
+  }
+
+  function populateSelects() {
+    const lang = activeLang === 'en' ? 'en' : 'es';
+    const t = labels[lang];
+    const categories = [...new Set(items.map(n => getCategory(n, lang)).filter(Boolean))].sort();
+    const sources = [...new Set(items.map(n => n.source).filter(Boolean))].sort();
+
+    if (categorySelect) {
+      categorySelect.innerHTML = `<option value="">${t.allCategories}</option>` +
+        categories.map(c => `<option value="${c}">${c}</option>`).join('');
+      categorySelect.value = categories.includes(activeCategory) ? activeCategory : '';
+      activeCategory = categorySelect.value;
+    }
+
+    if (sourceSelect) {
+      sourceSelect.innerHTML = `<option value="">${t.allSources}</option>` +
+        sources.map(s => `<option value="${s}">${s}</option>`).join('');
+      sourceSelect.value = sources.includes(activeSource) ? activeSource : '';
+      activeSource = sourceSelect.value;
+    }
+  }
 
   function mapFacebookPost(p) {
     const date = (p.time || '').slice(0, 10);
@@ -41,6 +104,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       items = [...newsData, ...fbItems];
       items.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+      populateSelects();
+      updateFilterLabels();
       renderNews();
     } catch (err) {
       console.error('Error cargando noticias:', err);
@@ -55,29 +120,83 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderNews() {
     const lang = activeLang === 'en' ? 'en' : 'es';
-    const sourceLabel = lang === 'en' ? 'Source:' : 'Fuente:';
+    const t = labels[lang];
 
     if (!items.length) {
-      list.innerHTML = `<p>${lang === 'en' ? 'No news posted yet.' : 'No hay noticias cargadas todavía.'}</p>`;
+      list.innerHTML = `<p>${t.empty}</p>`;
       return;
     }
 
-    const toRender = limit > 0 ? items.slice(0, limit) : items;
+    const q = activeQuery.toLowerCase();
+    const filtered = items.filter(n => {
+      const cat = getCategory(n, lang);
+      if (activeCategory && cat !== activeCategory) return false;
+      if (activeSource && (n.source || '') !== activeSource) return false;
+      if (q) {
+        const titleStr = typeof n.title === 'object' ? `${n.title.es || ''} ${n.title.en || ''}` : (n.title || '');
+        const sumStr = typeof n.summary === 'object' ? `${n.summary.es || ''} ${n.summary.en || ''}` : (n.summary || '');
+        const hay = `${titleStr} ${sumStr} ${cat} ${n.source || ''}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (!filtered.length) {
+      list.innerHTML = `<p style="color:#777;">${t.noResults}</p>`;
+      return;
+    }
+
+    const toRender = limit > 0 ? filtered.slice(0, limit) : filtered;
     list.innerHTML = toRender.map(n => `
       <article class="news-item">
         <div class="news-meta">
-          <span class="news-category">${n.category[lang] || n.category.es}</span>
+          <span class="news-category">${getCategory(n, lang)}</span>
           <span class="news-date">${formatDate(n.date, lang)}</span>
         </div>
         <h3>${n.title[lang] || n.title.es}</h3>
         <p>${n.summary[lang] || n.summary.es}</p>
-        ${n.link ? `<p class="news-source"><strong>${sourceLabel}</strong> <a href="${n.link}" target="_blank" rel="noopener">${n.source || n.link}</a></p>` : ''}
+        ${n.link ? `<p class="news-source"><strong>${t.source}</strong> <a href="${n.link}" target="_blank" rel="noopener">${n.source || n.link}</a></p>` : ''}
       </article>
     `).join('');
   }
 
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      activeQuery = e.target.value.trim();
+      renderNews();
+    });
+  }
+
+  if (categorySelect) {
+    categorySelect.addEventListener('change', (e) => {
+      activeCategory = e.target.value;
+      renderNews();
+    });
+  }
+
+  if (sourceSelect) {
+    sourceSelect.addEventListener('change', (e) => {
+      activeSource = e.target.value;
+      renderNews();
+    });
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      activeQuery = '';
+      activeCategory = '';
+      activeSource = '';
+      if (searchInput) searchInput.value = '';
+      if (categorySelect) categorySelect.value = '';
+      if (sourceSelect) sourceSelect.value = '';
+      renderNews();
+    });
+  }
+
   document.addEventListener('langChanged', (e) => {
     activeLang = e.detail.lang;
+    populateSelects();
+    updateFilterLabels();
     renderNews();
   });
 
