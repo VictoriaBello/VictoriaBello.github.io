@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <div class="event-details">
             <p>${loc}</p>
-            ${podiumRows ? `<table style="width:100%;border-collapse:collapse;margin-top:0.5rem;font-size:0.9rem;"><tbody>${podiumRows}</tbody></table>` : ''}
+            ${podiumRows ? `<div class="table-scroll"><table style="width:100%;border-collapse:collapse;margin-top:0.5rem;font-size:0.9rem;"><tbody>${podiumRows}</tbody></table></div>` : ''}
           </div>
         </div>
       `;
