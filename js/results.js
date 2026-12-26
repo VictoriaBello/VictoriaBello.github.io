@@ -1,29 +1,95 @@
 document.addEventListener('DOMContentLoaded', () => {
   const container = document.getElementById('results-container');
   const filterBtns = document.querySelectorAll('#results-filters .filter-btn');
+  const searchInput = document.getElementById('results-search');
+  const leagueSelect = document.getElementById('results-league');
+  const categorySelect = document.getElementById('results-category');
+  const resetBtn = document.getElementById('results-reset');
   if (!container) return;
 
   let results = [];
   let activeScope = 'all';
+  let activeQuery = '';
+  let activeLeague = '';
+  let activeCategory = '';
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
 
   const labels = {
-    es: { all: 'Todos', national: 'Nacional', international: 'Internacional' },
-    en: { all: 'All', national: 'National', international: 'International' }
+    es: {
+      all: 'Todos',
+      national: 'Nacional',
+      international: 'Internacional',
+      searchPlaceholder: 'Buscar perro, guía, título, país...',
+      allLeagues: 'Todas las ligas',
+      allCategories: 'Todos los niveles',
+      reset: 'Limpiar',
+      noResults: 'No hay resultados para este filtro.'
+    },
+    en: {
+      all: 'All',
+      national: 'National',
+      international: 'International',
+      searchPlaceholder: 'Search dog, handler, title, country...',
+      allLeagues: 'All leagues',
+      allCategories: 'All levels',
+      reset: 'Clear',
+      noResults: 'No results for this filter.'
+    }
   };
 
   function updateFilterLabels() {
     const lang = activeLang === 'en' ? 'en' : 'es';
+    const t = labels[lang];
     filterBtns.forEach(btn => {
       const scope = btn.dataset.scope;
-      if (labels[lang][scope]) btn.textContent = labels[lang][scope];
+      if (t[scope]) btn.textContent = t[scope];
     });
+    if (searchInput) searchInput.placeholder = t.searchPlaceholder;
+    if (leagueSelect && leagueSelect.options.length > 0) leagueSelect.options[0].textContent = t.allLeagues;
+    if (categorySelect && categorySelect.options.length > 0) categorySelect.options[0].textContent = t.allCategories;
+    if (resetBtn) resetBtn.textContent = t.reset;
+  }
+
+  function populateSelects() {
+    const lang = activeLang === 'en' ? 'en' : 'es';
+    const t = labels[lang];
+    const leagues = [...new Set(results.map(r => r.league).filter(Boolean))].sort();
+    const categories = [...new Set(results.map(r => r.category).filter(Boolean))].sort();
+
+    if (leagueSelect) {
+      leagueSelect.innerHTML = `<option value="">${t.allLeagues}</option>` +
+        leagues.map(l => `<option value="${l}">${l}</option>`).join('');
+      leagueSelect.value = activeLeague;
+    }
+
+    if (categorySelect) {
+      categorySelect.innerHTML = `<option value="">${t.allCategories}</option>` +
+        categories.map(c => `<option value="${c}">${c}</option>`).join('');
+      categorySelect.value = activeCategory;
+    }
+  }
+
+  function matchesQuery(item, q) {
+    if (!q) return true;
+    const norm = q.toLowerCase();
+    const titleStr = typeof item.title === 'object' ? `${item.title.es || ''} ${item.title.en || ''}` : (item.title || '');
+    const locStr = typeof item.location === 'object' ? `${item.location.es || ''} ${item.location.en || ''}` : (item.location || '');
+    const baseText = `${titleStr} ${locStr} ${item.league || ''} ${item.category || ''} ${item.source || ''} ${item.judge || ''}`.toLowerCase();
+    if (baseText.includes(norm)) return true;
+
+    if (Array.isArray(item.podium)) {
+      return item.podium.some(p =>
+        `${p.dog || ''} ${p.handler || ''} ${p.country || ''} ${p.breed || ''} ${p.rating || ''}`.toLowerCase().includes(norm)
+      );
+    }
+    return false;
   }
 
   async function loadResults() {
     try {
       const res = await fetch('data/results.json');
       results = await res.json();
+      populateSelects();
       updateFilterLabels();
       renderResults();
     } catch (err) {
@@ -35,12 +101,16 @@ document.addEventListener('DOMContentLoaded', () => {
     const lang = activeLang === 'en' ? 'en' : 'es';
     container.innerHTML = '';
 
-    const filtered = activeScope === 'all'
-      ? results
-      : results.filter(item => item.scope === activeScope);
+    const filtered = results.filter(item => {
+      if (activeScope !== 'all' && item.scope !== activeScope) return false;
+      if (activeLeague && item.league !== activeLeague) return false;
+      if (activeCategory && item.category !== activeCategory) return false;
+      if (!matchesQuery(item, activeQuery)) return false;
+      return true;
+    });
 
     if (filtered.length === 0) {
-      container.innerHTML = `<p style="color:#777;">${lang === 'en' ? 'No results for this filter.' : 'No hay resultados para este filtro.'}</p>`;
+      container.innerHTML = `<p style="color:#777;">${labels[lang].noResults}</p>`;
       return;
     }
 
@@ -56,28 +126,30 @@ document.addEventListener('DOMContentLoaded', () => {
       let rows = '';
       if (item.podium && item.podium.length > 0) {
         rows = `
-          <table style="width:100%;border-collapse:collapse;margin-top:0.8rem;font-size:0.9rem;">
-            <thead>
-              <tr style="border-bottom:1px solid #ddd;text-align:left;">
-                <th style="padding:4px;">#</th>
-                <th style="padding:4px;">${lang === 'en' ? 'Handler' : 'Guía'}</th>
-                <th style="padding:4px;">${lang === 'en' ? 'Dog' : 'Perro'}</th>
-                <th style="padding:4px;">A / B / C</th>
-                <th style="padding:4px;">Total</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${item.podium.map(p => `
-                <tr style="border-bottom:1px solid #f0f0f0;">
-                  <td style="padding:4px;"><strong>${p.place}°</strong></td>
-                  <td style="padding:4px;">${p.handler} (${p.country})</td>
-                  <td style="padding:4px;">${p.dog}</td>
-                  <td style="padding:4px;">${p.a ?? '-'} / ${p.b ?? '-'} / ${p.c ?? '-'}</td>
-                  <td style="padding:4px;"><strong>${p.total ?? '-'}</strong> ${p.rating || ''}${p.scoreWarning ? ` <span title="${p.scoreWarning}" style="display:inline-block;margin-left:4px;padding:1px 6px;border-radius:4px;font-size:0.75em;background:#fff3cd;color:#856404;border:1px solid #ffeeba;">⚠ ${p.computedTotal} calc.</span>` : ''}${p.scoreWarning && item.link ? ` <a href="${item.link}" target="_blank" rel="noopener noreferrer" style="font-size:0.75em;margin-left:4px;">fuente oficial</a>` : ''}</td>
+          <div style="overflow-x:auto;">
+            <table style="width:100%;border-collapse:collapse;margin-top:0.8rem;font-size:0.9rem;">
+              <thead>
+                <tr style="border-bottom:1px solid #ddd;text-align:left;">
+                  <th style="padding:4px;">#</th>
+                  <th style="padding:4px;">${lang === 'en' ? 'Handler' : 'Guía'}</th>
+                  <th style="padding:4px;">${lang === 'en' ? 'Dog' : 'Perro'}</th>
+                  <th style="padding:4px;">A / B / C</th>
+                  <th style="padding:4px;">Total</th>
                 </tr>
-              `).join('')}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                ${item.podium.map(p => `
+                  <tr style="border-bottom:1px solid #f0f0f0;">
+                    <td style="padding:4px;"><strong>${p.place}°</strong></td>
+                    <td style="padding:4px;">${p.handler} (${p.country})</td>
+                    <td style="padding:4px;">${p.dog}</td>
+                    <td style="padding:4px;">${p.a ?? '-'} / ${p.b ?? '-'} / ${p.c ?? '-'}</td>
+                    <td style="padding:4px;"><strong>${p.total ?? '-'}</strong> ${p.rating || ''}${p.scoreWarning ? ` <span title="${p.scoreWarning}" style="display:inline-block;margin-left:4px;padding:1px 6px;border-radius:4px;font-size:0.75em;background:#fff3cd;color:#856404;border:1px solid #ffeeba;">⚠ ${p.computedTotal} calc.</span>` : ''}${p.scoreWarning && item.link ? ` <a href="${item.link}" target="_blank" rel="noopener noreferrer" style="font-size:0.75em;margin-left:4px;">fuente oficial</a>` : ''}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
         `;
       }
 
@@ -105,6 +177,41 @@ document.addEventListener('DOMContentLoaded', () => {
       renderResults();
     });
   });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      activeQuery = e.target.value.trim();
+      renderResults();
+    });
+  }
+
+  if (leagueSelect) {
+    leagueSelect.addEventListener('change', (e) => {
+      activeLeague = e.target.value;
+      renderResults();
+    });
+  }
+
+  if (categorySelect) {
+    categorySelect.addEventListener('change', (e) => {
+      activeCategory = e.target.value;
+      renderResults();
+    });
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      activeScope = 'all';
+      activeQuery = '';
+      activeLeague = '';
+      activeCategory = '';
+      filterBtns.forEach(b => b.classList.toggle('active', b.dataset.scope === 'all'));
+      if (searchInput) searchInput.value = '';
+      if (leagueSelect) leagueSelect.value = '';
+      if (categorySelect) categorySelect.value = '';
+      renderResults();
+    });
+  }
 
   document.addEventListener('langChanged', (e) => {
     activeLang = e.detail.lang;
