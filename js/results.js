@@ -127,7 +127,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (item.podium && item.podium.length > 0) {
         rows = `
           <div style="overflow-x:auto;">
-            <table style="width:100%;border-collapse:collapse;margin-top:0.8rem;font-size:0.9rem;">
+            <div class="table-scroll"><table style="width:100%;border-collapse:collapse;margin-top:0.8rem;font-size:0.9rem;">
               <thead>
                 <tr style="border-bottom:1px solid #ddd;text-align:left;">
                   <th style="padding:4px;">#</th>
@@ -148,7 +148,7 @@ document.addEventListener('DOMContentLoaded', () => {
                   </tr>
                 `).join('')}
               </tbody>
-            </table>
+            </table></div>
           </div>
         `;
       }

@@ -942,3 +942,54 @@ header.home-header nav a {
     font-size: 0.88rem !important;
   }
 }
+
+/* ===== Fix overflow mobile tarjetas (issue #136) ===== */
+.event-card {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.event-card .event-header,
+.event-card .event-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.event-card .event-title,
+.event-card h4 {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.event-card .event-flag,
+.event-card img.flag {
+  flex-shrink: 0;
+}
+
+.table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 600px) {
+  .event-card {
+    padding: 0.85rem;
+  }
+
+  .event-card table {
+    font-size: 0.82rem;
+  }
+
+  .event-card table th,
+  .event-card table td {
+    padding: 4px 6px;
+  }
+}
