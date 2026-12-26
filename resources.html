@@ -5,13 +5,55 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Recursos - IGP News Argentina</title>
     <link rel="stylesheet" href="styles/styles.css">
+    <style>
+        .rules-index {
+            margin-top: 2rem;
+            padding: 1.25rem;
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+        }
+        .rules-index-search {
+            width: 100%;
+            max-width: 420px;
+            padding: 0.55rem 0.75rem;
+            margin: 0.75rem 0 1rem;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 0.95rem;
+        }
+        .rule-section {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            margin-bottom: 0.65rem;
+            padding: 0.65rem 0.9rem;
+        }
+        .rule-section summary {
+            cursor: pointer;
+            font-weight: 600;
+            color: #111827;
+        }
+        .rule-section ul {
+            margin: 0.6rem 0 0.25rem 1.2rem;
+            padding: 0;
+            color: #374151;
+            line-height: 1.5;
+        }
+        .rule-empty {
+            display: none;
+            color: #6b7280;
+            font-style: italic;
+            margin-top: 0.5rem;
+        }
+    </style>
 </head>
 <body>
     <header>
         <div class="header-top">
             <a href="index.html" class="logo-link"><img class="logo-img" src="images/logo.png" alt="IGP News Logo"></a>
             <div class="logo-text">IGP News - Argentina</div>
-                    <div class="language-switcher">
+            <div class="language-switcher">
                 <a href="#" data-set-lang="es">ES</a> | <a href="#" data-set-lang="en">EN</a> | <a href="#" data-set-lang="pt">PT</a>
             </div>
         </div>
@@ -51,6 +93,74 @@
                     <a href="https://www.rsce.es/wp-content/uploads/2026/08/Presentacion_nuevo_Reglamento_IGP_2026.pdf" target="_blank" data-i18n="resources.viewPdf">Ver PDF</a>
                 </div>
             </div>
+
+            <section class="rules-index" aria-label="Índice rápido del reglamento FCI-IGP 2025">
+                <h3>Índice rápido — Reglamento FCI-IGP 2025</h3>
+                <p>Buscá un tema o desplegá cada sección. Referencia basada en <a href="https://www.fci.be/medias/UTI-REG-IGP-en-2025-22401.pdf" target="_blank">UTI-REG-IGP-en-2025-22401.pdf</a>.</p>
+                <input id="rulesSearch" class="rules-index-search" type="search" placeholder="Filtrar (ej: rastreo, obediencia, protección, puntos, BH)...">
+
+                <details class="rule-section" data-keywords="general requisitos edad inscripcion chip carnet microchip">
+                    <summary>1. Disposiciones generales y requisitos</summary>
+                    <ul>
+                        <li>Edad mínima por nivel (BH/VT, IGP 1, IGP 2, IGP 3, IFH).</li>
+                        <li>Identificación obligatoria (microchip/tatuaje) y libreta de trabajo.</li>
+                        <li>Bienestar animal, equipamiento permitido y causas de descalificación.</li>
+                    </ul>
+                </details>
+
+                <details class="rule-section" data-keywords="calificaciones puntos nota puntaje excelente muy bueno bueno suficiente insuficiente">
+                    <summary>2. Sistema de puntaje y calificaciones</summary>
+                    <ul>
+                        <li>Máximo por sección: <strong>A = 100</strong>, <strong>B = 100</strong>, <strong>C = 100</strong> (Total = 300).</li>
+                        <li>Mínimo para aprobar: 70 puntos en cada sección (en C se evalúa además TSB: <em>a</em> / <em>vh</em> / <em>ng</em>).</li>
+                        <li>Escala: 286–300 Excelente (V), 270–285 Muy Bueno (SG), 240–269 Bueno (G), 210–239 Suficiente (B), <210 Insuficiente (M).</li>
+                    </ul>
+                </details>
+
+                <details class="rule-section" data-keywords="bh vt companion dog perro de compania sociabilidad trafico">
+                    <summary>3. BH/VT (Prueba de perro de compañía y tráfico)</summary>
+                    <ul>
+                        <li>Prerrequisito para competir en IGP 1.</li>
+                        <li>Parte de obediencia en pista + prueba de indiferencia/tráfico en entorno externo.</li>
+                    </ul>
+                </details>
+
+                <details class="rule-section" data-keywords="seccion a tracking rastreo huella objetos trazador antiguedad">
+                    <summary>4. Sección A — Rastreo (Tracking)</summary>
+                    <ul>
+                        <li><strong>IGP 1:</strong> rastro propio (~300 pasos, 2 ángulos, 2 objetos, 20 min).</li>
+                        <li><strong>IGP 2:</strong> rastro ajeno (~400 pasos, 2 ángulos, 2 objetos, 30 min).</li>
+                        <li><strong>IGP 3:</strong> rastro ajeno (~600 pasos, 4 ángulos, 3 objetos, 60 min).</li>
+                    </ul>
+                </details>
+
+                <details class="rule-section" data-keywords="seccion b obedience obediencia junto sentado echado parado aportacion salto empalizada envio">
+                    <summary>5. Sección B — Obediencia (Obedience)</summary>
+                    <ul>
+                        <li>Seguimiento (con y sin correa según nivel), sentado/echado/parado en marcha.</li>
+                        <li>Aportaciones en plano, valla (1 m) y empalizada (1.80 m).</li>
+                        <li>Envío adelante con echado y permanencia echado bajo distracción.</li>
+                    </ul>
+                </details>
+
+                <details class="rule-section" data-keywords="seccion c protection proteccion figurante manga revier ladrido escape ataque transporte">
+                    <summary>6. Sección C — Protección (Protection)</summary>
+                    <ul>
+                        <li>Búsqueda del figurante (revier), ladrido y contención (hold & bark).</li>
+                        <li>Prevención de intento de escape, defensa, conducción y ataque lanzado.</li>
+                        <li>Evaluación de instinto, seguridad y resistencia (TSB).</li>
+                    </ul>
+                </details>
+
+                <details class="rule-section" data-keywords="ifh ifh-v igp-fh rastreo especial">
+                    <summary>7. Pruebas especiales (IFH / IGP-FH)</summary>
+                    <ul>
+                        <li>IFH-V, IFH 1, IFH 2 e IGP-FH: rastros largos con cruces y mayor antigüedad.</li>
+                    </ul>
+                </details>
+
+                <p id="rulesEmpty" class="rule-empty">No se encontraron secciones para esa búsqueda.</p>
+            </section>
         </div>
     </div>
 
@@ -61,6 +171,29 @@
     </footer>
 
     <script src="js/i18n.js"></script>
+    <script>
+        (function() {
+            const input = document.getElementById('rulesSearch');
+            const sections = Array.from(document.querySelectorAll('.rule-section'));
+            const empty = document.getElementById('rulesEmpty');
+            if (!input) return;
+
+            input.addEventListener('input', function() {
+                const q = input.value.trim().toLowerCase();
+                let visible = 0;
+                sections.forEach(sec => {
+                    const haystack = (sec.textContent + ' ' + (sec.dataset.keywords || '')).toLowerCase();
+                    const match = !q || haystack.includes(q);
+                    sec.style.display = match ? '' : 'none';
+                    if (match) {
+                        visible++;
+                        if (q) sec.open = true;
+                    }
+                });
+                empty.style.display = visible === 0 ? 'block' : 'none';
+            });
+        })();
+    </script>
     <script data-goatcounter="https://igpnews.goatcounter.com/count"
             async src="//gc.zgo.at/count.js"></script>
 </body>
