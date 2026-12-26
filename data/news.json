@@ -1,16 +1,5 @@
 [
   {
-    "id": "chilcoa-seminario-2027",
-    "date": "2027-01-23",
-    "league": "CHILCOA",
-    "title": {
-      "es": "Seminario de Adiestramiento CHILCOA 2027 (Axel Haleby, Peter Verachtert y Luis Jara)",
-      "en": "CHILCOA 2027 Training Seminar (Axel Haleby, Peter Verachtert & Luis Jara)"
-    },
-    "source": "CHILCOA / Oveman",
-    "link": "https://oveman.cl/2026/12/14/seminario-de-adiestramiento-23-enero-2027-chilcoa/"
-  },
-  {
     "id": "poa-news-395",
     "date": "2026-08-31",
     "category": {
@@ -81,24 +70,6 @@
     },
     "source": "Club POA",
     "link": "https://clubpoa.com.ar/ultimas-noticias/sieger-argentino-2026--programa"
-  },
-  {
-    "id": "poa-news-357",
-    "date": "2026-01-28",
-    "category": {
-      "es": "Nacional",
-      "en": "National"
-    },
-    "title": {
-      "es": "Comunicado a socios 28-01-26",
-      "en": "Comunicado a socios 28-01-26"
-    },
-    "summary": {
-      "es": "Ejemplares de adiestramiento y cría.",
-      "en": "Ejemplares de adiestramiento y cría."
-    },
-    "source": "Club POA",
-    "link": "https://clubpoa.com.ar/ultimas-noticias/comunicado-a-socios-280126"
   },
   {
     "id": "poa-news-337",
@@ -191,42 +162,6 @@
     "link": "https://clubpoa.com.ar/ultimas-noticias/informes-estadsticos-sieger-2025"
   },
   {
-    "id": "poa-news-294",
-    "date": "2025-04-25",
-    "category": {
-      "es": "Nacional",
-      "en": "National"
-    },
-    "title": {
-      "es": "Escuela de Adiestramiento",
-      "en": "Escuela de Adiestramiento"
-    },
-    "summary": {
-      "es": "¡Transforma la Obediencia de Tu Perro! Escuela de Adiestramiento POA",
-      "en": "¡Transforma la Obediencia de Tu Perro! Escuela de Adiestramiento POA"
-    },
-    "source": "Club POA",
-    "link": "https://clubpoa.com.ar/ultimas-noticias/escuela-de-adiestramiento"
-  },
-  {
-    "id": "poa-news-288",
-    "date": "2025-04-09",
-    "category": {
-      "es": "Nacional",
-      "en": "National"
-    },
-    "title": {
-      "es": "Canal YOUTUBE de POA oficial",
-      "en": "Canal YOUTUBE de POA oficial"
-    },
-    "summary": {
-      "es": "Preparte para disfrutar del Sieger Argentino 2025",
-      "en": "Preparte para disfrutar del Sieger Argentino 2025"
-    },
-    "source": "Club POA",
-    "link": "https://clubpoa.com.ar/ultimas-noticias/canal-youtube-de-poa-oficial"
-  },
-  {
     "id": "poa-news-292",
     "date": "2025-04-05",
     "category": {
@@ -279,5 +214,175 @@
     },
     "source": "Club POA",
     "link": "https://clubpoa.com.ar/ultimas-noticias/sieger-argentino-2025"
+  },
+  {
+    "id": "rss-f94127e71741",
+    "date": "2026-11-22",
+    "source": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HbW0zN2t2RTZBMDNFU2l3SHo0VVdybUxNMndQZ3lBOHRGQkdVSVRjR2VVOUdRcnVyX19ZSWhZN01WTjlhTFhLUWZKbFFDM2hMVGZxQTlISEpiYWM?oc=5",
+    "lang": "en",
+    "status": "approved",
+    "title": {
+      "es": "Pets: Choke collars, doggy daycare and microchipping - what animal welfare reform means for you - BBC",
+      "en": "Pets: Choke collars, doggy daycare and microchipping - what animal welfare reform means for you - BBC"
+    },
+    "summary": {
+      "es": "Pets: Choke collars, doggy daycare and microchipping - what animal welfare reform means for you BBC",
+      "en": "Pets: Choke collars, doggy daycare and microchipping - what animal welfare reform means for you BBC"
+    },
+    "fetched_at": "2026-12-26T17:35:03Z"
+  },
+  {
+    "id": "rss-9df5d51dff29",
+    "date": "2026-11-19",
+    "source": "The Irish News",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMDdRN1gtRWU3UjJtQnQybFUwaWJ6TWpWRlkzQWZUdl95el95TUdDRXo5Q1ZtLXlQY2x2SlRmUWlIS2Z3T0NNcXFENmhBUHhYQ1A4dkRVZkcxYkhoa2todXUydUttcF9UaVZFWWFnZ0IwMC0wUzZad1BKRE1pYVVDZTVLaHVDcTFGSDBrbURpTFJ1V0xsOWd0ZkRXUG5rdno5dTQ4LUhtNkhUMUlMVno5WVBQN2xLd3ZxM0xGNFNWdWU5VEJFVUFYV1ZrX1JMTUVfWDNsRDQxbTRTMGowRmRr?oc=5",
+    "lang": "en",
+    "status": "approved",
+    "title": {
+      "es": "Ban on electronic shock collars for dogs in Northern Ireland announced - The Irish News",
+      "en": "Ban on electronic shock collars for dogs in Northern Ireland announced - The Irish News"
+    },
+    "summary": {
+      "es": "Ban on electronic shock collars for dogs in Northern Ireland announced The Irish News",
+      "en": "Ban on electronic shock collars for dogs in Northern Ireland announced The Irish News"
+    },
+    "fetched_at": "2026-12-26T17:35:03Z"
+  },
+  {
+    "id": "rss-421ec35e45ff",
+    "date": "2026-11-26",
+    "source": "Dogs Today Magazine",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVUhRRFdjcjR6MjV0VWRQa2NQTVR3RUh5X2pnUmRndEV6Sllya3RmWGpLQnpPRHJRTXhoMDdLX1dwUTJ5bTFnNUNUM0RidmFrS0dlU0U1MDlxT1BONTBTaWJwZGVrMEhRY0xJNVRwczBnWkRuY3hrN0t0bUpzbWlpTHhlMTVldk5FNm9uaFozYkNSQ0M2Z1d1c2h2bGhCTVV6NVBuTThrWkQ3dW5tMVRRekJQWFVQOF90QkthNElUTTNrX0JqM1NiN3pkd0loekxGRU4tcVRIYnRJb2dPVEVhUDc2ckVtd0gtN2c?oc=5",
+    "lang": "en",
+    "status": "approved",
+    "title": {
+      "es": "Calls for dog shock collars to be banned in England and Scotland, as Northern Ireland set to outlaw the devices - Dogs Today Magazine",
+      "en": "Calls for dog shock collars to be banned in England and Scotland, as Northern Ireland set to outlaw the devices - Dogs Today Magazine"
+    },
+    "summary": {
+      "es": "Calls for dog shock collars to be banned in England and Scotland, as Northern Ireland set to outlaw the devices Dogs Today Magazine",
+      "en": "Calls for dog shock collars to be banned in England and Scotland, as Northern Ireland set to outlaw the devices Dogs Today Magazine"
+    },
+    "fetched_at": "2026-12-26T17:35:03Z"
+  },
+  {
+    "id": "rss-050297356271",
+    "date": "2026-04-02",
+    "source": "Kennelliitto",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSGVUdTlfT25pa0JhSUgtVTlEMTExakppdTZieHd2OGhuQjhyNlJOSU9vWUYyRTBUUGt5UUFXWWs0SnVEUzY0QmR3MU8zSVRuRFVLZVVYMmUtaVFfRE82SnFwa2Q0dUp1NjZMTWRqZzZ5RFpoTVh5N3I1R0xUU1ZSc2hjLS1FRThveWVqLVhaWkZTMmZ2dGp3a21TZw?oc=5",
+    "lang": "en",
+    "status": "approved",
+    "title": {
+      "es": "Processing of the EU dog and cat regulation in its final stages - Kennelliitto",
+      "en": "Processing of the EU dog and cat regulation in its final stages - Kennelliitto"
+    },
+    "summary": {
+      "es": "Processing of the EU dog and cat regulation in its final stages Kennelliitto",
+      "en": "Processing of the EU dog and cat regulation in its final stages Kennelliitto"
+    },
+    "fetched_at": "2026-12-26T17:35:03Z"
+  },
+  {
+    "id": "rss-425ca0ed1577",
+    "date": "2026-10-09",
+    "source": "Diario Veterinario",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc3RHNDBPaFNPemFaTWxfU1R2SkdKT1AwdE1tVUZ3eS1PRU0zOW9CQjlLQUViZ0ZWV3FYMVkwNWdQSXVBU1BQTFJyU1pwbnZoUWM2RWtnanJ5TmRiQmJSdTZfcjJUVm83U1RxRUVxYkFIUmdVUE5BYVpGdFduYzNTU2g1Nld6OXFuMno1Sm1WODY1bWVwUXZwTnJSUVJOaFdzekphUm1aNlE2RUFvLWM1WDJlTTV0Q3E4aE1BX2xZOVdodU5tZ3hWczlkMkpGRUFkY3c?oc=5",
+    "lang": "es",
+    "status": "approved",
+    "title": {
+      "es": "El TSJ anula la excepción que permitía usar collares eléctricos en perros con autorización veterinaria en Bilbao - Diario Veterinario",
+      "en": "El TSJ anula la excepción que permitía usar collares eléctricos en perros con autorización veterinaria en Bilbao - Diario Veterinario"
+    },
+    "summary": {
+      "es": "El TSJ anula la excepción que permitía usar collares eléctricos en perros con autorización veterinaria en Bilbao Diario Veterinario",
+      "en": "El TSJ anula la excepción que permitía usar collares eléctricos en perros con autorización veterinaria en Bilbao Diario Veterinario"
+    },
+    "fetched_at": "2026-12-26T17:35:04Z"
+  },
+  {
+    "id": "rss-88841cdae79d",
+    "date": "2026-08-19",
+    "source": "G5noticias",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQenVMRTdwQjhybzZybXFiN3VBeXVLTS1zckZKRndiTWQtX3ZGYzRoY3F6bWpuMkRNUW10bko4UThZS3o0clZVZFRYamR0aFF2emt1VXVMTUw4SU41YjVhUWYwS2pJTzdSemhQSGdwWHg0YWl3bVk5YTlLenRqcmpzRF9ES05LRE5xUmVubHBlTVl1M1U0cmR5LTlmcEpoVENqYm96VVFkSXE4WjFZczNDcWs4cUpmeXpua2xLc3dnM2dYWGJSTGZXVTdjUGRRWS1hWFd1d2tmVXdlRUI1MHVqY0dkV19UR2ZHZ2VhMXRNY2hUeXU3bGZ1UE9BYUFERlpoN3V3THJSOG8?oc=5",
+    "lang": "es",
+    "status": "approved",
+    "title": {
+      "es": "Diputado Jaime Bassa presenta proyecto para prohibir collares eléctricos en mascotas: «el maltrato no puede ser una herramienta de adiestramiento - G5noticias",
+      "en": "Diputado Jaime Bassa presenta proyecto para prohibir collares eléctricos en mascotas: «el maltrato no puede ser una herramienta de adiestramiento - G5noticias"
+    },
+    "summary": {
+      "es": "Diputado Jaime Bassa presenta proyecto para prohibir collares eléctricos en mascotas: «el maltrato no puede ser una herramienta de adiestramiento G5noticias",
+      "en": "Diputado Jaime Bassa presenta proyecto para prohibir collares eléctricos en mascotas: «el maltrato no puede ser una herramienta de adiestramiento G5noticias"
+    },
+    "fetched_at": "2026-12-26T17:35:04Z"
+  },
+  {
+    "id": "rss-929a8fdfd1ff",
+    "date": "2026-07-29",
+    "source": "Ambito",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaENRWTFRR1BMdG5RS0FaSVRxcnV3WE5YdjJPRHZlMlYyYnd0NDR1WTMxN09vZDlidVo5eHBzQ1V6WE1qVW5Bb0RqOHBGZXRTaXpWdl9VbEdrX1IzSG1uS1BGVjFaMk5IV0FJR1k0bmFoVzBkUWZzaWpIcGpOVTk1YmEyd3FobzNlemNkX0IyRXBFUWNYMWtTRExTU0hsMzVKeFhaclNqbDllVnROUWEtOVM5cUFGVFF1TlNZNDlYM3dUTmRM0gHKAUFVX3lxTFBjY3h0TEJSRDhVNHZUX1BmRVc3UzdfQlZ2b25hNWYya2xET2tmd0RxVFZIWW5pVXF6blRWRm42bXVHTHQzOHJMcUp3eWZHNlg4X09mSVFBT2RZaVFYUmhIZ0JuckZtYnZ1Y09OY3diZlBraFFJNE13akZ1MjVwQjhoNFVSNThhbVQzYnpKbVh2eHA4X3BuMUYyNFlDcUh1YmV4UEtpMDNLLUtBdWJzSC1MWHVjUm43bjJlYjhxdjJQZGdXRHRyVnFNOVE?oc=5",
+    "lang": "es",
+    "status": "approved",
+    "title": {
+      "es": "Aprueban un protocolo de bienestar para los perros de las Fuerzas Federales de seguridad - Ambito",
+      "en": "Aprueban un protocolo de bienestar para los perros de las Fuerzas Federales de seguridad - Ambito"
+    },
+    "summary": {
+      "es": "Aprueban un protocolo de bienestar para los perros de las Fuerzas Federales de seguridad Ambito",
+      "en": "Aprueban un protocolo de bienestar para los perros de las Fuerzas Federales de seguridad Ambito"
+    },
+    "fetched_at": "2026-12-26T17:35:05Z"
+  },
+  {
+    "id": "rss-b073985a577a",
+    "date": "2026-04-28",
+    "source": "Infobae",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTW9VS3pQSUwtWndGXzJvb0txODZSeWZrSHN1QjlGZ0Y5eVV5Vno1VFhxSE9VWnJRdkZ0TjZDSWpyVy0yNjFGRi1oYzNTVmMta1l4dU96cXQzMnVOQ29uTDR5ZHhrdzdmMjlWUTVYdXV0ZFlPWGg4TjhMSkxvWlJ5TWJ5NGNiR2hQQ1RybGhjS2Q0Zm1NZjI4Uy1YUExFOE03SHdOUHdjLVBySU8yUmtiTVI2b1plTFQ4OXIwQ1l6SE85NEpHZk9uRXdLU3IyT3c1NnlheTRXVDdoZWJxMjZOQmZZd0R2TEYwY1RfZURfWDhmQWVYbnJzbEJR0gGUAkFVX3lxTE5tcXl0ZG9hdXItTjZaMXpVd0tEVUtPX2RiMmFJWTNzdkVhSTZJLTdyNkoxRDQyeGlhcnc0NXJjQ3pqYWVYUVY4YlFUZC1CaHJtMDJNNnhBSHZKbDFEZlUzdm9mM1I5U2pEXy1PWl90TE1OQ242b01qZmc2U2RadEk5ZXlJMUFVOHcxczVxTDhTZVRfV2V5ZUJZUkFsb1NKUEVhYkpJeDItcGotcnZONWE0M2stdG4yb3c3aW5lbmtOZU4yOUJudlc4V0tsem0tY2JSaTJMbHBENWo5enhqSlVacF8xVlBSTGdPRzNUZXprTTZnTEhRbnhXTV9WaHdhSElsYW10azQ5a1J6RHVPa09lX2JKRA?oc=5",
+    "lang": "es",
+    "status": "approved",
+    "title": {
+      "es": "Europa blinda el bienestar animal: microchip obligatorio, fin a la mutilación, veto a la cría dañina y controles más estrictos - Infobae",
+      "en": "Europa blinda el bienestar animal: microchip obligatorio, fin a la mutilación, veto a la cría dañina y controles más estrictos - Infobae"
+    },
+    "summary": {
+      "es": "Europa blinda el bienestar animal: microchip obligatorio, fin a la mutilación, veto a la cría dañina y controles más estrictos Infobae",
+      "en": "Europa blinda el bienestar animal: microchip obligatorio, fin a la mutilación, veto a la cría dañina y controles más estrictos Infobae"
+    },
+    "fetched_at": "2026-12-26T17:35:05Z"
+  },
+  {
+    "id": "rss-4f8165d5454e",
+    "date": "2026-12-11",
+    "source": "Belfast Telegraph",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZU1MTk1ILWRhV2dvT1FtMWZFSWFxX2hHamUzVnV2QTFMYjdrMmt4SGNmVHhaS0xjQUhQdjBuVzZ2cV9hRjhobldEVTQ3eUFqOU5BcEFZaGhkQmM4RmQxeGRwZjVwU3BNaXY4SWtreEUzRXhPQjl0ZG5xM0FyX1l6aWpvREtnNEhhNk1LanlIRXdyOWRJWTIzdWwzaE9zYlR6anZqUWg5bTNIYm1fOUktVTZhSm9uLW9KczBHYVBCdGdERVpGSG9jeDNRTUw5MXh3SjJ2SHpkMXEwU05RT3hPX010NVdjOUJXV21KWXhNZGtNX3JRRkNCWUNhSHZDYXdhRk5VVkZkTV92cUE?oc=5",
+    "lang": "en",
+    "status": "approved",
+    "title": {
+      "es": "‘There is no place for these cruel tools’: Dog psychologists react to incoming ban of electric shock collars - Belfast Telegraph",
+      "en": "‘There is no place for these cruel tools’: Dog psychologists react to incoming ban of electric shock collars - Belfast Telegraph"
+    },
+    "summary": {
+      "es": "‘There is no place for these cruel tools’: Dog psychologists react to incoming ban of electric shock collars Belfast Telegraph",
+      "en": "‘There is no place for these cruel tools’: Dog psychologists react to incoming ban of electric shock collars Belfast Telegraph"
+    },
+    "fetched_at": "2026-12-26T17:37:51Z"
+  },
+  {
+    "id": "rss-03d5983d0787",
+    "date": "2026-02-24",
+    "source": "Diario Siglo XXI",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZkppa0JqWFByWUpYN0dCWDVqdWRJMUhKRTFTQzRhWXRMaG11RThLNzY5eGpiNF84UkhnWTlfcVExdWNnOGZYWTlsd0dEQnhJeXU1TzgzY0NiWVpybUpRejF2RmQ3OWZ5VVlfUF9WVzA1TjBhNTZTaUVLZHJYZk0tVExYTWNfeGdwaFBmbnJ0VzFIb3M3cEhkOXY3YTdlcnRNbEFCczVMSm41RC1nSEppOHJCTkdtaHlDSHI0bzhaVElpc3VTaTZjNA?oc=5",
+    "lang": "es",
+    "status": "approved",
+    "title": {
+      "es": "Consuegra acoge del 27 al 29 de marzo la XXX Copa de España de Adiestramiento Canino IGP - Diario Siglo XXI",
+      "en": "Consuegra acoge del 27 al 29 de marzo la XXX Copa de España de Adiestramiento Canino IGP - Diario Siglo XXI"
+    },
+    "summary": {
+      "es": "Consuegra acoge del 27 al 29 de marzo la XXX Copa de España de Adiestramiento Canino IGP Diario Siglo XXI",
+      "en": "Consuegra acoge del 27 al 29 de marzo la XXX Copa de España de Adiestramiento Canino IGP Diario Siglo XXI"
+    },
+    "fetched_at": "2026-12-26T17:37:53Z"
   }
 ]
