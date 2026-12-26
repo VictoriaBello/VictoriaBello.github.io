@@ -95,25 +95,6 @@
     "link": "https://clubpoa.com.ar/calendario"
   },
   {
-    "id": "poa-112-2026",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2026-05-08",
-    "endDate": "2026-05-10",
-    "location": {
-      "es": "Argentina",
-      "en": "Argentina"
-    },
-    "title": {
-      "es": "SIEGER ARGENTINO DE ADIESTRAMIENTO.",
-      "en": "SIEGER ARGENTINO DE ADIESTRAMIENTO."
-    },
-    "source": "POA",
-    "link": "https://clubpoa.com.ar/calendario"
-  },
-  {
     "id": "fmbb-2026",
     "league": "FMBB",
     "country": "RO",
@@ -582,25 +563,6 @@
     "title": {
       "es": "Vereinsmeisterschaft im RSV2000 OG Lugau/Erzg. / Hohensteiner Gebrauchshundesport RSV2000 Lugau Str. 97, 09385 Lugau/Erzg.",
       "en": "Vereinsmeisterschaft im RSV2000 OG Lugau/Erzg. / Hohensteiner Gebrauchshundesport RSV2000 Lugau Str. 97, 09385 Lugau/Erzg."
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
-    "id": "rsv2000-herbstpr-fung-rsv2000-weende-wasserplatz-34346-gebrauchshund-2026-10-24",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-10-24",
-    "endDate": "2026-10-24",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "Herbstprüfung RSV2000 Weende / Wasserplatz, 34346 Gebrauchshundesport Vereinsmeisterschaft RSv2000 Hann.Münden Weende-Hann.Münden",
-      "en": "Herbstprüfung RSV2000 Weende / Wasserplatz, 34346 Gebrauchshundesport Vereinsmeisterschaft RSv2000 Hann.Münden Weende-Hann.Münden"
     },
     "source": "RSV2000",
     "link": "https://www.rsv2000.de/"
