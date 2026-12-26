@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   function updateFilterLabels() {
-    const lang = activeLang === 'en' ? 'en' : 'es';
+    const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const t = labels[lang];
     filterBtns.forEach(btn => {
       const scope = btn.dataset.scope;
@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function populateSelects() {
-    const lang = activeLang === 'en' ? 'en' : 'es';
+    const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const t = labels[lang];
     const leagues = [...new Set(results.map(r => r.league).filter(Boolean))].sort();
     const categories = [...new Set(results.map(r => r.category).filter(Boolean))].sort();
@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function renderResults() {
-    const lang = activeLang === 'en' ? 'en' : 'es';
+    const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     container.innerHTML = '';
 
     const filtered = results.filter(item => {
@@ -131,8 +131,8 @@ document.addEventListener('DOMContentLoaded', () => {
               <thead>
                 <tr style="border-bottom:1px solid #ddd;text-align:left;">
                   <th style="padding:4px;">#</th>
-                  <th style="padding:4px;">${lang === 'en' ? 'Handler' : 'Guía'}</th>
-                  <th style="padding:4px;">${lang === 'en' ? 'Dog' : 'Perro'}</th>
+                  <th style="padding:4px;">${lang === 'en' ? 'Handler' : (lang === 'pt' ? 'Condutor' : 'Guía')}</th>
+                  <th style="padding:4px;">${lang === 'en' ? 'Dog' : (lang === 'pt' ? 'Cão' : 'Perro')}</th>
                   <th style="padding:4px;">A / B / C</th>
                   <th style="padding:4px;">Total</th>
                 </tr>
@@ -159,7 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <span class="event-icon">${item.league}</span>
         </div>
         <div class="event-details">
-          <p><strong>${lang === 'en' ? 'Date' : 'Fecha'}:</strong> ${(item.date && item.date.includes(" / ")) ? window.formatDateRange(...item.date.split(" / "), lang) : (window.formatDisplayDate ? window.formatDisplayDate(item.date, lang) : item.date)} · <strong>${lang === 'en' ? 'Location' : 'Lugar'}:</strong> ${loc}</p>
+          <p><strong>${lang === 'en' ? 'Date' : (lang === 'pt' ? 'Data' : 'Fecha')}:</strong> ${(item.date && item.date.includes(" / ")) ? window.formatDateRange(...item.date.split(" / "), lang) : (window.formatDisplayDate ? window.formatDisplayDate(item.date, lang) : item.date)} · <strong>${lang === 'en' ? 'Location' : (lang === 'pt' ? 'Local' : 'Lugar')}:</strong> ${loc}</p>
           ${rows}
           ${note}
           <p style="margin-top:0.6rem;"><a href="${item.link}" target="_blank">${item.source}</a></p>

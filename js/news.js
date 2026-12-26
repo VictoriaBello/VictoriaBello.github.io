@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function updateFilterLabels() {
-    const lang = activeLang === 'en' ? 'en' : 'es';
+    const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const t = labels[lang];
     if (searchInput) searchInput.placeholder = t.searchPlaceholder;
     if (categorySelect && categorySelect.options.length > 0) categorySelect.options[0].textContent = t.allCategories;
@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function populateSelects() {
-    const lang = activeLang === 'en' ? 'en' : 'es';
+    const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const t = labels[lang];
     const categories = [...new Set(items.map(n => getCategory(n, lang)).filter(Boolean))].sort();
     const sources = [...new Set(items.map(n => n.source).filter(Boolean))].sort();
@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function renderNews() {
-    const lang = activeLang === 'en' ? 'en' : 'es';
+    const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const t = labels[lang];
 
     if (!items.length) {
