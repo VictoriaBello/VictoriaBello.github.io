@@ -19,7 +19,10 @@
       "viewAllEvents": "Ver todos →",
       "viewAllResults": "Ver todos →",
       "viewAllNews": "Ver todas →",
-      "viewLeagues": "Ver detalle →"
+      "viewLeagues": "Ver detalle →",
+      "latestNews": "Últimas noticias",
+      "latestResults": "Últimos resultados",
+      "quickLeagues": "Ligas y federaciones"
     },
     "events": {
       "title": "Próximos eventos de IGP",
@@ -131,6 +134,21 @@
       "title": "Últimas noticias del mundo IGP",
       "source": "Fuente:",
       "empty": "No hay noticias cargadas todavía."
+    },
+    "suggestions": {
+      "title": "Sugerencias y correcciones",
+      "subtitle": "¿Tenés un evento, resultado o corrección para sumar al portal? Escribinos.",
+      "name": "Nombre",
+      "email": "Email (opcional)",
+      "type": "Tipo de sugerencia",
+      "message": "Mensaje",
+      "send": "Enviar sugerencia",
+      "types": {
+        "event": "Nuevo evento",
+        "result": "Resultado",
+        "correction": "Corrección",
+        "other": "Otro"
+      }
     }
   },
   "en": {
@@ -153,7 +171,10 @@
       "viewAllEvents": "View all →",
       "viewAllResults": "View all →",
       "viewAllNews": "View all →",
-      "viewLeagues": "View details →"
+      "viewLeagues": "View details →",
+      "latestNews": "Latest news",
+      "latestResults": "Latest results",
+      "quickLeagues": "Leagues & federations"
     },
     "events": {
       "title": "Upcoming IGP Events",
@@ -265,6 +286,21 @@
       "title": "Latest IGP News",
       "source": "Source:",
       "empty": "No news posted yet."
+    },
+    "suggestions": {
+      "title": "Suggestions & corrections",
+      "subtitle": "Have an event, result, or correction to add to the portal? Let us know.",
+      "name": "Name",
+      "email": "Email (optional)",
+      "type": "Suggestion type",
+      "message": "Message",
+      "send": "Send suggestion",
+      "types": {
+        "event": "New event",
+        "result": "Result",
+        "correction": "Correction",
+        "other": "Other"
+      }
     }
   }
 }
