@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function renderCalendar() {
-    const lang = activeLang === 'en' ? 'en' : 'es';
+    const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const today = new Date();
     const isCurrentMonth =
       currentYear === today.getFullYear() &&
@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ${monthNames[lang][currentMonth]} ${currentYear}
       </h3>
       <button id="today-btn" ${isCurrentMonth ? 'disabled' : ''} style="padding:2px 8px;cursor:${isCurrentMonth ? 'default' : 'pointer'};font-size:0.8rem;opacity:${isCurrentMonth ? '0.5' : '1'};">
-        ${lang === 'en' ? 'Today' : 'Hoy'}
+        ${lang === 'en' ? 'Today' : (lang === 'pt' ? 'Hoje' : 'Hoy')}
       </button>
       <button id="next-month" style="padding:2px 8px;cursor:pointer;">></button>
     `;

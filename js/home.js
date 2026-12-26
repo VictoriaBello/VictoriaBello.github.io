@@ -16,13 +16,13 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function renderHomeResults() {
-    const lang = activeLang === 'en' ? 'en' : 'es';
+    const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const national = results.find(r => r.scope === 'national');
     const international = results.find(r => r.scope === 'international');
     const picks = [national, international].filter(Boolean);
 
     if (!picks.length) {
-      resultsContainer.innerHTML = `<p>${lang === 'en' ? 'No results yet.' : 'No hay resultados cargados.'}</p>`;
+      resultsContainer.innerHTML = `<p>${lang === 'en' ? 'No results yet.' : (lang === 'pt' ? 'Nenhum resultado ainda.' : 'No hay resultados cargados.')}</p>`;
       return;
     }
 

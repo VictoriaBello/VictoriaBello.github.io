@@ -44,13 +44,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const start = new Date(ev.startDate + 'T00:00:00');
     const end = new Date(ev.endDate + 'T23:59:59');
     if (today >= start && today <= end) {
-      return { text: lang === 'en' ? 'Ongoing' : 'En curso', bg: '#2e7d32', color: '#fff' };
+      return { text: lang === 'en' ? 'Ongoing' : (lang === 'pt' ? 'Em andamento' : 'En curso'), bg: '#2e7d32', color: '#fff' };
     }
     const diffDays = Math.ceil((start - today) / (1000 * 60 * 60 * 24));
-    if (diffDays === 0) return { text: lang === 'en' ? 'Today' : 'Hoy', bg: '#d32f2f', color: '#fff' };
-    if (diffDays === 1) return { text: lang === 'en' ? 'Tomorrow' : 'Mañana', bg: '#e65100', color: '#fff' };
+    if (diffDays === 0) return { text: lang === 'en' ? 'Today' : (lang === 'pt' ? 'Hoje' : 'Hoy'), bg: '#d32f2f', color: '#fff' };
+    if (diffDays === 1) return { text: lang === 'en' ? 'Tomorrow' : (lang === 'pt' ? 'Amanhã' : 'Mañana'), bg: '#e65100', color: '#fff' };
     if (diffDays > 1) {
-      return { text: lang === 'en' ? `In ${diffDays} days` : `En ${diffDays} días`, bg: '#eee', color: '#333' };
+      return { text: lang === 'en' ? `In ${diffDays} days` : (lang === 'pt' ? `Em ${diffDays} dias` : `En ${diffDays} días`), bg: '#eee', color: '#333' };
     }
     return null;
   }
@@ -78,8 +78,8 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function buildJudgesHtml(ev, lang) {
-    const tba = lang === 'en' ? 'TBA' : 'A confirmar';
-    const label = lang === 'en' ? 'Judges' : 'Jueces';
+    const tba = lang === 'en' ? 'TBA' : (lang === 'pt' ? 'A confirmar' : 'A confirmar');
+    const label = lang === 'en' ? 'Judges' : (lang === 'pt' ? 'Juízes' : 'Jueces');
     if (!ev.judges) {
       return `<p><strong>${label}:</strong> ${tba}</p>`;
     }
@@ -91,8 +91,8 @@ document.addEventListener('DOMContentLoaded', () => {
       return `<p><strong>${label}:</strong> ${list || tba}</p>`;
     }
     const parts = [
-      `${lang === 'en' ? 'Head' : 'Principal'}: ${ev.judges.head || tba}`,
-      `${lang === 'en' ? 'Tracking' : 'Rastro'}: ${ev.judges.tracking || tba}`,
+      `${lang === 'en' ? 'Head' : (lang === 'pt' ? 'Principal' : 'Principal')}: ${ev.judges.head || tba}`,
+      `${lang === 'en' ? 'Tracking' : (lang === 'pt' ? 'Rastreamento' : 'Rastro')}: ${ev.judges.tracking || tba}`,
       `A: ${ev.judges.a || tba}`,
       `B: ${ev.judges.b || tba}`,
       `C: ${ev.judges.c || tba}`,
@@ -101,9 +101,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function buildCard(ev, lang, showBadge) {
-    const dateLabel = lang === 'en' ? 'Date' : 'Fecha';
-    const locLabel = lang === 'en' ? 'Location' : 'Lugar';
-    const gcalLabel = lang === 'en' ? 'Add to Google Calendar' : 'Agregar a Google Calendar';
+    const dateLabel = lang === 'en' ? 'Date' : (lang === 'pt' ? 'Data' : 'Fecha');
+    const locLabel = lang === 'en' ? 'Location' : (lang === 'pt' ? 'Local' : 'Lugar');
+    const gcalLabel = lang === 'en' ? 'Add to Google Calendar' : (lang === 'pt' ? 'Adicionar ao Google Agenda' : 'Agregar a Google Calendar');
     const icon = ev.type === 'international' ? '🌍' : '🇦🇷';
     const title = ev.title[lang] || ev.title.es;
     const loc = ev.location[lang] || ev.location.es;
@@ -135,7 +135,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function renderEvents() {
-    const lang = activeLang === 'en' ? 'en' : 'es';
+    const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const today = getTodayStart();
     const selectedPeriod = periodFilter ? periodFilter.value : 'upcoming';
     const selectedLeague = leagueFilter ? leagueFilter.value : 'all';
@@ -165,7 +165,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const toRender = limit > 0 ? mainList.slice(0, limit) : mainList;
     if (toRender.length === 0) {
-      listContainer.innerHTML = `<p>${lang === 'en' ? 'No upcoming events for this filter.' : 'No hay próximos eventos para este filtro.'}</p>`;
+      listContainer.innerHTML = `<p>${lang === 'en' ? 'No upcoming events for this filter.' : (lang === 'pt' ? 'Não há próximos eventos para este filtro.' : 'No hay próximos eventos para este filtro.')}</p>`;
     } else {
       toRender.forEach(ev => listContainer.appendChild(buildCard(ev, lang, true)));
     }
@@ -174,7 +174,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const showPastSection = selectedPeriod === 'upcoming' && past.length > 0 && limit === 0;
       pastWrapper.style.display = showPastSection ? 'block' : 'none';
       if (showPastSection) {
-        pastSummary.textContent = `${lang === 'en' ? 'Past events' : 'Eventos pasados'} (${past.length})`;
+        pastSummary.textContent = `${lang === 'en' ? 'Past events' : (lang === 'pt' ? 'Eventos passados' : 'Eventos pasados')} (${past.length})`;
         pastList.innerHTML = '';
         past.forEach(ev => pastList.appendChild(buildCard(ev, lang, false)));
       }
