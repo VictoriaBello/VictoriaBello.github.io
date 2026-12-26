@@ -3,7 +3,8 @@ let translations = {};
 
 const MONTH_ABBR = {
   es: ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'],
-  en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+  en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+  pt: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez']
 };
 
 window.formatDisplayDate = function(dateStr, lang) {
@@ -13,7 +14,7 @@ window.formatDisplayDate = function(dateStr, lang) {
   const [y, m, d] = parts;
   const monthIdx = parseInt(m, 10) - 1;
   const day = parseInt(d, 10);
-  const l = lang === 'en' ? 'en' : 'es';
+  const l = MONTH_ABBR[lang] ? lang : 'es';
   const abbr = MONTH_ABBR[l][monthIdx] || m;
   return l === 'en' ? `${abbr} ${day}, ${y}` : `${day} ${abbr} ${y}`;
 };
