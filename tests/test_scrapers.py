@@ -11,6 +11,9 @@ if str(SCRIPTS_DIR) not in sys.path:
 os.environ.setdefault("APIFY_TOKEN", "dummy-test-token")
 
 import validate_data
+from unittest.mock import MagicMock
+sys.modules.setdefault("easyocr", MagicMock())
+
 import fetch_poa_results
 import fetch_facebook
 import fetch_caniva_results
