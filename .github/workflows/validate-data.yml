@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: "3.13"
       - name: Install Python test deps
-        run: python3 -m pip install pytest requests beautifulsoup4
+        run: python3 -m pip install pytest requests beautifulsoup4 openpyxl
       - name: Validate data/*.json
         run: python3 scripts/validate_data.py
       - name: Run pytest unit tests
