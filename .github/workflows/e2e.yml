@@ -19,4 +19,17 @@ jobs:
           node-version: 20
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: npx playwright test --reporter=list
+      - name: Check live site uptime
+        run: |
+          STATUS=$(curl -sL -o /dev/null -w "%{http_code}" https://victoriabello.github.io/)
+          echo "Live site status: $STATUS"
+          test "$STATUS" -eq 200
+      - name: Run Playwright E2E
+        run: npx playwright test --reporter=list
+      - name: Upload Playwright report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 7
