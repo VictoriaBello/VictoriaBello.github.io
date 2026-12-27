@@ -1,0 +1,21 @@
+name: Check External Links
+
+on:
+  schedule:
+    - cron: '0 9 * * 1' # Lunes 09:00 UTC (06:00 ART)
+  workflow_dispatch:
+
+jobs:
+  linkChecker:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Link Checker
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress --accept 200,204,403,429 './**/*.html' './**/*.md' './data/*.json'
+          fail: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
