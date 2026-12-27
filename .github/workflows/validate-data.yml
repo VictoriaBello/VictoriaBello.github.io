@@ -1,17 +1,19 @@
-name: Validate JSON Data
+name: Validate JSON Data & Python Tests
 
 on:
   pull_request:
     branches: [main]
     paths:
       - "data/*.json"
-      - "scripts/validate_data.py"
+      - "scripts/*.py"
+      - "tests/test_scrapers.py"
       - ".github/workflows/validate-data.yml"
   push:
     branches: [main]
     paths:
       - "data/*.json"
-      - "scripts/validate_data.py"
+      - "scripts/*.py"
+      - "tests/test_scrapers.py"
 
 jobs:
   validate:
@@ -21,5 +23,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+      - name: Install Python test deps
+        run: python3 -m pip install pytest requests beautifulsoup4 openpyxl
       - name: Validate data/*.json
         run: python3 scripts/validate_data.py
+      - name: Run pytest unit tests
+        run: python3 -m pytest -v tests/test_scrapers.py
