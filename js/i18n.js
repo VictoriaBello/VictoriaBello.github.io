@@ -39,17 +39,25 @@ function getNestedValue(obj, path) {
 }
 
 function applyLanguage(lang) {
-  currentLang = lang;
-  localStorage.setItem('lang', lang);
-  document.documentElement.lang = lang;
+  const safeLang = ['es', 'en', 'pt'].includes(lang) ? lang : 'es';
+  currentLang = safeLang;
+  localStorage.setItem('lang', safeLang);
+  document.documentElement.lang = safeLang;
 
+  document.querySelectorAll('[data-set-lang]').forEach(btn => {
+    const isActive = btn.getAttribute('data-set-lang') === safeLang;
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-current', isActive ? 'true' : 'false');
+  });
+
+  const dict = translations[safeLang] || translations['es'] || {};
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
-    const text = getNestedValue(translations[lang], key);
+    const text = getNestedValue(dict, key);
     if (text) el.textContent = text;
   });
 
-  document.dispatchEvent(new CustomEvent('langChanged', { detail: { lang } }));
+  document.dispatchEvent(new CustomEvent('langChanged', { detail: { lang: safeLang } }));
 }
 
 document.addEventListener('DOMContentLoaded', () => {
