@@ -6,10 +6,7 @@ import re
 from pathlib import Path
 from urllib.parse import quote, urlsplit, urlunsplit
 
-import openpyxl
-import easyocr
 import requests
-from pypdf import PdfReader
 
 API_URL = "https://back.clubpoa.com.ar/sistema/noticias/all"
 RESULTS_PATH = Path("data/results.json")
@@ -45,6 +42,7 @@ def norm_cat(text: str) -> str | None:
 
 
 def parse_pdf(content: bytes) -> dict[str, list[dict]]:
+    from pypdf import PdfReader
     reader = PdfReader(io.BytesIO(content))
     full = "\n".join((p.extract_text() or "") for p in reader.pages)
 
@@ -88,6 +86,7 @@ def parse_pdf(content: bytes) -> dict[str, list[dict]]:
 
 
 def parse_xlsx(content: bytes) -> dict[str, list[dict]]:
+    import openpyxl
     wb = openpyxl.load_workbook(io.BytesIO(content), data_only=True)
     ws = wb.active
     out: dict[str, list[dict]] = {}
@@ -151,6 +150,7 @@ _OCR_READER = None
 def _get_ocr_reader():
     global _OCR_READER
     if _OCR_READER is None:
+        import easyocr
         _OCR_READER = easyocr.Reader(["es", "en"], gpu=False, verbose=False)
     return _OCR_READER
 
