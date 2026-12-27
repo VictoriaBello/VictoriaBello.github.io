@@ -12,6 +12,8 @@ document.addEventListener('DOMContentLoaded', () => {
   let activeCategory = '';
   let activeSource = '';
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
+  const PAGE_SIZE = 6;
+  let visibleCount = PAGE_SIZE;
 
   const labels = {
     es: {
@@ -21,7 +23,8 @@ document.addEventListener('DOMContentLoaded', () => {
       reset: 'Limpiar',
       source: 'Fuente:',
       empty: 'No hay noticias cargadas todavía.',
-      noResults: 'No hay noticias para este filtro.'
+      noResults: 'No hay noticias para este filtro.',
+      loadMore: 'Ver más'
     },
     en: {
       searchPlaceholder: 'Search news, source...',
@@ -30,7 +33,18 @@ document.addEventListener('DOMContentLoaded', () => {
       reset: 'Clear',
       source: 'Source:',
       empty: 'No news posted yet.',
-      noResults: 'No news for this filter.'
+      noResults: 'No news for this filter.',
+      loadMore: 'Show more'
+    },
+    pt: {
+      searchPlaceholder: 'Buscar notícia, fonte...',
+      allCategories: 'Todas as categorias',
+      allSources: 'Todas as fontes',
+      reset: 'Limpar',
+      source: 'Fonte:',
+      empty: 'Nenhuma notícia publicada ainda.',
+      noResults: 'Nenhuma notícia para este filtro.',
+      loadMore: 'Ver mais'
     }
   };
 
@@ -146,18 +160,34 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    const toRender = limit > 0 ? filtered.slice(0, limit) : filtered;
-    list.innerHTML = toRender.map(n => `
+    const maxItems = limit > 0 ? limit : visibleCount;
+    const toRender = filtered.slice(0, maxItems);
+    const hasMore = limit === 0 && filtered.length > visibleCount;
+
+    list.innerHTML = toRender.map(n => {
+      const rawSum = (n.summary && (n.summary[lang] || n.summary.es)) || '';
+      const shortSum = rawSum.length > 200 ? `${rawSum.slice(0, 197)}...` : rawSum;
+      return `
       <article class="news-item">
         <div class="news-meta">
           <span class="news-category">${getCategory(n, lang)}</span>
           <span class="news-date">${formatDate(n.date, lang)}</span>
         </div>
-        <h3>${n.title[lang] || n.title.es}</h3>
-        <p>${n.summary[lang] || n.summary.es}</p>
+        <h3>${(n.title && (n.title[lang] || n.title.es)) || ''}</h3>
+        <p>${shortSum}</p>
         ${n.link ? `<p class="news-source"><strong>${t.source}</strong> <a href="${n.link}" target="_blank" rel="noopener">${n.source || n.link}</a></p>` : ''}
-      </article>
-    `).join('');
+      </article>`;
+    }).join('') + (hasMore
+      ? `<div style="text-align:center;margin-top:1rem;"><button type="button" id="news-load-more" class="btn-secondary">${t.loadMore} (${filtered.length - visibleCount})</button></div>`
+      : '');
+
+    const moreBtn = document.getElementById('news-load-more');
+    if (moreBtn) {
+      moreBtn.addEventListener('click', () => {
+        visibleCount += PAGE_SIZE;
+        renderNews();
+      });
+    }
   }
 
   if (searchInput) {
