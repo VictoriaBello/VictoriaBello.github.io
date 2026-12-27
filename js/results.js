@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!container) return;
 
   let results = [];
+  let eventLeagues = [];
   let activeScope = 'all';
   let activeQuery = '';
   let activeLeague = '';
@@ -34,6 +35,16 @@ document.addEventListener('DOMContentLoaded', () => {
       allCategories: 'All levels',
       reset: 'Clear',
       noResults: 'No results for this filter.'
+    },
+    pt: {
+      all: 'Todos',
+      national: 'Nacional',
+      international: 'Internacional',
+      searchPlaceholder: 'Buscar cão, condutor, título, país...',
+      allLeagues: 'Todas as ligas',
+      allCategories: 'Todos os níveis',
+      reset: 'Limpar',
+      noResults: 'Nenhum resultado para este filtro.'
     }
   };
 
@@ -53,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function populateSelects() {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const t = labels[lang];
-    const leagues = [...new Set(results.map(r => r.league).filter(Boolean))].sort();
+    const leagues = [...new Set([...results.map(r => r.league), ...eventLeagues].filter(Boolean))].sort();
     const categories = [...new Set(results.map(r => r.category).filter(Boolean))].sort();
 
     if (leagueSelect) {
@@ -87,8 +98,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   async function loadResults() {
     try {
-      const res = await fetch('data/results.json');
-      results = await res.json();
+      const [res, evRes] = await Promise.all([
+        fetch('data/results.json'),
+        fetch('data/events.json').catch(() => null)
+      ]);
+      results = res && res.ok ? await res.json() : [];
+      const events = evRes && evRes.ok ? await evRes.json() : [];
+      eventLeagues = Array.isArray(events) ? events.map(e => e.league).filter(Boolean) : [];
       populateSelects();
       updateFilterLabels();
       renderResults();
