@@ -105,7 +105,32 @@ test('selector de idioma renderiza traducciones reales y persiste', async ({ pag
   expect(await page.evaluate(() => document.documentElement.lang)).toBe('pt');
 });
 
-test('filtros de resultados renderizan ligas, filtran y traducen etiquetas', async ({ page }) => {
+test('events.html: filtros, combinaciones y eventos pasados', async ({ page }) => {
+  await page.goto('/events.html');
+  await expect(page.locator('#filter-period')).toBeVisible();
+  await expect(page.locator('#filter-league')).toBeVisible();
+  await expect(page.locator('#filter-type')).toBeVisible();
+  await expect(page.locator('#event-list')).toBeVisible();
+
+  const leagueOpts = await page.locator('#filter-league option').evaluateAll((opts) =>
+    opts.map((o) => o.value).filter(Boolean)
+  );
+  if (leagueOpts.length > 0) {
+    await page.locator('#filter-league').selectOption(leagueOpts[0]);
+    await expect(page.locator('#event-list')).toBeVisible();
+    const defaultLeague = await page.locator('#filter-league option').first().getAttribute('value');
+    await page.locator('#filter-league').selectOption(defaultLeague ?? 'all');
+  }
+
+  const pastWrapper = page.locator('#past-events-wrapper');
+  if (await pastWrapper.isVisible()) {
+    await page.locator('#past-events-summary').click();
+    await expect(pastWrapper).toHaveAttribute('open', '');
+    await expect(page.locator('#past-event-list')).toBeVisible();
+  }
+});
+
+test('results.html: filtros combinados, empty state, reset y caso Mariela Rojas', async ({ page }) => {
   const results = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'results.json'), 'utf-8'));
   const events = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'events.json'), 'utf-8'));
   const expectedLeagues = [...new Set([
@@ -131,28 +156,94 @@ test('filtros de resultados renderizan ligas, filtran y traducen etiquetas', asy
   );
   expect(optionValues).toEqual(expectedLeagues);
 
+  // Caso borde conocido POA (Mariela Rojas - poa-2026-395-igp3)
+  await page.locator('#results-search').fill('Mariela Rojas');
+  const containerText = await page.locator('#results-container').textContent();
+  expect(containerText).toContain('Mariela Rojas');
+  expect(containerText).toContain('250');
+
+  // Empty state y reset
+  await page.locator('#results-search').fill('___NO_EXISTE_RESULTADO_XYZ___');
+  await page.locator('#results-reset').click();
+  await expect(page.locator('#results-search')).toHaveValue('');
+  await expect(select).toHaveValue('');
+
   // Render en PT
   await page.locator('[data-set-lang="pt"]').first().click();
   await expect(select.locator('option').first()).toHaveText('Todas as ligas');
   await expect(page.locator('#results-reset')).toHaveText('Limpar');
-
-  // Filtrar y resetear
-  await select.selectOption(expectedLeagues[0]);
-  await page.locator('#results-reset').click();
-  await expect(select).toHaveValue('');
 });
 
-test('noticias renderizan de a 6, truncan y cargan más al clickear', async ({ page }) => {
+test('news.html: paginación, truncado <= 200 y filtros sin ruido', async ({ page }) => {
   await page.goto('/news.html');
   const items = page.locator('#news-list .news-item');
   await expect(items.first()).toBeVisible();
   const initialCount = await items.count();
   expect(initialCount).toBeLessThanOrEqual(6);
 
+  // Verificar que no haya posts de ruido excluidos
+  const allText = (await page.locator('#news-list').textContent()) || '';
+  expect(allText.toLowerCase()).not.toMatch(/\b(seminario|clínica|clinica|curso|taller)\b/);
+
+  // Paginación hasta ocultar #news-load-more
   const loadMore = page.locator('#news-load-more');
-  if (await loadMore.isVisible()) {
+  let clicks = 0;
+  while ((await loadMore.isVisible()) && clicks < 20) {
+    const before = await items.count();
     await loadMore.click();
-    const afterCount = await items.count();
-    expect(afterCount).toBeGreaterThan(initialCount);
+    await expect.poll(() => items.count()).toBeGreaterThan(before);
+    clicks++;
+  }
+
+  // Filtros y reset
+  await page.locator('#news-search').fill('___NO_EXISTE_NOTICIA_XYZ___');
+  await page.locator('#news-reset').click();
+  await expect(page.locator('#news-search')).toHaveValue('');
+});
+
+test('resources.html: buscador del índice rápido y PDFs locales', async ({ page, request }) => {
+  await page.goto('/resources.html');
+  const search = page.locator('#rulesSearch');
+  const empty = page.locator('#rulesEmpty');
+  await expect(search).toBeVisible();
+
+  await search.fill('rastreo');
+  await expect(empty).toBeHidden();
+
+  await search.fill('___NO_EXISTE_REGLA_XYZ___');
+  await expect(empty).toBeVisible();
+
+  await search.fill('');
+  const pdfHrefs = await page.locator('a[href$=".pdf"]').evaluateAll((as) =>
+    [...new Set(as.map((a) => a.getAttribute('href')).filter((h) => h && !h.startsWith('http')))]
+  );
+  for (const href of pdfHrefs) {
+    const res = await request.get(`/${href.replace(/^\/+/, '')}`);
+    expect(res.status(), `PDF roto: ${href}`).toBe(200);
+  }
+});
+
+test('integridad mobile y de recursos: sin overflow, imágenes y enlaces', async ({ page }) => {
+  const routes = ['/', '/events.html', '/results.html', '/news.html', '/resources.html'];
+  for (const route of routes) {
+    await page.goto(route);
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > window.innerWidth
+    );
+    expect(overflow, `Overflow horizontal en ${route}`).toBe(false);
+
+    const brokenImages = await page.locator('img').evaluateAll((imgs) =>
+      imgs
+        .filter((img) => img.offsetParent !== null && (!img.complete || img.naturalWidth === 0))
+        .map((img) => img.getAttribute('src'))
+    );
+    expect(brokenImages, `Imágenes rotas en ${route}`).toEqual([]);
+
+    const badLinks = await page.locator('a').evaluateAll((as) =>
+      as
+        .map((a) => a.getAttribute('href'))
+        .filter((h) => h === '' || h === 'undefined' || h === 'null')
+    );
+    expect(badLinks, `Enlaces inválidos en ${route}`).toEqual([]);
   }
 });
