@@ -12,6 +12,10 @@ function collectKeys(obj, prefix = '') {
   }).sort();
 }
 
+function getNestedValue(obj, keyPath) {
+  return keyPath.split('.').reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined), obj);
+}
+
 test('data/lang.json tiene las mismas claves en es, en y pt', () => {
   const langPath = path.join(__dirname, '..', 'data', 'lang.json');
   const data = JSON.parse(fs.readFileSync(langPath, 'utf-8'));
@@ -61,24 +65,47 @@ test('navegación principal carga todas las vistas', async ({ page }) => {
   }
 });
 
-test('selector de idioma cambia es/en/pt y persiste al recargar', async ({ page }) => {
+test('selector de idioma renderiza traducciones reales y persiste', async ({ page }) => {
+  const langData = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'lang.json'), 'utf-8'));
   await page.goto('/');
-  for (const lang of ['en', 'pt', 'es']) {
+
+  const snapshots = {};
+  for (const lang of ['es', 'en', 'pt']) {
     const btn = page.locator(`[data-set-lang="${lang}"]`).first();
     await btn.click();
     await expect(btn).toHaveClass(/active/);
-    const htmlLang = await page.evaluate(() => document.documentElement.lang);
-    expect(htmlLang).toBe(lang);
-    const saved = await page.evaluate(() => localStorage.getItem('lang'));
-    expect(saved).toBe(lang);
+    await expect.poll(() => page.evaluate(() => document.documentElement.lang)).toBe(lang);
+
+    const rendered = await page.locator('[data-i18n]').evaluateAll((els) =>
+      els
+        .filter((el) => el.offsetParent !== null)
+        .map((el) => ({
+          key: el.getAttribute('data-i18n'),
+          text: (el.textContent || '').trim(),
+        }))
+    );
+
+    expect(rendered.length).toBeGreaterThan(0);
+    for (const item of rendered) {
+      expect(item.text, `Texto vacío para [${item.key}] en ${lang}`).not.toBe('');
+      expect(item.text, `Texto undefined para [${item.key}] en ${lang}`).not.toContain('undefined');
+      const expected = getNestedValue(langData[lang], item.key);
+      if (typeof expected === 'string' && expected.trim() !== '') {
+        expect(item.text, `Traducción distinta para [${item.key}] en ${lang}`).toBe(expected.trim());
+      }
+    }
+    snapshots[lang] = rendered.map((r) => r.text).join('|');
   }
+
+  expect(snapshots.en).not.toBe(snapshots.es);
+  expect(snapshots.pt).not.toBe(snapshots.es);
 
   await page.locator('[data-set-lang="pt"]').first().click();
   await page.reload();
   expect(await page.evaluate(() => document.documentElement.lang)).toBe('pt');
 });
 
-test('filtros de resultados incluyen ligas de results.json y events.json', async ({ page }) => {
+test('filtros de resultados renderizan ligas, filtran y traducen etiquetas', async ({ page }) => {
   const results = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'results.json'), 'utf-8'));
   const events = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'events.json'), 'utf-8'));
   const expectedLeagues = [...new Set([
@@ -104,11 +131,18 @@ test('filtros de resultados incluyen ligas de results.json y events.json', async
   );
   expect(optionValues).toEqual(expectedLeagues);
 
+  // Render en PT
+  await page.locator('[data-set-lang="pt"]').first().click();
+  await expect(select.locator('option').first()).toHaveText('Todas as ligas');
+  await expect(page.locator('#results-reset')).toHaveText('Limpar');
+
+  // Filtrar y resetear
+  await select.selectOption(expectedLeagues[0]);
   await page.locator('#results-reset').click();
   await expect(select).toHaveValue('');
 });
 
-test('noticias paginan de a 6 y muestran botón Ver más', async ({ page }) => {
+test('noticias renderizan de a 6, truncan y cargan más al clickear', async ({ page }) => {
   await page.goto('/news.html');
   const items = page.locator('#news-list .news-item');
   await expect(items.first()).toBeVisible();
