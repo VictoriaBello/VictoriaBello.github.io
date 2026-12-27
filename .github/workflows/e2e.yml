@@ -21,7 +21,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - name: Check live site uptime
         run: |
-          STATUS=$(curl -s -o /dev/null -w "%{http_code}" https://victoriabello.github.io)
+          STATUS=$(curl -sL -o /dev/null -w "%{http_code}" https://victoriabello.github.io/)
           echo "Live site status: $STATUS"
           test "$STATUS" -eq 200
       - name: Run Playwright E2E
@@ -33,19 +33,3 @@ jobs:
           name: playwright-report
           path: playwright-report/
           retention-days: 7
-      - name: Send failure email
-        if: failure()
-        uses: dawidd6/action-send-mail@v3
-        with:
-          server_address: smtp.gmail.com
-          server_port: 465
-          secure: true
-          username: igpnews.arg@gmail.com
-          password: ${{ secrets.MAIL_APP_PASSWORD }}
-          subject: "[IGP News] Fallo en E2E o sitio caído"
-          to: igpnews.arg@gmail.com
-          from: GitHub Actions <igpnews.arg@gmail.com>
-          body: |
-            El workflow E2E Tests falló en ${{ github.repository }}.
-            Branch/Ref: ${{ github.ref }}
-            Detalle y reporte: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
