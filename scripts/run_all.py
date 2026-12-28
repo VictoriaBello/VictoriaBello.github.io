@@ -1,3 +1,4 @@
+from scripts.results.fci import parse_fci_results_html, upsert_fci_results
 import json
 import re
 import sys
@@ -63,9 +64,14 @@ def check_fci_results(year: str) -> None:
         }
         r2 = s.post(FCI_RESULTS_URL, data=payload, headers=HEADERS, timeout=25)
         r2.raise_for_status()
-        s2 = BeautifulSoup(r2.text, "html.parser")
-        tables = [t for t in s2.find_all("table") if len(t.find_all("tr")) > 3]
-        print(f"[FCI RESULTS {year}] HTTP {r2.status_code} | {len(tables)} tablas con datos.")
+        records = parse_fci_results_html(r2.text, year)
+        out_path = Path("data/fci_results.json")
+        existing = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else []
+        merged, changed = upsert_fci_results(existing, records)
+        if changed:
+            out_path.parent.mkdir(parents=True, exist_ok=True)
+            out_path.write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"[FCI RESULTS {year}] HTTP {r2.status_code} | {len(records)} filas | changed={changed}")
     except Exception as exc:
         print(f"[ERR FCI RESULTS {year}] {exc}")
 
