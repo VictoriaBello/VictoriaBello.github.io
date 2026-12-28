@@ -118,3 +118,26 @@ def update_poa_news(news: list[dict]) -> bool:
         changed = True
         print(f"[POA NEWS ADDED] {nid}: {titulo}")
     return changed
+
+
+def upsert_poa_events(events: list[dict], new_events: list[dict]) -> bool:
+    from scripts.common.events import upsert_event_record
+
+    by_id = {ev["id"]: ev for ev in events if ev.get("id")}
+    changed = False
+    for ev in new_events:
+        ev_id = ev.get("id")
+        if not ev_id:
+            continue
+        if ev_id not in by_id:
+            events.append(ev)
+            by_id[ev_id] = ev
+            changed = True
+        else:
+            merged, did_change = upsert_event_record(by_id[ev_id], ev)
+            if did_change:
+                idx = events.index(by_id[ev_id])
+                events[idx] = merged
+                by_id[ev_id] = merged
+                changed = True
+    return changed

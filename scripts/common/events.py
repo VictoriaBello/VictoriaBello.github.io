@@ -63,3 +63,29 @@ def parse_generic_judges(text: str) -> dict | None:
         return None
     raw = m.group(1).strip(" .,-")
     return clean_judges({"head": raw}) if raw else None
+
+
+def upsert_event_record(existing: dict, incoming: dict) -> tuple[dict, bool]:
+    out = dict(existing)
+    changed = False
+    for k, v in incoming.items():
+        if k == "judges":
+            if isinstance(v, dict):
+                cleaned = clean_judges(v)
+                if cleaned:
+                    merged = dict(out.get("judges") or {}) if isinstance(out.get("judges"), dict) else {}
+                    merged.update(cleaned)
+                    merged = clean_judges(merged)
+                    if merged and merged != out.get("judges"):
+                        out["judges"] = merged
+                        changed = True
+            elif isinstance(v, list):
+                cleaned_list = [str(x).strip() for x in v if str(x).strip()]
+                if cleaned_list and cleaned_list != out.get("judges"):
+                    out["judges"] = cleaned_list
+                    changed = True
+        elif v not in (None, "", []):
+            if out.get(k) != v:
+                out[k] = v
+                changed = True
+    return out, changed
