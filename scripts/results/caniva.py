@@ -56,7 +56,7 @@ def fetch_event_results_html(session: requests.Session, event_url: str) -> Optio
         public_url = f"{public_url}/resultAll"
 
     try:
-        r_init = session.get(public_url, headers=HEADERS_BASE, timeout=20)
+        r_init = session.get(public_url, headers=HEADERS_BASE, timeout=45)
         if r_init.status_code != 200:
             return None
 
@@ -67,7 +67,7 @@ def fetch_event_results_html(session: requests.Session, event_url: str) -> Optio
             "Accept": "application/json",
             "Referer": public_url,
         }
-        r_api = session.get(api_url, headers=api_headers, timeout=20)
+        r_api = session.get(api_url, headers=api_headers, timeout=45)
         if r_api.status_code != 200:
             return None
     except requests.RequestException as e:
@@ -220,7 +220,7 @@ def discover_archive_events(
     seen_urls = set()
 
     # Inicializar cookie de sesión
-    session.get(SEARCH_URL, headers=HEADERS_BASE, timeout=20)
+    session.get(SEARCH_URL, headers=HEADERS_BASE, timeout=45)
     api_url = "https://www.caniva.com/api/event"
     api_headers = {
         **HEADERS_BASE,
@@ -246,7 +246,7 @@ def discover_archive_events(
             "archivePage": str(page),
             "archiveScope": "20",
         }
-        r = session.get(api_url, params=params, headers=api_headers, timeout=20)
+        r = session.get(api_url, params=params, headers=api_headers, timeout=45)
         if r.status_code != 200:
             break
 
