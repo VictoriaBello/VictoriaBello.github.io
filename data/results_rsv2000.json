@@ -13,23 +13,43 @@
       "en": "RSV2000 World Championship 2026"
     },
     "source": "RSV2000",
-    "link": "https://www.rsv2000.de/interview-mit-der-siegerin-der-rsv-wm-2026/",
-    "note": {
-      "es": "1° puesto confirmado (primer Malinois campeón mundial RSV). Fuente oficial RSV2000 sin tabla pública de 2° y 3° puesto.",
-      "en": "1st place confirmed (first Malinois RSV World Champion). Official RSV2000 source without public 2nd/3rd place table."
-    },
+    "link": "https://rsv2000.caniva.com/event/22018/01--04-10-2026-I-RSV-WM-f%C3%BCr-Deutsche---und-Belgische-Sch%C3%A4ferhunde/resultAll",
     "podium": [
       {
         "place": 1,
         "handler": "Véronique Morisod",
         "country": "FR",
         "dog": "Suprem de Solare's Venezuela",
-        "breed": "Malinois",
-        "a": null,
-        "b": null,
-        "c": null,
-        "total": null,
-        "rating": ""
+        "breed": "Belgian Shepherd Dog (Malinois)",
+        "a": 99,
+        "b": 97,
+        "c": 98,
+        "total": 294,
+        "rating": "EX"
+      },
+      {
+        "place": 2,
+        "handler": "Meike van Staa",
+        "country": "DE",
+        "dog": "Ne pas toucher D'Toxx",
+        "breed": "Belgian Shepherd Dog (Malinois)",
+        "a": 100,
+        "b": 96,
+        "c": 98,
+        "total": 294,
+        "rating": "EX"
+      },
+      {
+        "place": 3,
+        "handler": "Peter Kaspereit",
+        "country": "DE",
+        "dog": "Kuno vom Hause Siegerblut",
+        "breed": "German Shepherd (Double Coat)",
+        "a": 100,
+        "b": 95,
+        "c": 98,
+        "total": 293,
+        "rating": "EX"
       }
     ],
     "scope": "international",
