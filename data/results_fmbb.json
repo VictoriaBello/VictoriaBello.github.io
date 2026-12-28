@@ -1,0 +1,58 @@
+[
+  {
+    "id": "fmbb-2026",
+    "league": "FMBB",
+    "year": 2026,
+    "date": "2026-05-11 / 2026-05-16",
+    "location": {
+      "es": "Pecica, Rumania",
+      "en": "Pecica, Romania"
+    },
+    "title": {
+      "es": "FMBB World Championship 2026 (IGP3)",
+      "en": "FMBB World Championship 2026 (IGP3)"
+    },
+    "source": "FMBB",
+    "link": "https://www.fmbb.be/",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Romy Meyer",
+        "country": "DE",
+        "dog": "Dylan Vom Puren Leben",
+        "breed": "Malinois",
+        "a": 98,
+        "b": 95,
+        "c": 97,
+        "total": 290,
+        "rating": "V"
+      },
+      {
+        "place": 2,
+        "handler": "Tomáš Louda",
+        "country": "CZ",
+        "dog": "Alligator Clever Fox",
+        "breed": "Malinois",
+        "a": 98,
+        "b": 97,
+        "c": 90,
+        "total": 285,
+        "rating": "SG"
+      },
+      {
+        "place": 3,
+        "handler": "Natalia Balabanov",
+        "country": "BG",
+        "dog": "Parendo Vinces Glinda Crook",
+        "breed": "Malinois",
+        "a": 91,
+        "b": 97,
+        "c": 95,
+        "total": 283,
+        "rating": "SG"
+      }
+    ],
+    "scope": "international",
+    "category": "IGP 3"
+  }
+]

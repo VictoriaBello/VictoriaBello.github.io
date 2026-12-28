@@ -7,11 +7,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
   async function loadHomeResults() {
     try {
-      const res = await fetch('data/results.json');
-      results = await res.json();
+      const RESULT_FILES = [
+    'data/results_caniva.json',
+    'data/results_poa.json',
+    'data/results_fci.json',
+    'data/results_fmbb.json',
+    'data/results_rsv2000.json',
+    'data/results_wusv.json',
+  ];
+      const chunks = await Promise.all(
+        RESULT_FILES.map((url) => fetch(url).then((r) => (r.ok ? r.json() : [])).catch(() => []))
+      );
+      results = chunks.flat();
       renderHomeResults();
     } catch (err) {
-      console.error('Error cargando results.json en inicio:', err);
+      console.error('Error cargando results_*.json en inicio:', err);
     }
   }
 

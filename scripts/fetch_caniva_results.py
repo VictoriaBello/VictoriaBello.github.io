@@ -319,7 +319,7 @@ def main():
     parser.add_argument("--since", default=default_since, help="Fecha mínima YYYY-MM-DD (default: últimos 30 días)")
     parser.add_argument("--max-pages", type=int, default=2, help="Máximo de páginas del archive (default: 2)")
     parser.add_argument("--event-url", help="Probar un solo evento (/resultAll)")
-    parser.add_argument("--out", default="data/results.json", help="Archivo JSON de salida")
+    parser.add_argument("--out", default="data/results_caniva.json", help="Archivo JSON de salida")
     args = parser.parse_args()
 
     session = requests.Session()

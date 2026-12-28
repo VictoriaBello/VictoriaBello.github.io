@@ -47,7 +47,7 @@ jobs:
         continue-on-error: true
         run: |
           SINCE=$(date -u -d "30 days ago" +%Y-%m-%d)
-          python3 scripts/fetch_caniva_results.py --since "$SINCE" --max-pages 2 --out data/results.json
+          python3 scripts/fetch_caniva_results.py --since "$SINCE" --max-pages 2 --out data/results_caniva.json
 
       - name: Run Rottweiler events scraper (ACRR/ADRK/IFR/FCI)
         continue-on-error: true
@@ -74,7 +74,8 @@ jobs:
           title: "chore(data): update IGP events, news, facebook and results"
           body: "Actualización automática diaria de eventos, noticias, Facebook y resultados IGP."
           add-paths: |
-            data/results.json
+            data/results_caniva.json
+            data/results_poa.json
             data/events.json
             data/news.json
             data/facebook_posts.json

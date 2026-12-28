@@ -62,8 +62,17 @@ def main():
                 extra = sorted(set(other_keys) - set(es_keys))
                 errors.append(f"data/lang.json ({code}): claves desalineadas (faltan={missing}, sobran={extra})")
 
-    # Validar fechas e IDs duplicados en news.json, events.json, results.json
-    for name in ("data/news.json", "data/events.json", "data/results.json"):
+    # Validar fechas e IDs duplicados en news.json, events.json, results_*.json
+    RESULT_FILES = (
+        "data/results_caniva.json",
+        "data/results_poa.json",
+        "data/results_fci.json",
+        "data/results_fmbb.json",
+        "data/results_rsv2000.json",
+        "data/results_wusv.json",
+    )
+
+    for name in ("data/news.json", "data/events.json", *RESULT_FILES):
         data = loaded.get(name)
         if not isinstance(data, list):
             continue
@@ -86,19 +95,21 @@ def main():
                 if DATE_RE.match(str(start_date)) and DATE_RE.match(str(end_date)) and str(start_date) > str(end_date):
                     errors.append(f"{name}[{i}]: startDate ({start_date}) > endDate ({end_date})")
 
-    # Validar puntajes en results.json
-    results = loaded.get("data/results.json")
-    if isinstance(results, list):
+    # Validar puntajes en results_*.json
+    for rname in RESULT_FILES:
+        results = loaded.get(rname)
+        if not isinstance(results, list):
+            continue
         for i, item in enumerate(results):
             podium = item.get("podium") or []
             for p in podium:
                 a, b, c, total = p.get("a"), p.get("b"), p.get("c"), p.get("total")
                 for field, val in (("a", a), ("b", b), ("c", c), ("total", total)):
                     if is_invalid_number(val):
-                        errors.append(f"data/results.json[{i}] ({item.get('id', '?')} - {p.get('handler', '?')}): {field} inválido ({val})")
+                        errors.append(f"{rname}[{i}] ({item.get('id', '?')} - {p.get('handler', '?')}): {field} inválido ({val})")
                 if all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in (a, b, c, total)):
                     if a + b + c != total:
-                        msg = f"data/results.json[{i}] ({item.get('id', '?')} - {p.get('handler', '?')}): {a}+{b}+{c}={a+b+c} != {total}"
+                        msg = f"{rname}[{i}] ({item.get('id', '?')} - {p.get('handler', '?')}): {a}+{b}+{c}={a+b+c} != {total}"
                         if p.get("scoreWarning"):
                             warnings.append(f"[conocido] {msg}")
                         else:

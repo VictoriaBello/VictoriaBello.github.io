@@ -98,18 +98,26 @@ document.addEventListener('DOMContentLoaded', () => {
 
   async function loadResults() {
     try {
-      const [res, evRes] = await Promise.all([
-        fetch('data/results.json'),
+      const RESULT_FILES = [
+    'data/results_caniva.json',
+    'data/results_poa.json',
+    'data/results_fci.json',
+    'data/results_fmbb.json',
+    'data/results_rsv2000.json',
+    'data/results_wusv.json',
+  ];
+      const [chunks, evRes] = await Promise.all([
+        Promise.all(RESULT_FILES.map((url) => fetch(url).then((r) => (r.ok ? r.json() : [])).catch(() => []))),
         fetch('data/events.json').catch(() => null)
       ]);
-      results = res && res.ok ? await res.json() : [];
+      results = chunks.flat();
       const events = evRes && evRes.ok ? await evRes.json() : [];
       eventLeagues = Array.isArray(events) ? events.map(e => e.league).filter(Boolean) : [];
       populateSelects();
       updateFilterLabels();
       renderResults();
     } catch (err) {
-      console.error('Error cargando results.json:', err);
+      console.error('Error cargando results_*.json:', err);
     }
   }
 

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "wusv-2026",
+    "league": "WUSV",
+    "year": 2026,
+    "date": "2026-10-07 / 2026-10-11",
+    "location": {
+      "es": "Nova Gorica / Vipolže, Eslovenia",
+      "en": "Nova Gorica / Vipolže, Slovenia"
+    },
+    "title": {
+      "es": "WUSV World Championship IP 2026",
+      "en": "WUSV World Championship IP 2026"
+    },
+    "source": "WUSV",
+    "link": "https://www.wusv.org/en/",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Martin Pejša",
+        "country": "CZ",
+        "dog": "GRIM Golperand",
+        "breed": "Pastor Alemán",
+        "a": 95,
+        "b": 92,
+        "c": 95,
+        "total": 282,
+        "rating": "SG"
+      },
+      {
+        "place": 2,
+        "handler": "Angelo Taddei",
+        "country": "IT",
+        "dog": "Imzedrift's QONAN",
+        "breed": "Pastor Alemán",
+        "a": 96,
+        "b": 93,
+        "c": 88,
+        "total": 277,
+        "rating": "SG"
+      },
+      {
+        "place": 3,
+        "handler": "Giuseppe Spinello",
+        "country": "IT",
+        "dog": "CHARLY vom Hause Meraner",
+        "breed": "Pastor Alemán",
+        "a": 90,
+        "b": 91,
+        "c": 94,
+        "total": 275,
+        "rating": "SG"
+      }
+    ],
+    "scope": "international",
+    "category": "IGP 3"
+  }
+]
