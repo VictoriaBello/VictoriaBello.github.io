@@ -47,22 +47,22 @@ jobs:
         continue-on-error: true
         run: |
           SINCE=$(date -u -d "30 days ago" +%Y-%m-%d)
-          python3 scripts/fetch_caniva_results.py --since "$SINCE" --max-pages 2 --out data/results_caniva.json
+          python3 scripts/results/caniva.py --since "$SINCE" --max-pages 2 --out data/results_caniva.json
 
       - name: Run Rottweiler events scraper (ACRR/ADRK/IFR/FCI)
         continue-on-error: true
         run: |
-          python3 scripts/fetch_rottweiler_events.py --out data/events.json
+          python3 scripts/events/rottweiler.py --out data/events.json
 
       - name: Run Caniva events scraper
         continue-on-error: true
         run: |
-          python3 scripts/fetch_caniva_events.py --max-pages 3 --out data/events.json
+          python3 scripts/events/caniva.py --max-pages 3 --out data/events.json
 
       - name: Run POA scraper
         continue-on-error: true
         run: |
-          python3 scripts/fetch_poa_results.py
+          python3 scripts/results/poa.py
 
       - name: Create PR if data changed
         uses: peter-evans/create-pull-request@v7
