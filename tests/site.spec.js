@@ -131,7 +131,10 @@ test('events.html: filtros, combinaciones y eventos pasados', async ({ page }) =
 });
 
 test('results.html: filtros combinados, empty state, reset y caso Mariela Rojas', async ({ page }) => {
-  const results = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'results.json'), 'utf-8'));
+  const resultFiles = ['results_caniva.json', 'results_poa.json', 'results_fci.json', 'results_fmbb.json', 'results_rsv2000.json', 'results_wusv.json'];
+  const results = resultFiles.flatMap((f) =>
+    JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', f), 'utf-8'))
+  );
   const events = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'events.json'), 'utf-8'));
   const expectedLeagues = [...new Set([
     ...results.map((r) => r.league),

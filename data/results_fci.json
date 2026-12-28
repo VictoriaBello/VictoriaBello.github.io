@@ -1,0 +1,58 @@
+[
+  {
+    "id": "fci-igp-2026",
+    "league": "FCI",
+    "year": 2026,
+    "date": "2026-09-07 / 2026-09-13",
+    "location": {
+      "es": "Tychy, Polonia",
+      "en": "Tychy, Poland"
+    },
+    "title": {
+      "es": "34° FCI IGP World Championship 2026",
+      "en": "34th FCI IGP World Championship 2026"
+    },
+    "source": "FCI",
+    "link": "https://www.fci.be/es/",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Jan Böhm",
+        "country": "CZ",
+        "dog": "C'RAPPER King Regent",
+        "breed": "Malinois",
+        "a": 97,
+        "b": 93,
+        "c": 98,
+        "total": 288,
+        "rating": "V"
+      },
+      {
+        "place": 2,
+        "handler": "Iñigo Sierra Gala",
+        "country": "ES",
+        "dog": "LEVI v.d. Mecklenburger Rüpeln",
+        "breed": "Malinois",
+        "a": 95,
+        "b": 92,
+        "c": 97,
+        "total": 284,
+        "rating": "SG"
+      },
+      {
+        "place": 3,
+        "handler": "Bert Aerts",
+        "country": "BE",
+        "dog": "TAYBO Van de Berlex-Hoeve",
+        "breed": "Malinois",
+        "a": 94,
+        "b": 90,
+        "c": 99,
+        "total": 283,
+        "rating": "SG"
+      }
+    ],
+    "scope": "international",
+    "category": "IGP 3"
+  }
+]

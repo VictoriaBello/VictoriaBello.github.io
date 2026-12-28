@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rsv2000-2026",
+    "league": "RSV2000",
+    "year": 2026,
+    "date": "2026-10-01 / 2026-10-04",
+    "location": {
+      "es": "Straßberg, Alemania",
+      "en": "Straßberg, Germany"
+    },
+    "title": {
+      "es": "RSV2000 World Championship 2026",
+      "en": "RSV2000 World Championship 2026"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/interview-mit-der-siegerin-der-rsv-wm-2026/",
+    "note": {
+      "es": "1° puesto confirmado (primer Malinois campeón mundial RSV). Fuente oficial RSV2000 sin tabla pública de 2° y 3° puesto.",
+      "en": "1st place confirmed (first Malinois RSV World Champion). Official RSV2000 source without public 2nd/3rd place table."
+    },
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Véronique Morisod",
+        "country": "FR",
+        "dog": "Suprem de Solare's Venezuela",
+        "breed": "Malinois",
+        "a": null,
+        "b": null,
+        "c": null,
+        "total": null,
+        "rating": ""
+      }
+    ],
+    "scope": "international",
+    "category": "IGP 3"
+  }
+]

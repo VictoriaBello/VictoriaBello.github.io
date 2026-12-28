@@ -9,7 +9,7 @@ from urllib.parse import quote, urlsplit, urlunsplit
 import requests
 
 API_URL = "https://back.clubpoa.com.ar/sistema/noticias/all"
-RESULTS_PATH = Path("data/results.json")
+RESULTS_PATH = Path("data/results_poa.json")
 MIN_YEAR = datetime.now().year
 
 KEYWORDS = ("adiestramiento", "igp", "selectiv", "campeonato arg")
@@ -341,7 +341,7 @@ def merge_into_results(new_items: list[dict], min_year: int = MIN_YEAR) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Scraper de resultados POA (2025+) usando PDF, Excel y OCR.")
     parser.add_argument("--since-year", type=int, default=MIN_YEAR, help="Año mínimo a procesar (default: año actual)")
-    parser.add_argument("--dry-run", action="store_true", help="Ejecuta el scraper y validaciones sin modificar data/results.json")
+    parser.add_argument("--dry-run", action="store_true", help="Ejecuta el scraper y validaciones sin modificar data/results_poa.json")
     args = parser.parse_args()
 
     items = fetch_poa_results(min_year=args.since_year)
