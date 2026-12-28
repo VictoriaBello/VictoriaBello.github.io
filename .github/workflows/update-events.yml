@@ -29,7 +29,7 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: |
           python scripts/fetch_facebook.py
-          python scripts/update_all.py
+          python scripts/run_all.py
 
       - name: Commit changes via PR if any
         env:
