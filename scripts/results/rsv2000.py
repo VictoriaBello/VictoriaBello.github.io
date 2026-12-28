@@ -10,7 +10,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
-import fetch_caniva_results as caniva
+from scripts.results import caniva
 
 RESULTS_PATH = Path("data/results_rsv2000.json")
 
