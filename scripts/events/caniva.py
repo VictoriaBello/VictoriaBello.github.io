@@ -1,3 +1,4 @@
+from scripts.common.events import upsert_event_record
 import argparse
 import json
 import re
@@ -131,10 +132,16 @@ def merge_events(existing_path: Path, new_events: List[Dict[str, Any]]) -> int:
 
     by_id = {ev["id"]: ev for ev in existing if "id" in ev}
     added = 0
+    updated = 0
     for ev in new_events:
         if ev["id"] not in by_id:
             by_id[ev["id"]] = ev
             added += 1
+        else:
+            merged_ev, changed = upsert_event_record(by_id[ev["id"]], ev)
+            if changed:
+                by_id[ev["id"]] = merged_ev
+                updated += 1
 
     merged = sorted(by_id.values(), key=lambda x: x.get("startDate", ""))
     existing_path.write_text(

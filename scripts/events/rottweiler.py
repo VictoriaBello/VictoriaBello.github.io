@@ -1,3 +1,4 @@
+from scripts.common.events import upsert_event_record
 import argparse
 import json
 import re
@@ -244,7 +245,11 @@ def merge_events(existing_path: Path, new_events: List[Dict[str, Any]]) -> int:
             by_key[k] = ev
             added += 1
         elif _is_official_ifr(ev) and not _is_official_ifr(by_key[k]):
-            by_key[k] = ev
+            merged_ev, _ = upsert_event_record(by_key[k], ev)
+            by_key[k] = merged_ev
+        elif _is_official_ifr(ev) == _is_official_ifr(by_key[k]):
+            merged_ev, _ = upsert_event_record(by_key[k], ev)
+            by_key[k] = merged_ev
 
     by_id = {ev["id"]: ev for ev in by_key.values()}
 
