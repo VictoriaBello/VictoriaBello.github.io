@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function populateLeagueFilter() {
-    const leagues = [...new Set(events.map(ev => ev.league).filter(Boolean))];
+    const leagues = [...new Set(events.map(ev => ev.league).filter(l => l && l.toLowerCase() !== 'caniva'))];
     leagues.forEach(league => {
       const opt = document.createElement('option');
       opt.value = league;

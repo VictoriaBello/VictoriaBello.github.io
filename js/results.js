@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function populateSelects() {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const t = labels[lang];
-    const leagues = [...new Set([...results.map(r => r.league), ...eventLeagues].filter(Boolean))].sort();
+    const leagues = [...new Set([...results.map(r => r.league), ...eventLeagues].filter(l => l && l.toLowerCase() !== 'caniva'))].sort();
     const categories = [...new Set(results.map(r => r.category).filter(Boolean))].sort();
 
     if (leagueSelect) {
