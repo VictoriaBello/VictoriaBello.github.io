@@ -79,11 +79,11 @@
       "fmbbDesc": "Organización global para las razas de Pastor Belga. Tiene su propio Campeonato Mundial de IGP, evento más importante para los pastores belgas malinois.",
       "fmbbLink": "Sitio oficial de la FMBB (EN)",
       "cobDesc": "Principal club de raza que organiza competencias de IGP bajo el reglamento de la FCA y FCI en Argentina.",
-      "cobLink": "Sitio oficial del COB",
+      "cobLink": "Sin sitio oficial — Grupo de Facebook del COB",
       "rsvDesc": "Organización alemana enfocada en la ciencia del adiestramiento y la salud genética de los perros de trabajo.",
       "rsvLink": "Sitio oficial de RSV Global",
       "rsvLatamDesc": "Representación de RSV2000 en la región, encargada de organizar eventos y seminarios bajo el mismo reglamento en Latinoamérica, incluyendo Argentina.",
-      "rsvLatamLink": "Sitio oficial de RSV Global Latinoamérica",
+      "rsvLatamLink": "Sin sitio oficial — Facebook de RSV Global",
       "coapaDesc": "Confederación americana que agrupa a los clubes de la raza Pastor Alemán en la región (como POA, CHILCOA y CBPA) y organiza el campeonato continental.",
       "coapaLink": "Sitio oficial de COAPA",
       "kccDesc": "Organización canófila oficial de Chile, miembro de la FCI. Regula registros, exposiciones y actividades deportivas caninas.",
@@ -117,7 +117,8 @@
       "fcvDesc": "Entidad canófila nacional de Venezuela, afiliada a la FCI. Regula competencias y clubes de raza en el país.",
       "fcvLink": "Sitio oficial de FCV",
       "kcuDesc": "Institución rectora de la cinofilia en Uruguay, miembro de la FCI. Organiza exposiciones nacionales e internacionales.",
-      "kcuLink": "Sitio oficial de KCU"
+      "kcuLink": "Sitio oficial de KCU",
+      "rsvArgLink": "Facebook de RSV Global Buenos Aires (Argentina)"
     },
     "resources": {
       "title": "Recursos",
@@ -262,11 +263,11 @@
       "fmbbDesc": "Global organization for Belgian Shepherd breeds. It hosts its own IGP World Championship, the premier event for Belgian Malinois.",
       "fmbbLink": "Official FMBB Website (EN)",
       "cobDesc": "Main breed club organizing IGP competitions under FCA and FCI regulations in Argentina.",
-      "cobLink": "Official COB Website",
+      "cobLink": "No official website — COB Facebook Group",
       "rsvDesc": "German organization focused on training science and genetic health in working dogs.",
       "rsvLink": "Official RSV Global Website",
       "rsvLatamDesc": "Regional branch of RSV2000 responsible for organizing events and seminars under the same rules across Latin America, including Argentina.",
-      "rsvLatamLink": "Official RSV Global Latin America Website",
+      "rsvLatamLink": "No official website — RSV Global Facebook",
       "coapaDesc": "American confederation uniting German Shepherd breed clubs across the region (such as POA, CHILCOA, and CBPA) and organizing the continental championship.",
       "coapaLink": "Official COAPA website",
       "kccDesc": "Official kennel club of Chile, FCI member. Regulates registrations, shows, and canine sports activities.",
@@ -300,7 +301,8 @@
       "fcvDesc": "National kennel club of Venezuela, affiliated with the FCI. Regulates competitions and breed clubs in the country.",
       "fcvLink": "Official FCV website",
       "kcuDesc": "Governing cynology institution in Uruguay, FCI member. Organizes national and international shows.",
-      "kcuLink": "Official KCU website"
+      "kcuLink": "Official KCU website",
+      "rsvArgLink": "RSV Global Buenos Aires (Argentina) Facebook"
     },
     "resources": {
       "title": "Resources",
@@ -445,11 +447,11 @@
       "fmbbDesc": "Organização global para as raças de Pastor Belga. Tem seu próprio Campeonato Mundial de IGP, o evento mais importante para o Pastor Belga Malinois.",
       "fmbbLink": "Site oficial da FMBB (EN)",
       "cobDesc": "Principal clube de raça que organiza competições de IGP sob o regulamento da FCA e da FCI na Argentina.",
-      "cobLink": "Site oficial do COB",
+      "cobLink": "Sem site oficial — Grupo do Facebook do COB",
       "rsvDesc": "Organização alemã focada na ciência do adestramento e na saúde genética dos cães de trabalho.",
       "rsvLink": "Site oficial da RSV Global",
       "rsvLatamDesc": "Representação da RSV2000 na região, responsável por organizar eventos e seminários sob o mesmo regulamento na América Latina, incluindo a Argentina.",
-      "rsvLatamLink": "Site oficial da RSV Global América Latina",
+      "rsvLatamLink": "Sem site oficial — Facebook da RSV Global",
       "coapaDesc": "Confederação americana que reúne os clubes da raça Pastor Alemão na região (como POA, CHILCOA e CBPA) e organiza o campeonato continental.",
       "coapaLink": "Site oficial da COAPA",
       "kccDesc": "Organização cinófila oficial do Chile, membro da FCI. Regulamenta registros, exposições e atividades esportivas caninas.",
@@ -483,7 +485,8 @@
       "fcvDesc": "Entidade cinófila nacional da Venezuela, afiliada à FCI. Regulamenta competições e clubes de raça no país.",
       "fcvLink": "Site oficial da FCV",
       "kcuDesc": "Instituição gestora da cinofilia no Uruguai, membro da FCI. Organiza exposições nacionais e internacionais.",
-      "kcuLink": "Site oficial do KCU"
+      "kcuLink": "Site oficial do KCU",
+      "rsvArgLink": "Facebook da RSV Global Buenos Aires (Argentina)"
     },
     "resources": {
       "title": "Recursos",
