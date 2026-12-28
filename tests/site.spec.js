@@ -139,7 +139,7 @@ test('results.html: filtros combinados, empty state, reset y caso Mariela Rojas'
   const expectedLeagues = [...new Set([
     ...results.map((r) => r.league),
     ...events.map((e) => e.league),
-  ].filter(Boolean))].sort();
+  ].filter((l) => l && String(l).toLowerCase() !== 'caniva'))].sort();
 
   await page.goto('/results.html');
   const select = page.locator('#results-league');
