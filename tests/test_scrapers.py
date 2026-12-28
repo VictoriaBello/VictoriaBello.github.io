@@ -3,22 +3,20 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SCRIPTS_DIR = ROOT / "scripts"
-if str(SCRIPTS_DIR) not in sys.path:
-    sys.path.insert(0, str(SCRIPTS_DIR))
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
-# fetch_facebook.py lee os.environ["APIFY_TOKEN"] al importarse
 os.environ.setdefault("APIFY_TOKEN", "dummy-test-token")
 
-import validate_data
-import fetch_poa_results
-import fetch_facebook
-import fetch_caniva_results
+from scripts import validate_data
+from scripts import fetch_facebook
+from scripts.results import poa as fetch_poa_results
+from scripts.results import caniva as fetch_caniva_results
 
 
 def test_validate_data_helpers():
     assert validate_data.check_date("2026-12-27", "test") == []
-    assert validate_data.check_date("2026-12-27 / 2026-12-28", "test") == []
+    assert validate_data.check_date("2026-12-27/2026-12-28", "test") == []
     assert len(validate_data.check_date("27-12-2026", "test")) == 1
     assert validate_data.is_invalid_number(-1) is True
     assert validate_data.is_invalid_number(float("nan")) is True
