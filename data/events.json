@@ -95,25 +95,6 @@
     "link": "https://clubpoa.com.ar/calendario"
   },
   {
-    "id": "poa-112-2026",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2026-05-08",
-    "endDate": "2026-05-10",
-    "location": {
-      "es": "Argentina",
-      "en": "Argentina"
-    },
-    "title": {
-      "es": "SIEGER ARGENTINO DE ADIESTRAMIENTO.",
-      "en": "SIEGER ARGENTINO DE ADIESTRAMIENTO."
-    },
-    "source": "POA",
-    "link": "https://clubpoa.com.ar/calendario"
-  },
-  {
     "id": "fmbb-2026",
     "league": "FMBB",
     "country": "RO",
@@ -587,25 +568,6 @@
     "link": "https://www.rsv2000.de/"
   },
   {
-    "id": "rsv2000-herbstpr-fung-rsv2000-weende-wasserplatz-34346-gebrauchshund-2026-10-24",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-10-24",
-    "endDate": "2026-10-24",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "Herbstprüfung RSV2000 Weende / Wasserplatz, 34346 Gebrauchshundesport Vereinsmeisterschaft RSv2000 Hann.Münden Weende-Hann.Münden",
-      "en": "Herbstprüfung RSV2000 Weende / Wasserplatz, 34346 Gebrauchshundesport Vereinsmeisterschaft RSv2000 Hann.Münden Weende-Hann.Münden"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
     "id": "adrk-46-campeonato-alem-n-de-fh-adrk-2026-10-24",
     "league": "ADRK",
     "country": "DE",
@@ -720,6 +682,25 @@
     "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027"
   },
   {
+    "id": "caniva-winter-cup-2027-moheda-2027-01-01",
+    "league": "Caniva",
+    "country": "SE",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-03",
+    "location": {
+      "es": "Moheda, SE",
+      "en": "Moheda, SE"
+    },
+    "title": {
+      "es": "Winter Cup 2027-Moheda",
+      "en": "Winter Cup 2027-Moheda"
+    },
+    "source": "Caniva",
+    "link": "https://schaferhundklubben.caniva.com/event/23877/Winter-Cup-2027-Moheda"
+  },
+  {
     "id": "poa-examen-2027-01",
     "league": "POA",
     "country": "AR",
@@ -789,6 +770,25 @@
     },
     "source": "Caniva",
     "link": "https://oekv.caniva.com/event/23590/Ortsgruppenpr%C3%BCfung-Funny-Bones---MHTPIBGH-Winter-2027"
+  },
+  {
+    "id": "caniva-sporpr-ver-kreds-18-2027-02-27",
+    "league": "Caniva",
+    "country": "INT",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-27",
+    "location": {
+      "es": "INT",
+      "en": "INT"
+    },
+    "title": {
+      "es": "Sporprøver-Kreds 18",
+      "en": "Sporprøver-Kreds 18"
+    },
+    "source": "Caniva",
+    "link": "https://schaeferhundeklubben.caniva.com/event/23994/Sporpr%C3%B8ver-Kreds-18"
   },
   {
     "id": "adrk-primera-ztp-del-adrk-2027-2027-03-14",
