@@ -34,7 +34,7 @@ jobs:
       - name: Run events & news scraper (POA, WUSV, CBKC, RSV2000, COAPA)
         continue-on-error: true
         run: |
-          python3 scripts/update_all.py
+          python3 scripts/run_all.py
 
       - name: Run Facebook scraper (Apify)
         continue-on-error: true
