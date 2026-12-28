@@ -324,10 +324,12 @@ def fetch_poa_results(min_year: int = MIN_YEAR) -> list[dict]:
 
 def merge_into_results(new_items: list[dict], min_year: int = MIN_YEAR) -> None:
     existing = json.loads(RESULTS_PATH.read_text(encoding="utf-8")) if RESULTS_PATH.exists() else []
-    kept = [e for e in existing if not (e.get("league") == "POA" and int(e.get("year") or 0) >= min_year)]
-    combined = kept + new_items
+    by_id = {e["id"]: e for e in existing if e.get("id")}
+    for item in new_items:
+        by_id[item["id"]] = item
+    combined = list(by_id.values())
     RESULTS_PATH.write_text(json.dumps(combined, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"POA 2025+: {len(new_items)} bloques | Total en {RESULTS_PATH}: {len(combined)}")
+    print(f"POA 2025+: {len(new_items)} bloques actualizados | Total en {RESULTS_PATH}: {len(combined)}")
 
 
 def main() -> None:
