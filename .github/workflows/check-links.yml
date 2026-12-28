@@ -15,7 +15,7 @@ jobs:
       - name: Link Checker
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress --timeout 30 --max-retries 2 --accept 200,204,403,429 --exclude 'formspree\.io' --exclude 'fca\.org\.ar' './**/*.html' './**/*.md' './data/*.json'
+          args: --verbose --no-progress --timeout 30 --max-retries 2 --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" --accept 200,204,403,429 --exclude 'formspree\.io' --exclude 'fca\.org\.ar' './**/*.html' './**/*.md' './data/*.json'
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
