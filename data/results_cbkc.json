@@ -1,0 +1,1728 @@
+[
+  {
+    "id": "cbkc-igp-309",
+    "league": "CBKC",
+    "year": 2026,
+    "date": "2026-11-01",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=309",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Marcelo Liz Delino",
+        "country": "BR",
+        "dog": "Polly vox Meinerz",
+        "a": 78,
+        "b": 79,
+        "c": 84,
+        "total": 241,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-302",
+    "league": "CBKC",
+    "year": 2026,
+    "date": "2026-10-31",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=302",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Priscila Ognibene Guimarães",
+        "country": "BR",
+        "dog": "Monet do Titantoptrek",
+        "a": 96,
+        "b": 83,
+        "c": 92,
+        "total": 271,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "Diego Silva",
+        "country": "BR",
+        "dog": "Gringo Holly’s Land",
+        "a": 86,
+        "b": 90,
+        "c": 88,
+        "total": 264,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-294",
+    "league": "CBKC",
+    "year": 2026,
+    "date": "2026-09-26",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=294",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Alexandre Breviglieri",
+        "country": "BR",
+        "dog": "Don Vox Meinerz",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-269",
+    "league": "CBKC",
+    "year": 2026,
+    "date": "2026-09-04",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=269",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "JOSE AGUINALDO DINIZ DA SILVA",
+        "country": "BR",
+        "dog": "Thunder do Sadonana",
+        "a": 97,
+        "b": 88,
+        "c": 92,
+        "total": 277,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "Gustavo Brum Pinheiro",
+        "country": "BR",
+        "dog": "ABUT GUARDAS DO SUL",
+        "a": 84,
+        "b": 91,
+        "c": 92,
+        "total": 267,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 3,
+        "handler": "Celso Antonio Pinto",
+        "country": "BR",
+        "dog": "Frank do Ividal",
+        "a": 92,
+        "b": 80,
+        "c": 80,
+        "total": 252,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 4,
+        "handler": "Fabricio Tibere Ferreira Jardim",
+        "country": "BR",
+        "dog": "Ferro do JJJ",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 5,
+        "handler": "José Molinari Pinto",
+        "country": "BR",
+        "dog": "Diana do Ararapira Schaferhund",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 6,
+        "handler": "Marco Antonio Schneider",
+        "country": "BR",
+        "dog": "Eisen do Lupus Uivantes",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-288",
+    "league": "CBKC",
+    "year": 2026,
+    "date": "2026-08-22",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=288",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Clara Ruiz",
+        "country": "BR",
+        "dog": "O - Flor do Taba Ruiz",
+        "a": 75,
+        "b": 83,
+        "c": 88,
+        "total": 246,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-215",
+    "league": "CBKC",
+    "year": 2026,
+    "date": "2026-06-09",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=215",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Marcos Rangel",
+        "country": "BR",
+        "dog": "Big Boss Daxengel",
+        "a": 97,
+        "b": 93,
+        "c": 96,
+        "total": 286,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "José Alberto Moutella de Ávila",
+        "country": "BR",
+        "dog": "Draco Daxengel",
+        "a": 92,
+        "b": 94,
+        "c": 92,
+        "total": 278,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 3,
+        "handler": "Maria Molina",
+        "country": "BR",
+        "dog": "Ira Von Anauj Haus",
+        "a": 97,
+        "b": 94,
+        "c": 86,
+        "total": 277,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 4,
+        "handler": "JULIO CESAR RESENDE DA SILVA",
+        "country": "BR",
+        "dog": "Iron do Taba Ruiz",
+        "a": 97,
+        "b": 88,
+        "c": 90,
+        "total": 275,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 5,
+        "handler": "Pablo da Cunha Ruiz",
+        "country": "BR",
+        "dog": "Parendo Vinces Fortunae Filius",
+        "a": 94,
+        "b": 85,
+        "c": 94,
+        "total": 273,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 6,
+        "handler": "ORISVAL MARTINS DE LARA",
+        "country": "BR",
+        "dog": "Phanomen Sírius Black",
+        "a": 88,
+        "b": 89,
+        "c": 91,
+        "total": 268,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 7,
+        "handler": "Maurício Cortez Simões Nunes",
+        "country": "BR",
+        "dog": "Klassik Allert Warrior",
+        "a": 93,
+        "b": 85,
+        "c": 84,
+        "total": 262,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 8,
+        "handler": "Renan Rocha Oliveira",
+        "country": "BR",
+        "dog": "Bax Fortes do Estiva",
+        "a": 78,
+        "b": 91,
+        "c": 83,
+        "total": 252,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 9,
+        "handler": "Lucas Severiano de Lima Medeiros",
+        "country": "BR",
+        "dog": "Land do Taba Ruiz",
+        "a": 80,
+        "b": 86,
+        "c": 82,
+        "total": 248,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 10,
+        "handler": "Marcio de Luna Cerqueira",
+        "country": "BR",
+        "dog": "OGGRO DO VALE DO ITAIM",
+        "a": 72,
+        "b": 80,
+        "c": 90,
+        "total": 242,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 11,
+        "handler": "Fabiana Cassel Centenaro",
+        "country": "BR",
+        "dog": "Oitavada da obediência canina",
+        "a": 81,
+        "b": 75,
+        "c": 76,
+        "total": 232,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 12,
+        "handler": "Diego de Castro",
+        "country": "BR",
+        "dog": "Phanomen Vulcan",
+        "a": 74,
+        "b": 86,
+        "c": 65,
+        "total": 225,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 13,
+        "handler": "Luiz Augusto Koyama de Jesus",
+        "country": "BR",
+        "dog": "Ikon do Bharhut",
+        "a": 90,
+        "b": 58,
+        "c": 75,
+        "total": 223,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 14,
+        "handler": "Carlos Elias Gomes jr",
+        "country": "BR",
+        "dog": "Apache vom Osprey",
+        "a": 63,
+        "b": 80,
+        "c": 75,
+        "total": 218,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 15,
+        "handler": "MARCELO MIRANDA",
+        "country": "BR",
+        "dog": "Loko do Tabaruiz",
+        "a": 40,
+        "b": 82,
+        "c": 91,
+        "total": 213,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 16,
+        "handler": "Jorge E Paolillo",
+        "country": "BR",
+        "dog": "Ithan du Tulipe Noir",
+        "a": 30,
+        "b": 70,
+        "c": 86,
+        "total": 186,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 17,
+        "handler": "Maurício Cortez Simões Nunes",
+        "country": "BR",
+        "dog": "Omniarquia Lana",
+        "a": 54,
+        "b": 55,
+        "c": 76,
+        "total": 185,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 18,
+        "handler": "Danilo Araújo Portes",
+        "country": "BR",
+        "dog": "Oxy do Vale do Itaim",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 19,
+        "handler": "Meagan M Tilio da Silva Gomes",
+        "country": "BR",
+        "dog": "X'Tom vom Maringaland",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 20,
+        "handler": "André Luiz de Oliveira Rosa",
+        "country": "BR",
+        "dog": "Central Dog Hunter",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 21,
+        "handler": "Gustavo Brum Pinheiro",
+        "country": "BR",
+        "dog": "ABUT GUARDAS DO SUL",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 22,
+        "handler": "Cleber Alves Tiago",
+        "country": "BR",
+        "dog": "Bruce Wayne Daxengel",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 23,
+        "handler": "MARCONE RODRIGUES MARQUES",
+        "country": "BR",
+        "dog": "Loke BP",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-200",
+    "league": "CBKC",
+    "year": 2026,
+    "date": "2026-06-04",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=200",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "José Molinari Pinto",
+        "country": "BR",
+        "dog": "Diana do Ararapira Schaferhund",
+        "a": 0,
+        "b": 87,
+        "c": 0,
+        "total": 87,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "Jean Soares da Silva",
+        "country": "BR",
+        "dog": "Kabul Uber Lupus",
+        "a": 0,
+        "b": 87,
+        "c": 0,
+        "total": 87,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 3,
+        "handler": "Jose carlos de Almeida Oliveira Júnior",
+        "country": "BR",
+        "dog": "Jäkälän Gringo",
+        "a": 0,
+        "b": 71,
+        "c": 0,
+        "total": 71,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 4,
+        "handler": "Giancarlo Alonso Boero",
+        "country": "BR",
+        "dog": "Don Vox Meinerz",
+        "a": 0,
+        "b": 32,
+        "c": 0,
+        "total": 32,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 5,
+        "handler": "Rudivane Sutil de Oliveira",
+        "country": "BR",
+        "dog": "Castro do Guaritá Anama",
+        "a": 88,
+        "b": 83,
+        "c": 85,
+        "total": 256,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 6,
+        "handler": "Celso Antonio Pinto",
+        "country": "BR",
+        "dog": "Frank do Ividal",
+        "a": 97,
+        "b": 73,
+        "c": 72,
+        "total": 242,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 7,
+        "handler": "Luiz Augusto Koyama de Jesus",
+        "country": "BR",
+        "dog": "Ikon do Bharhut",
+        "a": 94,
+        "b": 74,
+        "c": 73,
+        "total": 241,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 8,
+        "handler": "Marco Antonio Schneider",
+        "country": "BR",
+        "dog": "Eisen do Lupus Uivantes",
+        "a": 80,
+        "b": 75,
+        "c": 81,
+        "total": 236,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 9,
+        "handler": "Guenther Jung Junior",
+        "country": "BR",
+        "dog": "Bundy Killer von Hunter Fort",
+        "a": 78,
+        "b": 80,
+        "c": 76,
+        "total": 234,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 10,
+        "handler": "Eugênio Gomes de Faria Netto",
+        "country": "BR",
+        "dog": "Jacko vom Haus Byron",
+        "a": 79,
+        "b": 77,
+        "c": 76,
+        "total": 232,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 11,
+        "handler": "Priscila Ognibene Guimarães",
+        "country": "BR",
+        "dog": "Monet do Titantoptrek",
+        "a": 30,
+        "b": 90,
+        "c": 84,
+        "total": 204,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 12,
+        "handler": "Juarez Ribeiro",
+        "country": "BR",
+        "dog": "Dilan da Fonte Luminosa",
+        "a": 30,
+        "b": 77,
+        "c": 77,
+        "total": 184,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 13,
+        "handler": "Pedro Sartini",
+        "country": "BR",
+        "dog": "Echo do QuildogBH",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 14,
+        "handler": "Caio Alexandre dos Santos Rodrigues",
+        "country": "BR",
+        "dog": "Vorgeher Khaos",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 15,
+        "handler": "Victor Saad",
+        "country": "BR",
+        "dog": "Nbjorn do bharuth",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-208",
+    "league": "CBKC",
+    "year": 2026,
+    "date": "2026-05-23",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=208",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Otacílio Ferreira de Araújo",
+        "country": "BR",
+        "dog": "L' Vegas Sadonana",
+        "a": 92,
+        "b": 80,
+        "c": 91,
+        "total": 263,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-201",
+    "league": "CBKC",
+    "year": 2026,
+    "date": "2026-03-27",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=201",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Thiago Monteiro",
+        "country": "BR",
+        "dog": "BENJAMIN BUTTON DAXENGEL",
+        "a": 73,
+        "b": 90,
+        "c": 89,
+        "total": 252,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-155",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-12-06",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=155",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "ANDRE LUIZ MONTEIRO DA SILVA FILHO",
+        "country": "BR",
+        "dog": "C-Kháos GO Von German",
+        "a": 96,
+        "b": 77,
+        "c": 73,
+        "total": 246,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-147",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-12-06",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=147",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Marcelo Liz Delino",
+        "country": "BR",
+        "dog": "Polly vox Meinerz",
+        "a": 72,
+        "b": 66,
+        "c": 0,
+        "total": 138,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-132",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-12-06",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=132",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Otacílio Ferreira de Araújo",
+        "country": "BR",
+        "dog": "L' Vegas Sadonana",
+        "a": 90,
+        "b": 86,
+        "c": 0,
+        "total": 176,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-109",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-11-22",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=109",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Rudivane Sutil de Oliveira",
+        "country": "BR",
+        "dog": "Castro do Guaritá Anama",
+        "a": 85,
+        "b": 86,
+        "c": 85,
+        "total": 256,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "José Molinari Pinto",
+        "country": "BR",
+        "dog": "Diana do Ararapira Schaferhund",
+        "a": 83,
+        "b": 85,
+        "c": 80,
+        "total": 248,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 3,
+        "handler": "JOSE AGUINALDO DINIZ DA SILVA",
+        "country": "BR",
+        "dog": "Thunder do Sadonana",
+        "a": 80,
+        "b": 78,
+        "c": 86,
+        "total": 244,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 4,
+        "handler": "Celso Antonio Pinto",
+        "country": "BR",
+        "dog": "Frank do Ividal",
+        "a": 85,
+        "b": 70,
+        "c": 84,
+        "total": 239,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 5,
+        "handler": "Giancarlo Alonso Boero",
+        "country": "BR",
+        "dog": "Don Vox Meinerz",
+        "a": 70,
+        "b": 74,
+        "c": 86,
+        "total": 230,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 6,
+        "handler": "Marco Antonio Schneider",
+        "country": "BR",
+        "dog": "Eisen do Lupus Uivantes",
+        "a": 48,
+        "b": 0,
+        "c": 0,
+        "total": 48,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 7,
+        "handler": "Marcelo Machado Oliveira",
+        "country": "BR",
+        "dog": "Brutus do taba Ruiz",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 7,
+        "handler": "Vitor Cangiani",
+        "country": "BR",
+        "dog": "A- Fosco Dom Scatolin",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-104",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-11-21",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=104",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "JULIO CESAR RESENDE DA SILVA",
+        "country": "BR",
+        "dog": "Iron do Taba Ruiz",
+        "a": 77,
+        "b": 84,
+        "c": 84,
+        "total": 245,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "MARCELO MIRANDA",
+        "country": "BR",
+        "dog": "Loko do Tabaruiz",
+        "a": 38,
+        "b": 61,
+        "c": 81,
+        "total": 180,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 3,
+        "handler": "Lucas Severiano de Lima Medeiros",
+        "country": "BR",
+        "dog": "Land do Taba Ruiz",
+        "a": 27,
+        "b": 75,
+        "c": 74,
+        "total": 176,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 4,
+        "handler": "Lucas Severiano de Lima Medeiros",
+        "country": "BR",
+        "dog": "Gângster do Taba Ruiz",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 4,
+        "handler": "Jean Soares da Silva",
+        "country": "BR",
+        "dog": "Kabul Uber Lupus",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-122",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-11-01",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=122",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Marco Antonio Schneider",
+        "country": "BR",
+        "dog": "Eisen do Lupus Uivantes",
+        "a": 72,
+        "b": 76,
+        "c": 80,
+        "total": 228,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-142",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-10-23",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=142",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Eugênio Gomes de Faria Netto",
+        "country": "BR",
+        "dog": "Jacko vom Haus Byron",
+        "a": 71,
+        "b": 84,
+        "c": 88,
+        "total": 243,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-118",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-10-11",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=118",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Fabiana Cassel Centenaro",
+        "country": "BR",
+        "dog": "Oitavada da obediência canina",
+        "a": 89,
+        "b": 79,
+        "c": 76,
+        "total": 244,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-59",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-08-02",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=59",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Lucas Severiano de Lima Medeiros",
+        "country": "BR",
+        "dog": "Land do Taba Ruiz",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-99",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-07-26",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=99",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Eduardo Giorgi",
+        "country": "BR",
+        "dog": "Phanomen Brucken Brasil Brian",
+        "a": 90,
+        "b": 87,
+        "c": 90,
+        "total": 267,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "Marcio de Luna Cerqueira",
+        "country": "BR",
+        "dog": "OGGRO DO VALE DO ITAIM",
+        "a": 96,
+        "b": 85,
+        "c": 85,
+        "total": 266,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-78",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-07-19",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=78",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "ORISVAL MARTINS DE LARA",
+        "country": "BR",
+        "dog": "Phanomen Sírius Black",
+        "a": 86,
+        "b": 83,
+        "c": 85,
+        "total": 254,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-72",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-07-10",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=72",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "José Alberto Moutella de Ávila",
+        "country": "BR",
+        "dog": "Inka do Aliança Mineira",
+        "a": 92,
+        "b": 84,
+        "c": 77,
+        "total": 253,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "Vitor Cangiani",
+        "country": "BR",
+        "dog": "A- Fosco Dom Scatolin",
+        "a": 89,
+        "b": 81,
+        "c": 80,
+        "total": 250,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 3,
+        "handler": "Marcos Paulo Alves Coelho",
+        "country": "BR",
+        "dog": "Black Jack Vox meinerz",
+        "a": 90,
+        "b": 78,
+        "c": 78,
+        "total": 246,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 4,
+        "handler": "Luiz Augusto Koyama de Jesus",
+        "country": "BR",
+        "dog": "Ikon do Bharhut",
+        "a": 76,
+        "b": 81,
+        "c": 88,
+        "total": 245,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 5,
+        "handler": "José Molinari Pinto",
+        "country": "BR",
+        "dog": "Diana do Ararapira Schaferhund",
+        "a": 82,
+        "b": 81,
+        "c": 73,
+        "total": 236,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 6,
+        "handler": "Rodrigo Fernando Natali Quirino",
+        "country": "BR",
+        "dog": "A-RAGD DO LHSENS",
+        "a": 72,
+        "b": 77,
+        "c": 70,
+        "total": 219,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 7,
+        "handler": "Jean Soares da Silva",
+        "country": "BR",
+        "dog": "Kabul Uber Lupus",
+        "a": 87,
+        "b": 84,
+        "c": 61,
+        "total": 232,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 8,
+        "handler": "GUSTAVO SANTANA DE OLIVEIRA",
+        "country": "BR",
+        "dog": "N BJORN DO BHARUTH",
+        "a": 74,
+        "b": 65,
+        "c": 70,
+        "total": 209,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 9,
+        "handler": "Celso Antonio Pinto",
+        "country": "BR",
+        "dog": "Frank do Ividal",
+        "a": 12,
+        "b": 83,
+        "c": 73,
+        "total": 168,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 10,
+        "handler": "Adriano vargas Fernandes",
+        "country": "BR",
+        "dog": "Kimbo Vom Hofe Schumacher",
+        "a": 79,
+        "b": 35,
+        "c": 0,
+        "total": 114,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 11,
+        "handler": "Giancarlo Alonso Boero",
+        "country": "BR",
+        "dog": "Don Vox Meinerz",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 11,
+        "handler": "Rudivane Sutil de Oliveira",
+        "country": "BR",
+        "dog": "Castro do Guaritá Anama",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 11,
+        "handler": "Rogério Mantovani Naldi",
+        "country": "BR",
+        "dog": "Dax Lupus Uivantes",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 11,
+        "handler": "JOSE AGUINALDO DINIZ DA SILVA",
+        "country": "BR",
+        "dog": "Thunder do Sadonana",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 11,
+        "handler": "Fabiano do Rocio Santos",
+        "country": "BR",
+        "dog": "Teodora do Sadonana",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 11,
+        "handler": "Rico Teixeira",
+        "country": "BR",
+        "dog": "Duna vox Meinerz (Sahm)",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 11,
+        "handler": "Jose Rivas Salguero",
+        "country": "BR",
+        "dog": "Coco vom Haus Tulpe",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-49",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-06-19",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=49",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Pablo da Cunha Ruiz",
+        "country": "BR",
+        "dog": "Parendo Vinces Fortunae Filius",
+        "a": 97,
+        "b": 95,
+        "c": 94,
+        "total": 286,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "Jean Soares da Silva",
+        "country": "BR",
+        "dog": "Kabul Uber Lupus",
+        "a": 94,
+        "b": 85,
+        "c": 92,
+        "total": 271,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 3,
+        "handler": "ORISVAL MARTINS DE LARA",
+        "country": "BR",
+        "dog": "Phanomen Sírius Black",
+        "a": 90,
+        "b": 84,
+        "c": 92,
+        "total": 266,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 3,
+        "handler": "Marcelo Machado Oliveira",
+        "country": "BR",
+        "dog": "Brutus do taba Ruiz",
+        "a": 88,
+        "b": 86,
+        "c": 92,
+        "total": 266,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 5,
+        "handler": "Danilo Araújo Portes",
+        "country": "BR",
+        "dog": "Oxy do Vale do Itaim",
+        "a": 92,
+        "b": 89,
+        "c": 81,
+        "total": 262,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 6,
+        "handler": "Cleber Alves Tiago",
+        "country": "BR",
+        "dog": "Bruce Wayne Daxengel",
+        "a": 91,
+        "b": 90,
+        "c": 76,
+        "total": 257,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 7,
+        "handler": "André Luiz de Oliveira Rosa",
+        "country": "BR",
+        "dog": "Central Dog Hunter",
+        "a": 79,
+        "b": 81,
+        "c": 77,
+        "total": 237,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 8,
+        "handler": "Eduardo Giorgi",
+        "country": "BR",
+        "dog": "Phanomen Brucken Brasil Brian",
+        "a": 58,
+        "b": 90,
+        "c": 84,
+        "total": 232,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 9,
+        "handler": "Ana Lucia Rodrigues",
+        "country": "BR",
+        "dog": "PHANOMEN IANGUI",
+        "a": 51,
+        "b": 86,
+        "c": 88,
+        "total": 225,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 10,
+        "handler": "MARCELO MIRANDA",
+        "country": "BR",
+        "dog": "Loko do Tabaruiz",
+        "a": 61,
+        "b": 75,
+        "c": 87,
+        "total": 223,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 11,
+        "handler": "Marcio de Luna Cerqueira",
+        "country": "BR",
+        "dog": "OGGRO DO VALE DO ITAIM",
+        "a": 48,
+        "b": 74,
+        "c": 89,
+        "total": 211,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 12,
+        "handler": "Maurício Cortez Simões Nunes",
+        "country": "BR",
+        "dog": "Klassik Allert Warrior",
+        "a": 49,
+        "b": 74,
+        "c": 84,
+        "total": 207,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 13,
+        "handler": "Gabriel Ferreira dos Santos",
+        "country": "BR",
+        "dog": "Euro Vale dos Caes",
+        "a": 38,
+        "b": 56,
+        "c": 69,
+        "total": 163,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 14,
+        "handler": "Diego de castro aranha",
+        "country": "BR",
+        "dog": "Omniarquia Lotan",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 14,
+        "handler": "Luiz Augusto Koyama de Jesus",
+        "country": "BR",
+        "dog": "Ikon do Bharhut",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 14,
+        "handler": "Maria Molina",
+        "country": "BR",
+        "dog": "Ira Von Anauj Haus",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 14,
+        "handler": "Alejandra Pajot",
+        "country": "BR",
+        "dog": "Atenas Alba del Plata",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 14,
+        "handler": "JULIO CESAR RESENDE DA SILVA",
+        "country": "BR",
+        "dog": "Iron do Taba Ruiz",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      },
+      {
+        "place": 14,
+        "handler": "Lucas Severiano de Lima Medeiros",
+        "country": "BR",
+        "dog": "Gângster do Taba Ruiz",
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "total": 0,
+        "rating": "REPROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-16",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-03-15",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=16",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "ORISVAL MARTINS DE LARA",
+        "country": "BR",
+        "dog": "Phanomen Sírius Black",
+        "a": 97,
+        "b": 93,
+        "c": 85,
+        "total": 275,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "Martha Ruiz",
+        "country": "BR",
+        "dog": "Ginger do Taba Ruiz",
+        "a": 97,
+        "b": 91,
+        "c": 80,
+        "total": 268,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-14",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-03-15",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=14",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "Danilo Araújo Portes",
+        "country": "BR",
+        "dog": "Oxy do Vale do Itaim",
+        "a": 90,
+        "b": 81,
+        "c": 81,
+        "total": 252,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "GUSTAVO SANTANA DE OLIVEIRA",
+        "country": "BR",
+        "dog": "N BJORN DO BHARUTH",
+        "a": 91,
+        "b": 73,
+        "c": 70,
+        "total": 234,
+        "rating": "APROVADO"
+      }
+    ]
+  },
+  {
+    "id": "cbkc-igp-7",
+    "league": "CBKC",
+    "year": 2025,
+    "date": "2025-02-22",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "CNA - CBKC",
+      "en": "CNA - CBKC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=7",
+    "podium": [
+      {
+        "place": 1,
+        "handler": "ORISVAL MARTINS DE LARA",
+        "country": "BR",
+        "dog": "Phanomen Sírius Black",
+        "a": 86,
+        "b": 84,
+        "c": 90,
+        "total": 260,
+        "rating": "APROVADO"
+      },
+      {
+        "place": 2,
+        "handler": "Elisa Pedrosa Camatari",
+        "country": "BR",
+        "dog": "Phanomen Raven",
+        "a": 72,
+        "b": 72,
+        "c": 79,
+        "total": 223,
+        "rating": "APROVADO"
+      }
+    ]
+  }
+]
