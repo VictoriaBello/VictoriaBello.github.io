@@ -12,6 +12,8 @@ document.addEventListener('DOMContentLoaded', () => {
   let activeScope = 'all';
   let activeQuery = '';
   let activeLeague = '';
+  let activeSort = 'date-desc';
+  const sortSelect = document.getElementById('results-sort');
   let activeCategory = '';
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
 
@@ -21,7 +23,9 @@ document.addEventListener('DOMContentLoaded', () => {
       national: 'Nacional',
       international: 'Internacional',
       searchPlaceholder: 'Buscar perro, guía, título, país...',
-      allLeagues: 'Todas las ligas',
+      sortDateDesc: 'Fecha (recientes)',
+      sortDateAsc: 'Fecha (antiguos)',
+      sortLeagueAsc: 'Liga (A-Z)',
       allCategories: 'Todos los niveles',
       reset: 'Limpiar',
       noResults: 'No hay resultados para este filtro.'
@@ -57,6 +61,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     if (searchInput) searchInput.placeholder = t.searchPlaceholder;
     if (leagueSelect && leagueSelect.options.length > 0) leagueSelect.options[0].textContent = t.allLeagues;
+    if (sortSelect && sortSelect.options.length >= 3) {
+      sortSelect.options[0].textContent = t.sortDateDesc;
+      sortSelect.options[1].textContent = t.sortDateAsc;
+      sortSelect.options[2].textContent = t.sortLeagueAsc;
+    }
     if (categorySelect && categorySelect.options.length > 0) categorySelect.options[0].textContent = t.allCategories;
     if (resetBtn) resetBtn.textContent = t.reset;
   }
@@ -125,13 +134,34 @@ document.addEventListener('DOMContentLoaded', () => {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     container.innerHTML = '';
 
-    const filtered = results.filter(item => {
-      if (activeScope !== 'all' && item.scope !== activeScope) return false;
-      if (activeLeague && item.league !== activeLeague) return false;
-      if (activeCategory && item.category !== activeCategory) return false;
-      if (!matchesQuery(item, activeQuery)) return false;
-      return true;
-    });
+    const parseSortDate = (d) => {
+      if (!d) return 0;
+      const head = String(d).split(' / ')[0].trim();
+      const iso = /^(\d{4})-(\d{2})-(\d{2})/.exec(head);
+      if (iso) return Date.UTC(+iso[1], +iso[2] - 1, +iso[3]);
+      const dmy = /^(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(head);
+      if (dmy) return Date.UTC(+dmy[3], +dmy[2] - 1, +dmy[1]);
+      const ts = Date.parse(head);
+      return Number.isNaN(ts) ? 0 : ts;
+    };
+
+    const filtered = results
+      .filter(item => {
+        if (activeScope !== 'all' && item.scope !== activeScope) return false;
+        if (activeLeague && item.league !== activeLeague) return false;
+        if (activeCategory && item.category !== activeCategory) return false;
+        if (!matchesQuery(item, activeQuery)) return false;
+        return true;
+      })
+      .sort((a, b) => {
+        if (activeSort === 'league-asc') {
+          const cmp = String(a.league || '').localeCompare(String(b.league || ''));
+          if (cmp !== 0) return cmp;
+          return parseSortDate(b.date) - parseSortDate(a.date);
+        }
+        const diff = parseSortDate(a.date) - parseSortDate(b.date);
+        return activeSort === 'date-asc' ? diff : -diff;
+      });
 
     if (filtered.length === 0) {
       container.innerHTML = `<p style="color:#777;">${labels[lang].noResults}</p>`;
@@ -229,10 +259,19 @@ document.addEventListener('DOMContentLoaded', () => {
       activeQuery = '';
       activeLeague = '';
       activeCategory = '';
+      activeSort = 'date-desc';
       filterBtns.forEach(b => b.classList.toggle('active', b.dataset.scope === 'all'));
       if (searchInput) searchInput.value = '';
       if (leagueSelect) leagueSelect.value = '';
       if (categorySelect) categorySelect.value = '';
+      if (sortSelect) sortSelect.value = 'date-desc';
+      renderResults();
+    });
+  }
+
+  if (sortSelect) {
+    sortSelect.addEventListener('change', (e) => {
+      activeSort = e.target.value;
       renderResults();
     });
   }
