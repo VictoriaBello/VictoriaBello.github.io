@@ -19,6 +19,30 @@
     "link": "https://www.rsv2000.de/"
   },
   {
+    "id": "fci-tracking-dogs-2026-04-07",
+    "title": "FCI Tracking Dogs World Championship 2026",
+    "league": "FCI",
+    "country": "INT",
+    "city": "Vranov nad Toplòu Slovakia",
+    "startDate": "2026-04-07",
+    "endDate": "2026-04-12",
+    "category": "Tracking Dogs",
+    "source": "FCI",
+    "link": "http://www.zsksr.sk"
+  },
+  {
+    "id": "fci-rescue-dogs-2026-04-15",
+    "title": "FCI Rescue Dogs World Championship 2026",
+    "league": "FCI",
+    "country": "INT",
+    "city": "Vipolze (Nova Gorica) Slovenia",
+    "startDate": "2026-04-15",
+    "endDate": "2026-04-20",
+    "category": "Rescue Dogs",
+    "source": "FCI",
+    "link": "https://www.fci.be/medias/FCI-CAL-CHA-2026-2029-23846.pdf"
+  },
+  {
     "id": "acrr-acrr-exp-n-187-exp-n-188-2026-04-25",
     "league": "ACRR",
     "country": "AR",
@@ -443,6 +467,18 @@
     },
     "source": "FCI",
     "link": "https://www.fci.be/es/"
+  },
+  {
+    "id": "fci-utility-dogs-2026-09-07",
+    "title": "FCI Utility Dogs World Championship 2026",
+    "league": "FCI",
+    "country": "INT",
+    "city": "Tychy Poland",
+    "startDate": "2026-09-07",
+    "endDate": "2026-09-13",
+    "category": "Utility Dogs",
+    "source": "FCI",
+    "link": "http://www.zkwp.pl"
   },
   {
     "id": "adrk-54-klubsieger-zuchtschau-adrk-2026-09-19",
@@ -931,6 +967,18 @@
       "b": "Jens-Peter Flügge (D)",
       "c": "Pedro Luis Gutiérrez Rebolledo (E)"
     }
+  },
+  {
+    "id": "fci-rescue-dog-teams-2027-05-06",
+    "title": "FCI Rescue Dog Teams World Championship 2027",
+    "league": "FCI",
+    "country": "INT",
+    "city": "Craiova Romania",
+    "startDate": "2027-05-06",
+    "endDate": "2027-05-09",
+    "category": "Rescue Dog Teams",
+    "source": "FCI",
+    "link": "https://www.fci.be/medias/FCI-CAL-CHA-2026-2029-23846.pdf"
   },
   {
     "id": "rsv-kca-2027-fecha-1",

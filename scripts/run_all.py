@@ -17,6 +17,7 @@ from scripts.events.cbkc import update_cbkc_events
 from scripts.events.coapa import update_coapa_events
 from scripts.events.poa import update_poa_events, update_poa_news
 from scripts.events.rsv2000 import update_rsv2000_events
+from scripts.events.fci import update_fci_events
 from scripts.events.wusv import update_wusv_judges
 
 EVENTS_PATH = Path("data/events.json")
@@ -95,6 +96,7 @@ def main() -> None:
         | update_cbkc_events(events)
         | update_rsv2000_events(events)
         | update_coapa_events(events)
+        | update_fci_events(events)
     )
     nw_changed = update_poa_news(news)
 
