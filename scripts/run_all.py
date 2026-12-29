@@ -1,4 +1,7 @@
 from scripts.results.fci import parse_fci_results_html, upsert_fci_results
+from scripts.results.caniva import main as run_caniva_results
+from scripts.results.poa import main as run_poa_results
+from scripts.results.rsv2000 import main as run_rsv2000_results
 import json
 import re
 import sys
@@ -102,6 +105,15 @@ def main() -> None:
 
     check_fci_championships()
     check_fci_results(str(date.today().year))
+    for name, fn in [
+        ("CANIVA RESULTS", run_caniva_results),
+        ("POA RESULTS", run_poa_results),
+        ("RSV2000 RESULTS", run_rsv2000_results),
+    ]:
+        try:
+            fn()
+        except Exception as exc:
+            print(f"[ERR {name}] {exc}")
     check_oveman()
 
     if ev_changed:
