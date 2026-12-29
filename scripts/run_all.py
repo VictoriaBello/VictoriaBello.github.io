@@ -66,7 +66,7 @@ def check_fci_results(year: str) -> None:
         r2 = s.post(FCI_RESULTS_URL, data=payload, headers=HEADERS, timeout=25)
         r2.raise_for_status()
         records = parse_fci_results_html(r2.text, year)
-        out_path = Path("data/fci_results.json")
+        out_path = Path("data/results_fci.json")
         existing = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else []
         merged, changed = upsert_fci_results(existing, records)
         if changed:

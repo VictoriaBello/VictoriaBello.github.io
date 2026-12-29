@@ -54,5 +54,645 @@
     ],
     "scope": "international",
     "category": "IGP 3"
+  },
+  {
+    "id": "fci-2026-t0-r1",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Presentation": "Structure"
+    }
+  },
+  {
+    "id": "fci-2026-t0-r2",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Presentation": "History"
+    }
+  },
+  {
+    "id": "fci-2026-t0-r3",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Presentation": "Activities"
+    }
+  },
+  {
+    "id": "fci-2026-t0-r4",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Presentation": "General Committee"
+    }
+  },
+  {
+    "id": "fci-2026-t0-r5",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Presentation": "Honorary Members"
+    }
+  },
+  {
+    "id": "fci-2026-t0-r6",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Presentation": "Standards Commission"
+    }
+  },
+  {
+    "id": "fci-2026-t0-r7",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Presentation": "Scientific Commission"
+    }
+  },
+  {
+    "id": "fci-2026-t1-r1",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Search a breed": "Breeds recognised on a definitive basis"
+    }
+  },
+  {
+    "id": "fci-2026-t1-r2",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Search a breed": "Breeds recognised on a provisonal basis"
+    }
+  },
+  {
+    "id": "fci-2026-t1-r3",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Search a breed": "Breeds, varieties and CACIB award"
+    }
+  },
+  {
+    "id": "fci-2026-t1-r4",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Search a breed": "Breeds, varieties and crosses"
+    }
+  },
+  {
+    "id": "fci-2026-t1-r5",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Search a breed": "Breeds not subject to a working trial and working class"
+    }
+  },
+  {
+    "id": "fci-2026-t1-r6",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Search a breed": "Breed-specific education"
+    }
+  },
+  {
+    "id": "fci-2026-t1-r7",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Search a breed": "Breed Specific Instructions (BSI) regarding exaggerations in pedigree dogs"
+    }
+  },
+  {
+    "id": "fci-2026-t1-r8",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Search a breed": "Surface anatomy"
+    }
+  },
+  {
+    "id": "fci-2026-t1-r9",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Search a breed": "Standards published over the last 6 months"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r1",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Internal Rules"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r2",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "International Championship"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r3",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Breeding"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r4",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Shows"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r5",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Doping"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r6",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Show Judges"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r7",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Junior Handling"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r8",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Agility"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r9",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Obedience"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r10",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Utility Dogs"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r11",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Mondioring"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r12",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Search and Rescue Dogs"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r13",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Herding Dogs"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r14",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Earth Dogs"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r15",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Sledge Dogs"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r16",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Hounds"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r17",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Continental Pointers"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r18",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "British Pointers"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r19",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Retrievers"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r20",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Spaniels"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r21",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Sighthounds"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r22",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Flyball"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r23",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Dog Dancing"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r24",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Grooming"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r25",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Rally Obedience"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r26",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Truffle Search"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r27",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Water Work"
+    }
+  },
+  {
+    "id": "fci-2026-t2-r28",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Statutes": "Hoopers"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r1",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Standards"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r2",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Scientific"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r3",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Obedience"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r4",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Utility Dogs"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r5",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Search and Rescue Dogs (SAR)"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r6",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Sighthound Sport"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r7",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Herding Dogs"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r8",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Dog Dancing"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r9",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "FCI Youth"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r10",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Breeding"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r11",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Rally Obedience"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r12",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Education & Public Relations"
+    }
+  },
+  {
+    "id": "fci-2026-t3-r13",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Our commissions": "Sledge Dog"
+    }
+  },
+  {
+    "id": "fci-2026-t4-r1",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "The next generation of the FCI": "Presentation"
+    }
+  },
+  {
+    "id": "fci-2026-t4-r2",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "The next generation of the FCI": "Mission, Vision and Values"
+    }
+  },
+  {
+    "id": "fci-2026-t4-r3",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "The next generation of the FCI": "Founding members"
+    }
+  },
+  {
+    "id": "fci-2026-t4-r4",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "The next generation of the FCI": "Junior Handling"
+    }
+  },
+  {
+    "id": "fci-2026-t4-r5",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "The next generation of the FCI": "GA 2015"
+    }
+  },
+  {
+    "id": "fci-2026-t4-r6",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "The next generation of the FCI": "Summaries & Plans"
+    }
+  },
+  {
+    "id": "fci-2026-t4-r7",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "The next generation of the FCI": "How to establish a national Youth canine organisation"
+    }
+  },
+  {
+    "id": "fci-2026-t4-r8",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "The next generation of the FCI": "How to organize Youth activities for cynological venues"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r1",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "FCI"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r2",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2025"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r3",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2024"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r4",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2023"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r5",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2022"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r6",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2021"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r7",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2020"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r8",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2019"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r9",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2018"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r10",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2017"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r11",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2016"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r12",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2015"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r13",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2014"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r14",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "2013-2003"
+    }
+  },
+  {
+    "id": "fci-2026-t5-r15",
+    "source": "fci",
+    "year": "2026",
+    "data": {
+      "Members, partners & sections": "Other statistics"
+    }
   }
 ]
