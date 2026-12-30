@@ -67,6 +67,7 @@ jobs:
       - name: Create PR if data changed
         uses: peter-evans/create-pull-request@v7
         with:
+          token: ${{ secrets.PR_PAT }}
           commit-message: "chore(data): update IGP events, news, facebook and results"
           branch: bot/update-igp-results
           branch-suffix: timestamp
