@@ -1,0 +1,19 @@
+[
+  {
+    "id": "podium-sport-dog",
+    "active": true,
+    "name": "Podium Sport Dog",
+    "url": "https://www.instagram.com/podiumsportdog/?utm_source=igpnews&utm_medium=referral&utm_campaign=pilot_podium",
+    "placements": ["results", "events"],
+    "tagline": {
+      "es": "Transportadoras de aluminio ultradurables y ultralivianas",
+      "en": "Ultra-durable and ultra-lightweight aluminum dog crates",
+      "pt": "Caixas de transporte de alumínio ultraduráveis e ultraleves"
+    },
+    "cta": {
+      "es": "Ver en Instagram →",
+      "en": "View on Instagram →",
+      "pt": "Ver no Instagram →"
+    }
+  }
+]
