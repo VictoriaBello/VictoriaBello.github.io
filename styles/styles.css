@@ -1005,3 +1005,60 @@ header.home-header nav a {
     padding: 4px 6px;
   }
 }
+
+/* Sponsor card (compact pilot block) */
+#sponsor-slot {
+  margin-top: 2rem;
+}
+
+.sponsor-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  max-width: 680px;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.sponsor-card-body {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.sponsor-card-name {
+  display: block;
+  font-size: 0.98rem;
+  color: #222;
+}
+
+.sponsor-card-tagline {
+  margin: 0.2rem 0 0 0;
+  font-size: 0.88rem;
+  color: #555;
+}
+
+.sponsor-card-cta {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #1a56db;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.sponsor-card-cta:hover {
+  text-decoration: underline;
+}
+
+.sponsor-card-img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  flex-shrink: 0;
+}
