@@ -234,11 +234,21 @@ test('integridad mobile y de recursos: sin overflow, imágenes y enlaces', async
     );
     expect(overflow, `Overflow horizontal en ${route}`).toBe(false);
 
-    const brokenImages = await page.locator('img').evaluateAll((imgs) =>
-      imgs
-        .filter((img) => img.offsetParent !== null && (!img.complete || img.naturalWidth === 0))
-        .map((img) => img.getAttribute('src'))
-    );
+    const brokenImages = await page.locator('img').evaluateAll(async (imgs) => {
+      const visible = imgs.filter((img) => img.offsetParent !== null);
+      await Promise.all(
+        visible.map((img) => {
+          if (img.complete) return Promise.resolve();
+          return new Promise((resolve) => {
+            img.addEventListener('load', resolve, { once: true });
+            img.addEventListener('error', resolve, { once: true });
+          });
+        })
+      );
+      return visible
+        .filter((img) => !img.complete || img.naturalWidth === 0)
+        .map((img) => img.getAttribute('src'));
+    });
     expect(brokenImages, `Imágenes rotas en ${route}`).toEqual([]);
 
     const badLinks = await page.locator('a').evaluateAll((as) =>
