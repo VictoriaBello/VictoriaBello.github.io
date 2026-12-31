@@ -1,5 +1,181 @@
 [
   {
+    "id": "wusv-wm-ip-2027",
+    "league": "WUSV",
+    "type": "international",
+    "startDate": "2027-10-11",
+    "endDate": "2027-10-17",
+    "title": {
+      "es": "Campeonato Mundial WUSV IP 2027",
+      "en": "WUSV World Championship IP 2027"
+    },
+    "location": {
+      "es": "ul. Edukacji 7, 43-100 Tychy, Polen",
+      "en": "ul. Edukacji 7, 43-100 Tychy, Polen"
+    },
+    "source": "WUSV",
+    "link": "https://www.wusv.org/en/events/wusv-world-championship",
+    "judges": {
+      "head": "Peter Mayerl (A)",
+      "a": "Donald Yelle (USA)",
+      "b": "Leonardo Roman (I)",
+      "c": "Jari Kokkonen (Fin)"
+    },
+    "date": "2027-10-11"
+  },
+  {
+    "id": "wusv-universal-2027",
+    "league": "WUSV",
+    "type": "international",
+    "startDate": "2027-05-04",
+    "endDate": "2027-05-09",
+    "title": {
+      "es": "Campeonato Mundial WUSV Universal 2027",
+      "en": "WUSV World Championship Universal 2027"
+    },
+    "location": {
+      "es": "Codroipo (Udine), Via Circonvallazione Sud 25",
+      "en": "Codroipo (Udine), Via Circonvallazione Sud 25"
+    },
+    "source": "WUSV",
+    "link": "https://www.wusv.org/en/events/wusv-universal-sieger-competition",
+    "judges": {
+      "head": "Toine Jonkers (NL)",
+      "tracking": "Hans Graf (CH)",
+      "a": "Johannes Eitler (A)",
+      "b": "Jens-Peter Flügge (D)",
+      "c": "Pedro Luis Gutiérrez Rebolledo (E)"
+    },
+    "date": "2027-05-04"
+  },
+  {
+    "id": "wusv-jugend-2026",
+    "league": "WUSV",
+    "type": "international",
+    "startDate": "2026-06-19",
+    "endDate": "2026-06-21",
+    "title": {
+      "es": "WUSV Jugendmeisterschaft 2026",
+      "en": "WUSV Youth Championship 2026"
+    },
+    "location": {
+      "es": "Kaatsheuvel, Países Bajos",
+      "en": "Kaatsheuvel, The Netherlands"
+    },
+    "source": "WUSV",
+    "link": "https://www.wusv.org/veranstaltungen/wusv-jugendmeisterschaft",
+    "judges": {
+      "head": "Marinus Bastiaansen (B)",
+      "tracking": "Wolfgang Rook (D)",
+      "a": "Axel Haleby (RCH)",
+      "b": "Andreas Bender (D)",
+      "c": "Josef Vonarburg (CH)"
+    }
+  },
+  {
+    "id": "wusv-2026",
+    "league": "WUSV",
+    "country": "SI",
+    "type": "international",
+    "color": "#FFDEB4",
+    "startDate": "2026-10-07",
+    "endDate": "2026-10-11",
+    "location": {
+      "es": "Nova Gorica / Vipolže, Eslovenia",
+      "en": "Nova Gorica / Vipolže, Slovenia"
+    },
+    "title": {
+      "es": "WUSV World Championship IP 2026",
+      "en": "WUSV World Championship IP 2026"
+    },
+    "source": "WUSV",
+    "link": "https://www.wusv.org/en/"
+  },
+  {
+    "id": "rsv2000-vereinsmeisterschaft-im-rsv2000-og-lugau-erzg-hohensteiner-g-2026-10-24",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-10-24",
+    "endDate": "2026-10-24",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "Vereinsmeisterschaft im RSV2000 OG Lugau/Erzg. / Hohensteiner Gebrauchshundesport RSV2000 Lugau Str. 97, 09385 Lugau/Erzg.",
+      "en": "Vereinsmeisterschaft im RSV2000 OG Lugau/Erzg. / Hohensteiner Gebrauchshundesport RSV2000 Lugau Str. 97, 09385 Lugau/Erzg."
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-schh-event-rsvglobal-rsvglobal-herrljunga-k-lleryd-gebrauchs-2026-08-22",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-08-22",
+    "endDate": "2026-08-22",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "SchH-Event RSVglobal RSVglobal Herrljunga / Källeryd Gebrauchshundesport Herrljunga Mossbacken 2, 52493 Herrljunga",
+      "en": "SchH-Event RSVglobal RSVglobal Herrljunga / Källeryd Gebrauchshundesport Herrljunga Mossbacken 2, 52493 Herrljunga"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-schh-event-rsvglobal-rsvglobal-herrljunga-hybergsvallen-1-ge-2026-05-24",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-05-24",
+    "endDate": "2026-05-24",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "SchH Event RSVglobal RSVglobal Herrljunga / Hybergsvallen 1, Gebrauchshundesport Herrljunga. Hudene, 52492 Herrljunga",
+      "en": "SchH Event RSVglobal RSVglobal Herrljunga / Hybergsvallen 1, Gebrauchshundesport Herrljunga. Hudene, 52492 Herrljunga"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-helper-2027",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#F5CBA7",
+    "startDate": "2027-02-13",
+    "endDate": "2027-02-14",
+    "location": {
+      "es": "Gimte, Alemania",
+      "en": "Gimte, Germany"
+    },
+    "title": {
+      "es": "RSV2000 Helper Weekend 2027",
+      "en": "RSV2000 Helper Weekend 2027"
+    },
+    "source": "RSV2000",
+    "link": "https://rsv2000.caniva.com/event/22720/13--14-02-2027-RSV2000-Helper-Weekend-in-Gimte/",
+    "judges": [
+      "Helmut Raiser",
+      "Mathias Dögel",
+      "Knut Fuchs",
+      "Wassilios Broumas",
+      "Peter Kaspereit",
+      "Thomas Müller"
+    ]
+  },
+  {
     "id": "rsv2000-gara-di-lavoro-schh-rsvglobal-brescia-via-mantova-n-46-25017-2026-03-29",
     "league": "RSV2000",
     "country": "DE",
@@ -19,47 +195,122 @@
     "link": "https://www.rsv2000.de/"
   },
   {
-    "id": "fci-tracking-dogs-2026-04-07",
-    "title": "FCI Tracking Dogs World Championship 2026",
-    "league": "FCI",
-    "country": "INT",
-    "city": "Vranov nad Toplòu Slovakia",
-    "startDate": "2026-04-07",
-    "endDate": "2026-04-12",
-    "category": "Tracking Dogs",
-    "source": "FCI",
-    "link": "http://www.zsksr.sk"
-  },
-  {
-    "id": "fci-rescue-dogs-2026-04-15",
-    "title": "FCI Rescue Dogs World Championship 2026",
-    "league": "FCI",
-    "country": "INT",
-    "city": "Vipolze (Nova Gorica) Slovenia",
-    "startDate": "2026-04-15",
-    "endDate": "2026-04-20",
-    "category": "Rescue Dogs",
-    "source": "FCI",
-    "link": "https://www.fci.be/medias/FCI-CAL-CHA-2026-2029-23846.pdf"
-  },
-  {
-    "id": "acrr-acrr-exp-n-187-exp-n-188-2026-04-25",
-    "league": "ACRR",
-    "country": "AR",
-    "type": "national",
-    "color": "#F5D0A9",
-    "startDate": "2026-04-25",
-    "endDate": "2026-04-25",
+    "id": "rsv2000-cup-2027",
+    "league": "RSV2000",
+    "country": "DK",
+    "type": "international",
+    "color": "#F5CBA7",
+    "startDate": "2027-04-10",
+    "endDate": "2027-04-11",
     "location": {
-      "es": "Predio POA Monte Grande, Buenos Aires, Argentina",
-      "en": "Predio POA Monte Grande, Buenos Aires, Argentina"
+      "es": "Odense, Dinamarca",
+      "en": "Odense, Denmark"
     },
     "title": {
-      "es": "ACRR Exp. Nº 187 / Exp. Nº 188",
-      "en": "ACRR Exp. Nº 187 / Exp. Nº 188"
+      "es": "RSV2000 Schutzhund Trainers Cup 2027",
+      "en": "RSV2000 Schutzhund Trainers Cup 2027"
     },
-    "source": "Amigos del Rottweiler (ACRR)",
-    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
+    "source": "RSV2000",
+    "link": "https://rsv2000.caniva.com/event/24028/10--11-04--2027-Schutzhund-Trainers-Cup-%7C-Odense-N%C3%98",
+    "judges": [
+      "Demis Benedetti",
+      "Wassilios Broumas"
+    ]
+  },
+  {
+    "id": "rsv2000-30-01-11-30-10-26-01-11-2026-copa-internacional-de-rsvglobal-2026-11-01",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-01",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "30. - 01.11. 30.10.26-01.11.2026 \"Copa internacional de RSVglobal Buenos Aires y Kennel club Gebrauchshundesport america\", final del campeonato argentino Argentina / Estadio Jose Hernandes, 00000 Ciuddad de Jesus Maria, Provincia de Cordoba, Argentina",
+      "en": "30. - 01.11. 30.10.26-01.11.2026 \"Copa internacional de RSVglobal Buenos Aires y Kennel club Gebrauchshundesport america\", final del campeonato argentino Argentina / Estadio Jose Hernandes, 00000 Ciuddad de Jesus Maria, Provincia de Cordoba, Argentina"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-25-29-11-25-29-11-2026-i-adventpokal-gala-des-igp-dmc-leichl-2026-11-29",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-11-29",
+    "endDate": "2026-11-29",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "25. - 29.11. 25.-29.11.2026 I Adventpokal | Gala des IGP DMC Leichlingen e.V. / Zechenring 56, 41836 Gebrauchshundesport Sports-Hückelhoven Hückelhoven",
+      "en": "25. - 29.11. 25.-29.11.2026 I Adventpokal | Gala des IGP DMC Leichlingen e.V. / Zechenring 56, 41836 Gebrauchshundesport Sports-Hückelhoven Hückelhoven"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-21-11-22-11-2026-herbstpr-fung-und-rsv2000-bennebek-bellevue-2026-11-22",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-11-22",
+    "endDate": "2026-11-22",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "21.11/22.11.2026 | Herbstprüfung und RSV2000 Bennebek / Bellevue 1, 24848 Gebrauchshundesport Vereinsmeisterschaft 2026 | RSV2000 Klein Bennebek Bennebek",
+      "en": "21.11/22.11.2026 | Herbstprüfung und RSV2000 Bennebek / Bellevue 1, 24848 Gebrauchshundesport Vereinsmeisterschaft 2026 | RSV2000 Klein Bennebek Bennebek"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-15-16-08-15-16-08-2026-talentsichtung-125-r-rsvglobal-danmar-2026-08-16",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-08-16",
+    "endDate": "2026-08-16",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "15. - 16.08. 15-16.08.2026 Talentsichtung 125 år RSVglobal Danmark / Sømosevej 46, 4293 Zuchtzulassung fødselsdag Dianalund",
+      "en": "15. - 16.08. 15-16.08.2026 Talentsichtung 125 år RSVglobal Danmark / Sømosevej 46, 4293 Zuchtzulassung fødselsdag Dianalund"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv2000-12-13-12-2026-i-cacit-quest-rsvglobal-rsvglobal-france-ambes-2026-12-13",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-13",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "12.+13.12.2026 I CACIT Quest - RSVglobal RSVglobal France/ Ambes sport canins / Gebrauchshundesport France-Ambes Stade Football Ambes Gironde, 33810 Ambes",
+      "en": "12.+13.12.2026 I CACIT Quest - RSVglobal RSVglobal France/ Ambes sport canins / Gebrauchshundesport France-Ambes Stade Football Ambes Gironde, 33810 Ambes"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/"
   },
   {
     "id": "rsv2000-1-pfalz-cup-rsv2000-ludwigshafen-e-v-in-den-mondioring-neug--2026-04-26",
@@ -81,6 +332,34 @@
     "link": "https://www.rsv2000.de/"
   },
   {
+    "id": "rsv2000-01-04-10-01-04-10-2026-i-rsv-wm-f-r-deutsche-rsv2000-am-spor-2026-10-04",
+    "league": "RSV2000",
+    "country": "DE",
+    "type": "international",
+    "color": "#B8D4E3",
+    "startDate": "2026-10-04",
+    "endDate": "2026-10-04",
+    "location": {
+      "es": "Alemania / Internacional",
+      "en": "Germany / International"
+    },
+    "title": {
+      "es": "01. - 04.10. 01.-04.10.2026 I RSV WM für Deutsche - RSV2000 / Am Sportplatz, 72479 Straßberg Gebrauchshundesport und Belgische Schäferhunde",
+      "en": "01. - 04.10. 01.-04.10.2026 I RSV WM für Deutsche - RSV2000 / Am Sportplatz, 72479 Straßberg Gebrauchshundesport und Belgische Schäferhunde"
+    },
+    "source": "RSV2000",
+    "link": "https://www.rsv2000.de/",
+    "judges": [
+      "Albert Spreu",
+      "Freddy Hauck",
+      "Dirk Edler",
+      "Rienk Herrsma",
+      "Helmut Raiser",
+      "Lutz Klang",
+      "Hans-Gunter Platzer"
+    ]
+  },
+  {
     "id": "rsv2000-01-03-05-01-03-05-2026-rsv-deutsche-meisterschaft-sch-ferhun-2026-05-03",
     "league": "RSV2000",
     "country": "DE",
@@ -98,6 +377,288 @@
     },
     "source": "RSV2000",
     "link": "https://www.rsv2000.de/"
+  },
+  {
+    "id": "rsv-kca-2027-rastro",
+    "league": "RSV",
+    "country": "AR",
+    "type": "national",
+    "color": "#D4C5F9",
+    "startDate": "2027-08-15",
+    "endDate": "2027-08-15",
+    "location": {
+      "es": "San Nicolás, Buenos Aires",
+      "en": "San Nicolás, Buenos Aires"
+    },
+    "title": {
+      "es": "Campeonato Argentino RSV–KCA 2027 (Jornada de Rastro)",
+      "en": "RSV–KCA Argentine Championship 2027 (Tracking Day)"
+    },
+    "source": "Kennel Club Argentino",
+    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/",
+    "judges": [
+      "Rafael González",
+      "Miguel Colella"
+    ]
+  },
+  {
+    "id": "rsv-kca-2027-fecha-2",
+    "league": "RSV",
+    "country": "AR",
+    "type": "national",
+    "color": "#D4C5F9",
+    "startDate": "2027-07-16",
+    "endDate": "2027-07-17",
+    "location": {
+      "es": "Rosario, Santa Fe",
+      "en": "Rosario, Santa Fe"
+    },
+    "title": {
+      "es": "Campeonato Argentino de Adiestramiento RSV–KCA 2027 (Fecha 2)",
+      "en": "RSV–KCA Argentine Training Championship 2027 (Round 2)"
+    },
+    "source": "Kennel Club Argentino",
+    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/",
+    "judges": [
+      "Gary Terrazas"
+    ]
+  },
+  {
+    "id": "rsv-kca-2027-fecha-1",
+    "league": "RSV",
+    "country": "AR",
+    "type": "national",
+    "color": "#D4C5F9",
+    "startDate": "2027-05-15",
+    "endDate": "2027-05-16",
+    "location": {
+      "es": "Venado Tuerto, Santa Fe",
+      "en": "Venado Tuerto, Santa Fe"
+    },
+    "title": {
+      "es": "Campeonato Argentino de Adiestramiento RSV–KCA 2027 (Fecha 1)",
+      "en": "RSV–KCA Argentine Training Championship 2027 (Round 1)"
+    },
+    "source": "Kennel Club Argentino",
+    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/",
+    "judges": [
+      "M. Fusaro"
+    ]
+  },
+  {
+    "id": "poa-sieger-adiestramiento-2027",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2027-04-15",
+    "endDate": "2027-04-18",
+    "location": {
+      "es": "Predio Namuncurá, Aldo Bonzi, Buenos Aires",
+      "en": "Predio Namuncurá, Aldo Bonzi, Buenos Aires"
+    },
+    "title": {
+      "es": "Sieger Argentino de Adiestramiento POA 2027 (IGP 1/3, Fpr, Upr, OCI, Stpr 1, BH/VT)",
+      "en": "POA Argentine Training Sieger 2027 (IGP 1/3, Fpr, Upr, OCI, Stpr 1, BH/VT)"
+    },
+    "source": "POA",
+    "link": "https://www.clubpoa.com.ar"
+  },
+  {
+    "id": "poa-igp-2027-fecha-4",
+    "league": "POA",
+    "type": "national",
+    "title": {
+      "es": "4ta. Fecha Campeonato Argentino de Adiestramiento IGP 2027 (Final)",
+      "en": "4th Round Argentine IGP Championship 2027 (Final)"
+    },
+    "startDate": "2027-07-30",
+    "endDate": "2027-08-01",
+    "location": {
+      "es": "Litoral, Argentina",
+      "en": "Litoral, Argentina"
+    },
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Peter Verachert (Chile)"
+    ]
+  },
+  {
+    "id": "poa-igp-2027-fecha-3",
+    "league": "POA",
+    "type": "national",
+    "title": {
+      "es": "3ra. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
+      "en": "3rd Round Argentine IGP Championship 2027"
+    },
+    "startDate": "2027-06-25",
+    "endDate": "2027-06-27",
+    "location": {
+      "es": "Córdoba, Argentina",
+      "en": "Córdoba, Argentina"
+    },
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Omar Vidable"
+    ]
+  },
+  {
+    "id": "poa-igp-2027-fecha-2",
+    "league": "POA",
+    "type": "national",
+    "title": {
+      "es": "2da. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
+      "en": "2nd Round Argentine IGP Championship 2027"
+    },
+    "startDate": "2027-05-28",
+    "endDate": "2027-05-30",
+    "location": {
+      "es": "Buenos Aires, Argentina",
+      "en": "Buenos Aires, Argentina"
+    },
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Marcelo Moreno"
+    ]
+  },
+  {
+    "id": "poa-igp-2027-fecha-1",
+    "league": "POA",
+    "type": "national",
+    "title": {
+      "es": "1ra. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
+      "en": "1st Round Argentine IGP Championship 2027"
+    },
+    "startDate": "2027-03-26",
+    "endDate": "2027-03-28",
+    "location": {
+      "es": "Mendoza, Argentina",
+      "en": "Mendoza, Argentina"
+    },
+    "link": "https://clubpoa.com.ar",
+    "judges": [
+      "Fernando Moyano"
+    ]
+  },
+  {
+    "id": "poa-final-2026",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-08-30",
+    "endDate": "2026-08-30",
+    "location": {
+      "es": "Argentina",
+      "en": "Argentina"
+    },
+    "title": {
+      "es": "Final Campeonato Argentino de Adiestramiento POA 2026",
+      "en": "POA Argentine Training Championship Final 2026"
+    },
+    "source": "POA",
+    "link": "https://clubpoa.com.ar/resultados"
+  },
+  {
+    "id": "poa-examen-2027-01",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16",
+    "location": {
+      "es": "Argentina (sedes a confirmar)",
+      "en": "Argentina (venues TBA)"
+    },
+    "title": {
+      "es": "Examen POA (Enero 2027)",
+      "en": "POA Exam (January 2027)"
+    },
+    "source": "Perros en Acción / POA",
+    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027",
+    "judges": [
+      "Monte Grande — BH: Hab. Gonzalo Correa | Fig.: Ariel Novo | Sel.: Marcelo Tarantino | Apto: Daniel Gutiérrez",
+      "Millennium — BH: Hab. Juan M. Saltor | Fig.: Gustavo Domínguez | Sel.: Luis Casasola | Apto: Luis Casasola",
+      "La Plata — BH: Hab. Walter Mena | Fig.: Carlos Iloro | Sel.: Claudio Agustoni | Apto: Claudio Agustoni",
+      "Merlo (Aura Team) — BH: Juez Omar Vidable | Fig.: Eleazar de la Rosa | Sel.: Daniel Di Carlo | Apto: Mariano Queiroz"
+    ]
+  },
+  {
+    "id": "poa-examen-2026-12",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "location": {
+      "es": "Argentina (sedes a confirmar)",
+      "en": "Argentina (venues TBA)"
+    },
+    "title": {
+      "es": "Examen POA (Diciembre 2026)",
+      "en": "POA Exam (December 2026)"
+    },
+    "source": "Perros en Acción / POA",
+    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027"
+  },
+  {
+    "id": "poa-116-2026",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-07-24",
+    "endDate": "2026-07-26",
+    "location": {
+      "es": "Argentina",
+      "en": "Argentina"
+    },
+    "title": {
+      "es": "Campeonato Arg. de Adiestramiento. MENDOZA",
+      "en": "Campeonato Arg. de Adiestramiento. MENDOZA"
+    },
+    "source": "POA",
+    "link": "https://clubpoa.com.ar/calendario"
+  },
+  {
+    "id": "poa-115-2026",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-06-26",
+    "endDate": "2026-06-28",
+    "location": {
+      "es": "Argentina",
+      "en": "Argentina"
+    },
+    "title": {
+      "es": "Campeonato Arg. de Adiestramiento - CORDOBA",
+      "en": "Campeonato Arg. de Adiestramiento - CORDOBA"
+    },
+    "source": "POA",
+    "link": "https://clubpoa.com.ar/calendario"
+  },
+  {
+    "id": "poa-114-2026",
+    "league": "POA",
+    "country": "AR",
+    "type": "national",
+    "color": "#A8D5BA",
+    "startDate": "2026-05-29",
+    "endDate": "2026-05-31",
+    "location": {
+      "es": "Argentina",
+      "en": "Argentina"
+    },
+    "title": {
+      "es": "Campeonato Arg. de Adiestramiento - LITORAL",
+      "en": "Campeonato Arg. de Adiestramiento - LITORAL"
+    },
+    "source": "POA",
+    "link": "https://clubpoa.com.ar/calendario"
   },
   {
     "id": "poa-113-2026",
@@ -138,23 +699,23 @@
     "link": "https://clubpoa.com.ar/calendario"
   },
   {
-    "id": "fmbb-2026",
-    "league": "FMBB",
-    "country": "RO",
+    "id": "ifr-ifr-world-winner-show-2027-05-22",
+    "league": "IFR",
+    "country": "INT",
     "type": "international",
-    "color": "#FFDEB4",
-    "startDate": "2026-05-11",
-    "endDate": "2026-05-16",
+    "color": "#D7BDE2",
+    "startDate": "2027-05-22",
+    "endDate": "2027-05-23",
     "location": {
-      "es": "Pecica, Rumania",
-      "en": "Pecica, Romania"
+      "es": "Slovakia — www.rtwklub.sk",
+      "en": "Slovakia — www.rtwklub.sk"
     },
     "title": {
-      "es": "FMBB World Championship 2026",
-      "en": "FMBB World Championship 2026"
+      "es": "IFR World Winner Show",
+      "en": "IFR World Winner Show"
     },
-    "source": "FMBB",
-    "link": "https://www.fmbb.be/"
+    "source": "IFR Official (ifrrottweilers.org)",
+    "link": "https://www.ifrrottweilers.org/news/future-events/"
   },
   {
     "id": "ifr-ifr-world-winner-show-2026-2026-05-16",
@@ -176,164 +737,23 @@
     "link": "https://www.ifrrottweilers.org/news/future-events/"
   },
   {
-    "id": "rsv2000-schh-event-rsvglobal-rsvglobal-herrljunga-hybergsvallen-1-ge-2026-05-24",
-    "league": "RSV2000",
-    "country": "DE",
+    "id": "ifr-ifr-world-championships-igp-ifh-2027-10-25",
+    "league": "IFR",
+    "country": "INT",
     "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-05-24",
-    "endDate": "2026-05-24",
+    "color": "#D7BDE2",
+    "startDate": "2027-10-25",
+    "endDate": "2027-10-30",
     "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
+      "es": "Germany (ADRK)",
+      "en": "Germany (ADRK)"
     },
     "title": {
-      "es": "SchH Event RSVglobal RSVglobal Herrljunga / Hybergsvallen 1, Gebrauchshundesport Herrljunga. Hudene, 52492 Herrljunga",
-      "en": "SchH Event RSVglobal RSVglobal Herrljunga / Hybergsvallen 1, Gebrauchshundesport Herrljunga. Hudene, 52492 Herrljunga"
+      "es": "IFR World Championships IGP + IFH",
+      "en": "IFR World Championships IGP + IFH"
     },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
-    "id": "poa-114-2026",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2026-05-29",
-    "endDate": "2026-05-31",
-    "location": {
-      "es": "Argentina",
-      "en": "Argentina"
-    },
-    "title": {
-      "es": "Campeonato Arg. de Adiestramiento - LITORAL",
-      "en": "Campeonato Arg. de Adiestramiento - LITORAL"
-    },
-    "source": "POA",
-    "link": "https://clubpoa.com.ar/calendario"
-  },
-  {
-    "id": "acrr-acrr-exp-n-189-exp-n-190-2026-06-14",
-    "league": "ACRR",
-    "country": "AR",
-    "type": "national",
-    "color": "#F5D0A9",
-    "startDate": "2026-06-14",
-    "endDate": "2026-06-14",
-    "location": {
-      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
-      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
-    },
-    "title": {
-      "es": "ACRR Exp. Nº 189 / Exp. Nº 190",
-      "en": "ACRR Exp. Nº 189 / Exp. Nº 190"
-    },
-    "source": "Amigos del Rottweiler (ACRR)",
-    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
-  },
-  {
-    "id": "wusv-jugend-2026",
-    "league": "WUSV",
-    "type": "international",
-    "startDate": "2026-06-19",
-    "endDate": "2026-06-21",
-    "title": {
-      "es": "WUSV Jugendmeisterschaft 2026",
-      "en": "WUSV Youth Championship 2026"
-    },
-    "location": {
-      "es": "Kaatsheuvel, Países Bajos",
-      "en": "Kaatsheuvel, The Netherlands"
-    },
-    "source": "WUSV",
-    "link": "https://www.wusv.org/veranstaltungen/wusv-jugendmeisterschaft",
-    "judges": {
-      "head": "Marinus Bastiaansen (B)",
-      "tracking": "Wolfgang Rook (D)",
-      "a": "Axel Haleby (RCH)",
-      "b": "Andreas Bender (D)",
-      "c": "Josef Vonarburg (CH)"
-    }
-  },
-  {
-    "id": "poa-115-2026",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2026-06-26",
-    "endDate": "2026-06-28",
-    "location": {
-      "es": "Argentina",
-      "en": "Argentina"
-    },
-    "title": {
-      "es": "Campeonato Arg. de Adiestramiento - CORDOBA",
-      "en": "Campeonato Arg. de Adiestramiento - CORDOBA"
-    },
-    "source": "POA",
-    "link": "https://clubpoa.com.ar/calendario"
-  },
-  {
-    "id": "cbkc-igp-2026",
-    "league": "CBKC",
-    "country": "BR",
-    "type": "international",
-    "color": "#FFE5B4",
-    "startDate": "2026-06-26",
-    "endDate": "2026-06-28",
-    "location": {
-      "es": "Brasil",
-      "en": "Brazil"
-    },
-    "title": {
-      "es": "14° Campeonato Brasileiro de Adestramento IGP 2026 (CBKC)",
-      "en": "14th Brazilian IGP Training Championship 2026 (CBKC)"
-    },
-    "source": "CBKC",
-    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=215",
-    "judges": [
-      "Sue Chandraratne (Alemanha) João Batista Gilson Ferreira Alves Fernando Bigeschi"
-    ]
-  },
-  {
-    "id": "acrr-acrr-exp-n-191-exp-n-192-2026-07-05",
-    "league": "ACRR",
-    "country": "AR",
-    "type": "national",
-    "color": "#F5D0A9",
-    "startDate": "2026-07-05",
-    "endDate": "2026-07-05",
-    "location": {
-      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
-      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
-    },
-    "title": {
-      "es": "ACRR Exp. Nº 191 / Exp. Nº 192",
-      "en": "ACRR Exp. Nº 191 / Exp. Nº 192"
-    },
-    "source": "Amigos del Rottweiler (ACRR)",
-    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
-  },
-  {
-    "id": "poa-116-2026",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2026-07-24",
-    "endDate": "2026-07-26",
-    "location": {
-      "es": "Argentina",
-      "en": "Argentina"
-    },
-    "title": {
-      "es": "Campeonato Arg. de Adiestramiento. MENDOZA",
-      "en": "Campeonato Arg. de Adiestramiento. MENDOZA"
-    },
-    "source": "POA",
-    "link": "https://clubpoa.com.ar/calendario"
+    "source": "IFR Official (ifrrottweilers.org)",
+    "link": "https://www.ifrrottweilers.org/news/future-events/"
   },
   {
     "id": "ifr-ifr-campeonato-mundial-igp-ifh-2026-08-03",
@@ -355,671 +775,23 @@
     "link": "https://www.ifrrottweilers.org/news/future-events/"
   },
   {
-    "id": "acrr-nacional-de-cr-a-acrr-2026-2026-08-15",
-    "league": "ACRR",
-    "country": "AR",
-    "type": "national",
-    "color": "#F5D0A9",
-    "startDate": "2026-08-15",
-    "endDate": "2026-08-15",
-    "location": {
-      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
-      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
-    },
-    "title": {
-      "es": "Nacional de Cría ACRR 2026",
-      "en": "Nacional de Cría ACRR 2026"
-    },
-    "source": "Amigos del Rottweiler (ACRR)",
-    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
-  },
-  {
-    "id": "rsv2000-15-16-08-15-16-08-2026-talentsichtung-125-r-rsvglobal-danmar-2026-08-16",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-08-16",
-    "endDate": "2026-08-16",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "15. - 16.08. 15-16.08.2026 Talentsichtung 125 år RSVglobal Danmark / Sømosevej 46, 4293 Zuchtzulassung fødselsdag Dianalund",
-      "en": "15. - 16.08. 15-16.08.2026 Talentsichtung 125 år RSVglobal Danmark / Sømosevej 46, 4293 Zuchtzulassung fødselsdag Dianalund"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
-    "id": "acrr-primera-copa-sudamericana-del-rottweiler-2026-2026-08-16",
-    "league": "ACRR",
-    "country": "AR",
-    "type": "national",
-    "color": "#F5D0A9",
-    "startDate": "2026-08-16",
-    "endDate": "2026-08-16",
-    "location": {
-      "es": "Buenos Aires, Argentina",
-      "en": "Buenos Aires, Argentina"
-    },
-    "title": {
-      "es": "Primera Copa Sudamericana del Rottweiler 2026",
-      "en": "Primera Copa Sudamericana del Rottweiler 2026"
-    },
-    "source": "Amigos del Rottweiler (ACRR)",
-    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
-  },
-  {
-    "id": "rsv2000-schh-event-rsvglobal-rsvglobal-herrljunga-k-lleryd-gebrauchs-2026-08-22",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-08-22",
-    "endDate": "2026-08-22",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "SchH-Event RSVglobal RSVglobal Herrljunga / Källeryd Gebrauchshundesport Herrljunga Mossbacken 2, 52493 Herrljunga",
-      "en": "SchH-Event RSVglobal RSVglobal Herrljunga / Källeryd Gebrauchshundesport Herrljunga Mossbacken 2, 52493 Herrljunga"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
-    "id": "poa-final-2026",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2026-08-30",
-    "endDate": "2026-08-30",
-    "location": {
-      "es": "Argentina",
-      "en": "Argentina"
-    },
-    "title": {
-      "es": "Final Campeonato Argentino de Adiestramiento POA 2026",
-      "en": "POA Argentine Training Championship Final 2026"
-    },
-    "source": "POA",
-    "link": "https://clubpoa.com.ar/resultados"
-  },
-  {
-    "id": "fci-igp-2026",
-    "league": "FCI",
-    "country": "PL",
+    "id": "fmbb-2026",
+    "league": "FMBB",
+    "country": "RO",
     "type": "international",
     "color": "#FFDEB4",
-    "startDate": "2026-09-07",
-    "endDate": "2026-09-13",
+    "startDate": "2026-05-11",
+    "endDate": "2026-05-16",
     "location": {
-      "es": "Tychy, Polonia",
-      "en": "Tychy, Poland"
+      "es": "Pecica, Rumania",
+      "en": "Pecica, Romania"
     },
     "title": {
-      "es": "34° FCI IGP World Championship 2026",
-      "en": "34th FCI IGP World Championship 2026"
+      "es": "FMBB World Championship 2026",
+      "en": "FMBB World Championship 2026"
     },
-    "source": "FCI",
-    "link": "https://www.fci.be/es/"
-  },
-  {
-    "id": "fci-utility-dogs-2026-09-07",
-    "title": "FCI Utility Dogs World Championship 2026",
-    "league": "FCI",
-    "country": "INT",
-    "city": "Tychy Poland",
-    "startDate": "2026-09-07",
-    "endDate": "2026-09-13",
-    "category": "Utility Dogs",
-    "source": "FCI",
-    "link": "http://www.zkwp.pl"
-  },
-  {
-    "id": "adrk-54-klubsieger-zuchtschau-adrk-2026-09-19",
-    "league": "ADRK",
-    "country": "DE",
-    "type": "international",
-    "color": "#D7BDE2",
-    "startDate": "2026-09-19",
-    "endDate": "2026-09-20",
-    "location": {
-      "es": "Neunkirchen-Heinitz, Alemania",
-      "en": "Neunkirchen-Heinitz, Alemania"
-    },
-    "title": {
-      "es": "54.ª Klubsieger-Zuchtschau (ADRK)",
-      "en": "54.ª Klubsieger-Zuchtschau (ADRK)"
-    },
-    "source": "Amigos del Rottweiler (ADRK)",
-    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
-  },
-  {
-    "id": "adrk-74-campeonato-alem-n-de-igp-adrk-2026-10-03",
-    "league": "ADRK",
-    "country": "DE",
-    "type": "international",
-    "color": "#D7BDE2",
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-04",
-    "location": {
-      "es": "Oldenburg, Alemania",
-      "en": "Oldenburg, Alemania"
-    },
-    "title": {
-      "es": "74.º Campeonato Alemán de IGP (ADRK)",
-      "en": "74.º Campeonato Alemán de IGP (ADRK)"
-    },
-    "source": "Amigos del Rottweiler (ADRK)",
-    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
-  },
-  {
-    "id": "rsv2000-01-04-10-01-04-10-2026-i-rsv-wm-f-r-deutsche-rsv2000-am-spor-2026-10-04",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-10-04",
-    "endDate": "2026-10-04",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "01. - 04.10. 01.-04.10.2026 I RSV WM für Deutsche - RSV2000 / Am Sportplatz, 72479 Straßberg Gebrauchshundesport und Belgische Schäferhunde",
-      "en": "01. - 04.10. 01.-04.10.2026 I RSV WM für Deutsche - RSV2000 / Am Sportplatz, 72479 Straßberg Gebrauchshundesport und Belgische Schäferhunde"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/",
-    "judges": [
-      "Albert Spreu",
-      "Freddy Hauck",
-      "Dirk Edler",
-      "Rienk Herrsma",
-      "Helmut Raiser",
-      "Lutz Klang",
-      "Hans-Gunter Platzer"
-    ]
-  },
-  {
-    "id": "wusv-2026",
-    "league": "WUSV",
-    "country": "SI",
-    "type": "international",
-    "color": "#FFDEB4",
-    "startDate": "2026-10-07",
-    "endDate": "2026-10-11",
-    "location": {
-      "es": "Nova Gorica / Vipolže, Eslovenia",
-      "en": "Nova Gorica / Vipolže, Slovenia"
-    },
-    "title": {
-      "es": "WUSV World Championship IP 2026",
-      "en": "WUSV World Championship IP 2026"
-    },
-    "source": "WUSV",
-    "link": "https://www.wusv.org/en/"
-  },
-  {
-    "id": "acrr-acrr-exp-n-195-exp-n-196-2026-10-11",
-    "league": "ACRR",
-    "country": "AR",
-    "type": "national",
-    "color": "#F5D0A9",
-    "startDate": "2026-10-11",
-    "endDate": "2026-10-11",
-    "location": {
-      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
-      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
-    },
-    "title": {
-      "es": "ACRR Exp. Nº 195 / Exp. Nº 196",
-      "en": "ACRR Exp. Nº 195 / Exp. Nº 196"
-    },
-    "source": "Amigos del Rottweiler (ACRR)",
-    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
-  },
-  {
-    "id": "adrk-k-rung-de-oto-o-adrk-2026-10-18",
-    "league": "ADRK",
-    "country": "DE",
-    "type": "international",
-    "color": "#D7BDE2",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "location": {
-      "es": "Bad Essen, Alemania",
-      "en": "Bad Essen, Alemania"
-    },
-    "title": {
-      "es": "Körung de otoño (ADRK)",
-      "en": "Körung de otoño (ADRK)"
-    },
-    "source": "Amigos del Rottweiler (ADRK)",
-    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
-  },
-  {
-    "id": "rsv2000-vereinsmeisterschaft-im-rsv2000-og-lugau-erzg-hohensteiner-g-2026-10-24",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-10-24",
-    "endDate": "2026-10-24",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "Vereinsmeisterschaft im RSV2000 OG Lugau/Erzg. / Hohensteiner Gebrauchshundesport RSV2000 Lugau Str. 97, 09385 Lugau/Erzg.",
-      "en": "Vereinsmeisterschaft im RSV2000 OG Lugau/Erzg. / Hohensteiner Gebrauchshundesport RSV2000 Lugau Str. 97, 09385 Lugau/Erzg."
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
-    "id": "adrk-46-campeonato-alem-n-de-fh-adrk-2026-10-24",
-    "league": "ADRK",
-    "country": "DE",
-    "type": "international",
-    "color": "#D7BDE2",
-    "startDate": "2026-10-24",
-    "endDate": "2026-10-25",
-    "location": {
-      "es": "Hessen, Alemania",
-      "en": "Hessen, Alemania"
-    },
-    "title": {
-      "es": "46.º Campeonato Alemán de FH (ADRK)",
-      "en": "46.º Campeonato Alemán de FH (ADRK)"
-    },
-    "source": "Amigos del Rottweiler (ADRK)",
-    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
-  },
-  {
-    "id": "rsv2000-30-01-11-30-10-26-01-11-2026-copa-internacional-de-rsvglobal-2026-11-01",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-01",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "30. - 01.11. 30.10.26-01.11.2026 \"Copa internacional de RSVglobal Buenos Aires y Kennel club Gebrauchshundesport america\", final del campeonato argentino Argentina / Estadio Jose Hernandes, 00000 Ciuddad de Jesus Maria, Provincia de Cordoba, Argentina",
-      "en": "30. - 01.11. 30.10.26-01.11.2026 \"Copa internacional de RSVglobal Buenos Aires y Kennel club Gebrauchshundesport america\", final del campeonato argentino Argentina / Estadio Jose Hernandes, 00000 Ciuddad de Jesus Maria, Provincia de Cordoba, Argentina"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
-    "id": "rsv2000-21-11-22-11-2026-herbstpr-fung-und-rsv2000-bennebek-bellevue-2026-11-22",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-11-22",
-    "endDate": "2026-11-22",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "21.11/22.11.2026 | Herbstprüfung und RSV2000 Bennebek / Bellevue 1, 24848 Gebrauchshundesport Vereinsmeisterschaft 2026 | RSV2000 Klein Bennebek Bennebek",
-      "en": "21.11/22.11.2026 | Herbstprüfung und RSV2000 Bennebek / Bellevue 1, 24848 Gebrauchshundesport Vereinsmeisterschaft 2026 | RSV2000 Klein Bennebek Bennebek"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
-    "id": "rsv2000-25-29-11-25-29-11-2026-i-adventpokal-gala-des-igp-dmc-leichl-2026-11-29",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "25. - 29.11. 25.-29.11.2026 I Adventpokal | Gala des IGP DMC Leichlingen e.V. / Zechenring 56, 41836 Gebrauchshundesport Sports-Hückelhoven Hückelhoven",
-      "en": "25. - 29.11. 25.-29.11.2026 I Adventpokal | Gala des IGP DMC Leichlingen e.V. / Zechenring 56, 41836 Gebrauchshundesport Sports-Hückelhoven Hückelhoven"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
-    "id": "rsv2000-12-13-12-2026-i-cacit-quest-rsvglobal-rsvglobal-france-ambes-2026-12-13",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#B8D4E3",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-13",
-    "location": {
-      "es": "Alemania / Internacional",
-      "en": "Germany / International"
-    },
-    "title": {
-      "es": "12.+13.12.2026 I CACIT Quest - RSVglobal RSVglobal France/ Ambes sport canins / Gebrauchshundesport France-Ambes Stade Football Ambes Gironde, 33810 Ambes",
-      "en": "12.+13.12.2026 I CACIT Quest - RSVglobal RSVglobal France/ Ambes sport canins / Gebrauchshundesport France-Ambes Stade Football Ambes Gironde, 33810 Ambes"
-    },
-    "source": "RSV2000",
-    "link": "https://www.rsv2000.de/"
-  },
-  {
-    "id": "poa-examen-2026-12",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "location": {
-      "es": "Argentina (sedes a confirmar)",
-      "en": "Argentina (venues TBA)"
-    },
-    "title": {
-      "es": "Examen POA (Diciembre 2026)",
-      "en": "POA Exam (December 2026)"
-    },
-    "source": "Perros en Acción / POA",
-    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027"
-  },
-  {
-    "id": "caniva-winter-cup-2027-moheda-2027-01-01",
-    "league": "Caniva",
-    "country": "SE",
-    "type": "international",
-    "color": "#C5E1A5",
-    "startDate": "2027-01-01",
-    "endDate": "2027-01-03",
-    "location": {
-      "es": "Moheda, SE",
-      "en": "Moheda, SE"
-    },
-    "title": {
-      "es": "Winter Cup 2027-Moheda",
-      "en": "Winter Cup 2027-Moheda"
-    },
-    "source": "Caniva",
-    "link": "https://schaferhundklubben.caniva.com/event/23877/Winter-Cup-2027-Moheda"
-  },
-  {
-    "id": "poa-examen-2027-01",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2027-01-16",
-    "endDate": "2027-01-16",
-    "location": {
-      "es": "Argentina (sedes a confirmar)",
-      "en": "Argentina (venues TBA)"
-    },
-    "title": {
-      "es": "Examen POA (Enero 2027)",
-      "en": "POA Exam (January 2027)"
-    },
-    "source": "Perros en Acción / POA",
-    "link": "https://www.perrosenaccion.org/post/cronograma-examenes-poa-2026-2027",
-    "judges": [
-      "Monte Grande — BH: Hab. Gonzalo Correa | Fig.: Ariel Novo | Sel.: Marcelo Tarantino | Apto: Daniel Gutiérrez",
-      "Millennium — BH: Hab. Juan M. Saltor | Fig.: Gustavo Domínguez | Sel.: Luis Casasola | Apto: Luis Casasola",
-      "La Plata — BH: Hab. Walter Mena | Fig.: Carlos Iloro | Sel.: Claudio Agustoni | Apto: Claudio Agustoni",
-      "Merlo (Aura Team) — BH: Juez Omar Vidable | Fig.: Eleazar de la Rosa | Sel.: Daniel Di Carlo | Apto: Mariano Queiroz"
-    ]
-  },
-  {
-    "id": "rsv2000-helper-2027",
-    "league": "RSV2000",
-    "country": "DE",
-    "type": "international",
-    "color": "#F5CBA7",
-    "startDate": "2027-02-13",
-    "endDate": "2027-02-14",
-    "location": {
-      "es": "Gimte, Alemania",
-      "en": "Gimte, Germany"
-    },
-    "title": {
-      "es": "RSV2000 Helper Weekend 2027",
-      "en": "RSV2000 Helper Weekend 2027"
-    },
-    "source": "RSV2000",
-    "link": "https://rsv2000.caniva.com/event/22720/13--14-02-2027-RSV2000-Helper-Weekend-in-Gimte/",
-    "judges": [
-      "Helmut Raiser",
-      "Mathias Dögel",
-      "Knut Fuchs",
-      "Wassilios Broumas",
-      "Peter Kaspereit",
-      "Thomas Müller"
-    ]
-  },
-  {
-    "id": "caniva-ortsgruppenpr-fung-funny-bones-mhtp-ibgh-winter-2027-2027-02-20",
-    "league": "Caniva",
-    "country": "AT",
-    "type": "international",
-    "color": "#C5E1A5",
-    "startDate": "2027-02-20",
-    "endDate": "2027-02-20",
-    "location": {
-      "es": "Stockerau, AT",
-      "en": "Stockerau, AT"
-    },
-    "title": {
-      "es": "Ortsgruppenprüfung Funny Bones - MHTP/IBGH Winter 2027",
-      "en": "Ortsgruppenprüfung Funny Bones - MHTP/IBGH Winter 2027"
-    },
-    "source": "Caniva",
-    "link": "https://oekv.caniva.com/event/23590/Ortsgruppenpr%C3%BCfung-Funny-Bones---MHTPIBGH-Winter-2027"
-  },
-  {
-    "id": "caniva-sporpr-ver-kreds-18-2027-02-27",
-    "league": "Caniva",
-    "country": "INT",
-    "type": "international",
-    "color": "#C5E1A5",
-    "startDate": "2027-02-27",
-    "endDate": "2027-02-27",
-    "location": {
-      "es": "INT",
-      "en": "INT"
-    },
-    "title": {
-      "es": "Sporprøver-Kreds 18",
-      "en": "Sporprøver-Kreds 18"
-    },
-    "source": "Caniva",
-    "link": "https://schaeferhundeklubben.caniva.com/event/23994/Sporpr%C3%B8ver-Kreds-18"
-  },
-  {
-    "id": "adrk-primera-ztp-del-adrk-2027-2027-03-14",
-    "league": "ADRK",
-    "country": "DE",
-    "type": "international",
-    "color": "#D7BDE2",
-    "startDate": "2027-03-14",
-    "endDate": "2027-03-14",
-    "location": {
-      "es": "Alemania",
-      "en": "Alemania"
-    },
-    "title": {
-      "es": "Primera ZTP del ADRK 2027",
-      "en": "Primera ZTP del ADRK 2027"
-    },
-    "source": "Amigos del Rottweiler (ADRK)",
-    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
-  },
-  {
-    "id": "poa-igp-2027-fecha-1",
-    "league": "POA",
-    "type": "national",
-    "title": {
-      "es": "1ra. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
-      "en": "1st Round Argentine IGP Championship 2027"
-    },
-    "startDate": "2027-03-26",
-    "endDate": "2027-03-28",
-    "location": {
-      "es": "Mendoza, Argentina",
-      "en": "Mendoza, Argentina"
-    },
-    "link": "https://clubpoa.com.ar",
-    "judges": [
-      "Fernando Moyano"
-    ]
-  },
-  {
-    "id": "rsv2000-cup-2027",
-    "league": "RSV2000",
-    "country": "DK",
-    "type": "international",
-    "color": "#F5CBA7",
-    "startDate": "2027-04-10",
-    "endDate": "2027-04-11",
-    "location": {
-      "es": "Odense, Dinamarca",
-      "en": "Odense, Denmark"
-    },
-    "title": {
-      "es": "RSV2000 Schutzhund Trainers Cup 2027",
-      "en": "RSV2000 Schutzhund Trainers Cup 2027"
-    },
-    "source": "RSV2000",
-    "link": "https://rsv2000.caniva.com/event/24028/10--11-04--2027-Schutzhund-Trainers-Cup-%7C-Odense-N%C3%98",
-    "judges": [
-      "Demis Benedetti",
-      "Wassilios Broumas"
-    ]
-  },
-  {
-    "id": "poa-sieger-adiestramiento-2027",
-    "league": "POA",
-    "country": "AR",
-    "type": "national",
-    "color": "#A8D5BA",
-    "startDate": "2027-04-15",
-    "endDate": "2027-04-18",
-    "location": {
-      "es": "Predio Namuncurá, Aldo Bonzi, Buenos Aires",
-      "en": "Predio Namuncurá, Aldo Bonzi, Buenos Aires"
-    },
-    "title": {
-      "es": "Sieger Argentino de Adiestramiento POA 2027 (IGP 1/3, Fpr, Upr, OCI, Stpr 1, BH/VT)",
-      "en": "POA Argentine Training Sieger 2027 (IGP 1/3, Fpr, Upr, OCI, Stpr 1, BH/VT)"
-    },
-    "source": "POA",
-    "link": "https://www.clubpoa.com.ar"
-  },
-  {
-    "id": "caniva-st-ber-turnier-fr-hling-2027-g-tzis-2027-04-16",
-    "league": "Caniva",
-    "country": "AT",
-    "type": "international",
-    "color": "#C5E1A5",
-    "startDate": "2027-04-16",
-    "endDate": "2027-04-18",
-    "location": {
-      "es": "Götzis, AT",
-      "en": "Götzis, AT"
-    },
-    "title": {
-      "es": "Stöber Turnier Frühling 2027-Götzis",
-      "en": "Stöber Turnier Frühling 2027-Götzis"
-    },
-    "source": "Caniva",
-    "link": "https://oekv.caniva.com/event/24194/St%C3%B6ber-Turnier-Fr%C3%BChling-2027-G%C3%B6tzis"
-  },
-  {
-    "id": "wusv-universal-2027",
-    "league": "WUSV",
-    "type": "international",
-    "startDate": "2027-05-04",
-    "endDate": "2027-05-09",
-    "title": {
-      "es": "WUSV Weltmeisterschaft Universal, Agility & Jugend 2027",
-      "en": "WUSV World Championship Universal, Agility & Youth 2027"
-    },
-    "location": {
-      "es": "Codroipo (Udine), Italia",
-      "en": "Codroipo (Udine), Italy"
-    },
-    "source": "WUSV",
-    "link": "https://www.wusv.org/veranstaltungen/universalsiegerwettbewerb",
-    "judges": {
-      "head": "Toine Jonkers (NL)",
-      "tracking": "Hans Graf (CH)",
-      "a": "Johannes Eitler (A)",
-      "b": "Jens-Peter Flügge (D)",
-      "c": "Pedro Luis Gutiérrez Rebolledo (E)"
-    }
-  },
-  {
-    "id": "fci-rescue-dog-teams-2027-05-06",
-    "title": "FCI Rescue Dog Teams World Championship 2027",
-    "league": "FCI",
-    "country": "INT",
-    "city": "Craiova Romania",
-    "startDate": "2027-05-06",
-    "endDate": "2027-05-09",
-    "category": "Rescue Dog Teams",
-    "source": "FCI",
-    "link": "https://www.fci.be/medias/FCI-CAL-CHA-2026-2029-23846.pdf"
-  },
-  {
-    "id": "rsv-kca-2027-fecha-1",
-    "league": "RSV",
-    "country": "AR",
-    "type": "national",
-    "color": "#D4C5F9",
-    "startDate": "2027-05-15",
-    "endDate": "2027-05-16",
-    "location": {
-      "es": "Venado Tuerto, Santa Fe",
-      "en": "Venado Tuerto, Santa Fe"
-    },
-    "title": {
-      "es": "Campeonato Argentino de Adiestramiento RSV–KCA 2027 (Fecha 1)",
-      "en": "RSV–KCA Argentine Training Championship 2027 (Round 1)"
-    },
-    "source": "Kennel Club Argentino",
-    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/",
-    "judges": [
-      "M. Fusaro"
-    ]
-  },
-  {
-    "id": "ifr-ifr-world-winner-show-2027-05-22",
-    "league": "IFR",
-    "country": "INT",
-    "type": "international",
-    "color": "#D7BDE2",
-    "startDate": "2027-05-22",
-    "endDate": "2027-05-23",
-    "location": {
-      "es": "Slovakia — www.rtwklub.sk",
-      "en": "Slovakia — www.rtwklub.sk"
-    },
-    "title": {
-      "es": "IFR World Winner Show",
-      "en": "IFR World Winner Show"
-    },
-    "source": "IFR Official (ifrrottweilers.org)",
-    "link": "https://www.ifrrottweilers.org/news/future-events/"
+    "source": "FMBB",
+    "link": "https://www.fmbb.be/"
   },
   {
     "id": "fci-world-dog-show-2027-fci-2027-05-27",
@@ -1041,148 +813,71 @@
     "link": "https://www.wds2027.at/"
   },
   {
-    "id": "poa-igp-2027-fecha-2",
-    "league": "POA",
-    "type": "national",
-    "title": {
-      "es": "2da. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
-      "en": "2nd Round Argentine IGP Championship 2027"
-    },
-    "startDate": "2027-05-28",
-    "endDate": "2027-05-30",
-    "location": {
-      "es": "Buenos Aires, Argentina",
-      "en": "Buenos Aires, Argentina"
-    },
-    "link": "https://clubpoa.com.ar",
-    "judges": [
-      "Marcelo Moreno"
-    ]
+    "id": "fci-utility-dogs-2026-09-07",
+    "title": "FCI Utility Dogs World Championship 2026",
+    "league": "FCI",
+    "country": "INT",
+    "city": "Tychy Poland",
+    "startDate": "2026-09-07",
+    "endDate": "2026-09-13",
+    "category": "Utility Dogs",
+    "source": "FCI",
+    "link": "http://www.zkwp.pl"
   },
   {
-    "id": "poa-igp-2027-fecha-3",
-    "league": "POA",
-    "type": "national",
-    "title": {
-      "es": "3ra. Fecha Campeonato Argentino de Adiestramiento IGP 2027",
-      "en": "3rd Round Argentine IGP Championship 2027"
-    },
-    "startDate": "2027-06-25",
-    "endDate": "2027-06-27",
-    "location": {
-      "es": "Córdoba, Argentina",
-      "en": "Córdoba, Argentina"
-    },
-    "link": "https://clubpoa.com.ar",
-    "judges": [
-      "Omar Vidable"
-    ]
+    "id": "fci-tracking-dogs-2026-04-07",
+    "title": "FCI Tracking Dogs World Championship 2026",
+    "league": "FCI",
+    "country": "INT",
+    "city": "Vranov nad Toplòu Slovakia",
+    "startDate": "2026-04-07",
+    "endDate": "2026-04-12",
+    "category": "Tracking Dogs",
+    "source": "FCI",
+    "link": "http://www.zsksr.sk"
   },
   {
-    "id": "rsv-kca-2027-fecha-2",
-    "league": "RSV",
-    "country": "AR",
-    "type": "national",
-    "color": "#D4C5F9",
-    "startDate": "2027-07-16",
-    "endDate": "2027-07-17",
-    "location": {
-      "es": "Rosario, Santa Fe",
-      "en": "Rosario, Santa Fe"
-    },
-    "title": {
-      "es": "Campeonato Argentino de Adiestramiento RSV–KCA 2027 (Fecha 2)",
-      "en": "RSV–KCA Argentine Training Championship 2027 (Round 2)"
-    },
-    "source": "Kennel Club Argentino",
-    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/",
-    "judges": [
-      "Gary Terrazas"
-    ]
+    "id": "fci-rescue-dogs-2026-04-15",
+    "title": "FCI Rescue Dogs World Championship 2026",
+    "league": "FCI",
+    "country": "INT",
+    "city": "Vipolze (Nova Gorica) Slovenia",
+    "startDate": "2026-04-15",
+    "endDate": "2026-04-20",
+    "category": "Rescue Dogs",
+    "source": "FCI",
+    "link": "https://www.fci.be/medias/FCI-CAL-CHA-2026-2029-23846.pdf"
   },
   {
-    "id": "poa-igp-2027-fecha-4",
-    "league": "POA",
-    "type": "national",
-    "title": {
-      "es": "4ta. Fecha Campeonato Argentino de Adiestramiento IGP 2027 (Final)",
-      "en": "4th Round Argentine IGP Championship 2027 (Final)"
-    },
-    "startDate": "2027-07-30",
-    "endDate": "2027-08-01",
-    "location": {
-      "es": "Litoral, Argentina",
-      "en": "Litoral, Argentina"
-    },
-    "link": "https://clubpoa.com.ar",
-    "judges": [
-      "Peter Verachert (Chile)"
-    ]
+    "id": "fci-rescue-dog-teams-2027-05-06",
+    "title": "FCI Rescue Dog Teams World Championship 2027",
+    "league": "FCI",
+    "country": "INT",
+    "city": "Craiova Romania",
+    "startDate": "2027-05-06",
+    "endDate": "2027-05-09",
+    "category": "Rescue Dog Teams",
+    "source": "FCI",
+    "link": "https://www.fci.be/medias/FCI-CAL-CHA-2026-2029-23846.pdf"
   },
   {
-    "id": "rsv-kca-2027-rastro",
-    "league": "RSV",
-    "country": "AR",
-    "type": "national",
-    "color": "#D4C5F9",
-    "startDate": "2027-08-15",
-    "endDate": "2027-08-15",
-    "location": {
-      "es": "San Nicolás, Buenos Aires",
-      "en": "San Nicolás, Buenos Aires"
-    },
-    "title": {
-      "es": "Campeonato Argentino RSV–KCA 2027 (Jornada de Rastro)",
-      "en": "RSV–KCA Argentine Championship 2027 (Tracking Day)"
-    },
-    "source": "Kennel Club Argentino",
-    "link": "https://kennelclubargentino.org.ar/campeonato-argentino-adiestramiento-2027/",
-    "judges": [
-      "Rafael González",
-      "Miguel Colella"
-    ]
-  },
-  {
-    "id": "wusv-wm-ip-2027",
-    "league": "WUSV",
+    "id": "fci-igp-2026",
+    "league": "FCI",
+    "country": "PL",
     "type": "international",
-    "startDate": "2027-10-11",
-    "endDate": "2027-10-17",
-    "title": {
-      "es": "WUSV Weltmeisterschaft IP 2027",
-      "en": "WUSV World Championship IP 2027"
-    },
+    "color": "#FFDEB4",
+    "startDate": "2026-09-07",
+    "endDate": "2026-09-13",
     "location": {
       "es": "Tychy, Polonia",
       "en": "Tychy, Poland"
     },
-    "source": "WUSV",
-    "link": "https://www.wusv.org/veranstaltungen/weltmeisterschaft",
-    "judges": {
-      "head": "Peter Mayerl (A)",
-      "a": "Donald Yelle (USA)",
-      "b": "Leonardo Roman (I)",
-      "c": "Jari Kokkonen (Fin)"
-    }
-  },
-  {
-    "id": "ifr-ifr-world-championships-igp-ifh-2027-10-25",
-    "league": "IFR",
-    "country": "INT",
-    "type": "international",
-    "color": "#D7BDE2",
-    "startDate": "2027-10-25",
-    "endDate": "2027-10-30",
-    "location": {
-      "es": "Germany (ADRK)",
-      "en": "Germany (ADRK)"
-    },
     "title": {
-      "es": "IFR World Championships IGP + IFH",
-      "en": "IFR World Championships IGP + IFH"
+      "es": "34° FCI IGP World Championship 2026",
+      "en": "34th FCI IGP World Championship 2026"
     },
-    "source": "IFR Official (ifrrottweilers.org)",
-    "link": "https://www.ifrrottweilers.org/news/future-events/"
+    "source": "FCI",
+    "link": "https://www.fci.be/es/"
   },
   {
     "id": "coapa-adiestramiento-2027",
@@ -1207,23 +902,102 @@
     ]
   },
   {
-    "id": "caniva-avelskorning-eksj-2027-10-30",
+    "id": "cbkc-igp-2026",
+    "league": "CBKC",
+    "country": "BR",
+    "type": "international",
+    "color": "#FFE5B4",
+    "startDate": "2026-06-26",
+    "endDate": "2026-06-28",
+    "location": {
+      "es": "Brasil",
+      "en": "Brazil"
+    },
+    "title": {
+      "es": "14° Campeonato Brasileiro de Adestramento IGP 2026 (CBKC)",
+      "en": "14th Brazilian IGP Training Championship 2026 (CBKC)"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=215",
+    "judges": [
+      "Sue Chandraratne (Alemanha) João Batista Gilson Ferreira Alves Fernando Bigeschi"
+    ]
+  },
+  {
+    "id": "caniva-winter-cup-2027-moheda-2027-01-01",
     "league": "Caniva",
     "country": "SE",
     "type": "international",
     "color": "#C5E1A5",
-    "startDate": "2027-10-30",
-    "endDate": "2027-10-30",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-03",
     "location": {
-      "es": "Eksjö, SE",
-      "en": "Eksjö, SE"
+      "es": "Moheda, SE",
+      "en": "Moheda, SE"
     },
     "title": {
-      "es": "Avelskorning-Eksjö",
-      "en": "Avelskorning-Eksjö"
+      "es": "Winter Cup 2027-Moheda",
+      "en": "Winter Cup 2027-Moheda"
     },
     "source": "Caniva",
-    "link": "https://schaferhundklubben.caniva.com/event/24127/Avelskorning-Eksj%C3%B6"
+    "link": "https://schaferhundklubben.caniva.com/event/23877/Winter-Cup-2027-Moheda"
+  },
+  {
+    "id": "caniva-st-ber-turnier-fr-hling-2027-g-tzis-2027-04-16",
+    "league": "Caniva",
+    "country": "AT",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-04-16",
+    "endDate": "2027-04-18",
+    "location": {
+      "es": "Götzis, AT",
+      "en": "Götzis, AT"
+    },
+    "title": {
+      "es": "Stöber Turnier Frühling 2027-Götzis",
+      "en": "Stöber Turnier Frühling 2027-Götzis"
+    },
+    "source": "Caniva",
+    "link": "https://oekv.caniva.com/event/24194/St%C3%B6ber-Turnier-Fr%C3%BChling-2027-G%C3%B6tzis"
+  },
+  {
+    "id": "caniva-sporpr-ver-kreds-18-2027-02-27",
+    "league": "Caniva",
+    "country": "INT",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-27",
+    "location": {
+      "es": "INT",
+      "en": "INT"
+    },
+    "title": {
+      "es": "Sporprøver-Kreds 18",
+      "en": "Sporprøver-Kreds 18"
+    },
+    "source": "Caniva",
+    "link": "https://schaeferhundeklubben.caniva.com/event/23994/Sporpr%C3%B8ver-Kreds-18"
+  },
+  {
+    "id": "caniva-ortsgruppenpr-fung-funny-bones-mhtp-ibgh-winter-2027-2027-02-20",
+    "league": "Caniva",
+    "country": "AT",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-02-20",
+    "endDate": "2027-02-20",
+    "location": {
+      "es": "Stockerau, AT",
+      "en": "Stockerau, AT"
+    },
+    "title": {
+      "es": "Ortsgruppenprüfung Funny Bones - MHTP/IBGH Winter 2027",
+      "en": "Ortsgruppenprüfung Funny Bones - MHTP/IBGH Winter 2027"
+    },
+    "source": "Caniva",
+    "link": "https://oekv.caniva.com/event/23590/Ortsgruppenpr%C3%BCfung-Funny-Bones---MHTPIBGH-Winter-2027"
   },
   {
     "id": "caniva-igp-fh-danmarksmesterskab-2027-odense-m-2027-11-13",
@@ -1243,5 +1017,233 @@
     },
     "source": "Caniva",
     "link": "https://schaeferhundeklubben.caniva.com/event/24158/IGP-FH-Danmarksmesterskab-2027-Odense-M"
+  },
+  {
+    "id": "caniva-avelskorning-eksj-2027-10-30",
+    "league": "Caniva",
+    "country": "SE",
+    "type": "international",
+    "color": "#C5E1A5",
+    "startDate": "2027-10-30",
+    "endDate": "2027-10-30",
+    "location": {
+      "es": "Eksjö, SE",
+      "en": "Eksjö, SE"
+    },
+    "title": {
+      "es": "Avelskorning-Eksjö",
+      "en": "Avelskorning-Eksjö"
+    },
+    "source": "Caniva",
+    "link": "https://schaferhundklubben.caniva.com/event/24127/Avelskorning-Eksj%C3%B6"
+  },
+  {
+    "id": "adrk-primera-ztp-del-adrk-2027-2027-03-14",
+    "league": "ADRK",
+    "country": "DE",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2027-03-14",
+    "endDate": "2027-03-14",
+    "location": {
+      "es": "Alemania",
+      "en": "Alemania"
+    },
+    "title": {
+      "es": "Primera ZTP del ADRK 2027",
+      "en": "Primera ZTP del ADRK 2027"
+    },
+    "source": "Amigos del Rottweiler (ADRK)",
+    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
+  },
+  {
+    "id": "adrk-k-rung-de-oto-o-adrk-2026-10-18",
+    "league": "ADRK",
+    "country": "DE",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2026-10-18",
+    "endDate": "2026-10-18",
+    "location": {
+      "es": "Bad Essen, Alemania",
+      "en": "Bad Essen, Alemania"
+    },
+    "title": {
+      "es": "Körung de otoño (ADRK)",
+      "en": "Körung de otoño (ADRK)"
+    },
+    "source": "Amigos del Rottweiler (ADRK)",
+    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
+  },
+  {
+    "id": "adrk-74-campeonato-alem-n-de-igp-adrk-2026-10-03",
+    "league": "ADRK",
+    "country": "DE",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2026-10-03",
+    "endDate": "2026-10-04",
+    "location": {
+      "es": "Oldenburg, Alemania",
+      "en": "Oldenburg, Alemania"
+    },
+    "title": {
+      "es": "74.º Campeonato Alemán de IGP (ADRK)",
+      "en": "74.º Campeonato Alemán de IGP (ADRK)"
+    },
+    "source": "Amigos del Rottweiler (ADRK)",
+    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
+  },
+  {
+    "id": "adrk-54-klubsieger-zuchtschau-adrk-2026-09-19",
+    "league": "ADRK",
+    "country": "DE",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2026-09-19",
+    "endDate": "2026-09-20",
+    "location": {
+      "es": "Neunkirchen-Heinitz, Alemania",
+      "en": "Neunkirchen-Heinitz, Alemania"
+    },
+    "title": {
+      "es": "54.ª Klubsieger-Zuchtschau (ADRK)",
+      "en": "54.ª Klubsieger-Zuchtschau (ADRK)"
+    },
+    "source": "Amigos del Rottweiler (ADRK)",
+    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
+  },
+  {
+    "id": "adrk-46-campeonato-alem-n-de-fh-adrk-2026-10-24",
+    "league": "ADRK",
+    "country": "DE",
+    "type": "international",
+    "color": "#D7BDE2",
+    "startDate": "2026-10-24",
+    "endDate": "2026-10-25",
+    "location": {
+      "es": "Hessen, Alemania",
+      "en": "Hessen, Alemania"
+    },
+    "title": {
+      "es": "46.º Campeonato Alemán de FH (ADRK)",
+      "en": "46.º Campeonato Alemán de FH (ADRK)"
+    },
+    "source": "Amigos del Rottweiler (ADRK)",
+    "link": "https://adrk.de/index.php/de/66-hauptmenue/veranstaltungen/termin"
+  },
+  {
+    "id": "acrr-primera-copa-sudamericana-del-rottweiler-2026-2026-08-16",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-08-16",
+    "endDate": "2026-08-16",
+    "location": {
+      "es": "Buenos Aires, Argentina",
+      "en": "Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "Primera Copa Sudamericana del Rottweiler 2026",
+      "en": "Primera Copa Sudamericana del Rottweiler 2026"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
+  },
+  {
+    "id": "acrr-nacional-de-cr-a-acrr-2026-2026-08-15",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-08-15",
+    "endDate": "2026-08-15",
+    "location": {
+      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
+      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "Nacional de Cría ACRR 2026",
+      "en": "Nacional de Cría ACRR 2026"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
+  },
+  {
+    "id": "acrr-acrr-exp-n-195-exp-n-196-2026-10-11",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-10-11",
+    "endDate": "2026-10-11",
+    "location": {
+      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
+      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "ACRR Exp. Nº 195 / Exp. Nº 196",
+      "en": "ACRR Exp. Nº 195 / Exp. Nº 196"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
+  },
+  {
+    "id": "acrr-acrr-exp-n-191-exp-n-192-2026-07-05",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-07-05",
+    "endDate": "2026-07-05",
+    "location": {
+      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
+      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "ACRR Exp. Nº 191 / Exp. Nº 192",
+      "en": "ACRR Exp. Nº 191 / Exp. Nº 192"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
+  },
+  {
+    "id": "acrr-acrr-exp-n-189-exp-n-190-2026-06-14",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-06-14",
+    "endDate": "2026-06-14",
+    "location": {
+      "es": "Predio Las Clavelinas, Buenos Aires, Argentina",
+      "en": "Predio Las Clavelinas, Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "ACRR Exp. Nº 189 / Exp. Nº 190",
+      "en": "ACRR Exp. Nº 189 / Exp. Nº 190"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
+  },
+  {
+    "id": "acrr-acrr-exp-n-187-exp-n-188-2026-04-25",
+    "league": "ACRR",
+    "country": "AR",
+    "type": "national",
+    "color": "#F5D0A9",
+    "startDate": "2026-04-25",
+    "endDate": "2026-04-25",
+    "location": {
+      "es": "Predio POA Monte Grande, Buenos Aires, Argentina",
+      "en": "Predio POA Monte Grande, Buenos Aires, Argentina"
+    },
+    "title": {
+      "es": "ACRR Exp. Nº 187 / Exp. Nº 188",
+      "en": "ACRR Exp. Nº 187 / Exp. Nº 188"
+    },
+    "source": "Amigos del Rottweiler (ACRR)",
+    "link": "https://amigosdelrottweiler.com/eventos.html#cronograma"
   }
 ]
