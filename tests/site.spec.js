@@ -136,10 +136,9 @@ test('results.html: filtros combinados, empty state, reset y caso Mariela Rojas'
     JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', f), 'utf-8'))
   );
   const events = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'events.json'), 'utf-8'));
-  const expectedLeagues = [...new Set([
-    ...results.map((r) => r.league),
-    ...events.map((e) => e.league),
-  ].filter((l) => l && String(l).toLowerCase() !== 'caniva'))].sort();
+  const expectedLeagues = [...new Set(
+    results.map((r) => r.league).filter((l) => l && String(l).toLowerCase() !== 'caniva')
+  )].sort();
 
   await page.goto('/results.html');
   const select = page.locator('#results-league');

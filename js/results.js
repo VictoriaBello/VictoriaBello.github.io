@@ -220,7 +220,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <p><strong>${lang === 'en' ? 'Date' : (lang === 'pt' ? 'Data' : 'Fecha')}:</strong> ${(item.date && item.date.includes(" / ")) ? window.formatDateRange(...item.date.split(" / "), lang) : (window.formatDisplayDate ? window.formatDisplayDate(item.date, lang) : item.date)} · <strong>${lang === 'en' ? 'Location' : (lang === 'pt' ? 'Local' : 'Lugar')}:</strong> ${loc}</p>
           ${rows}
           ${note}
-          <p style="margin-top:0.6rem;"><a href="${item.link}" target="_blank">${item.source}</a></p>
+          ${item.link ? `<p style="margin-top:0.6rem;"><a href="${item.link}" target="_blank">${item.source || 'Fuente'}</a></p>` : ''}
         </div>
       `;
       container.appendChild(card);
