@@ -3069,5 +3069,65 @@
     },
     "source": "Caniva",
     "link": "https://schaeferhundeklubben.caniva.com/event/24158/IGP-FH-Danmarksmesterskab-2027-Odense-M"
+  },
+  {
+    "id": "cbpa-104",
+    "title": {
+      "es": "Campeonato Nordeste de Detecção e Adestramento – BH/DT/TI Maceio - AL",
+      "en": "Campeonato Nordeste de Detecção e Adestramento – BH/DT/TI Maceio - AL",
+      "pt": "Campeonato Nordeste de Detecção e Adestramento – BH/DT/TI Maceio - AL"
+    },
+    "league": "CBPA",
+    "country": "BR",
+    "city": "Maceio - AL",
+    "startDate": "2026-08-15",
+    "category": "BH / Detecção",
+    "source": "CBPA",
+    "link": "https://clubepastoralemao.com.br/calendario/detalhes/104"
+  },
+  {
+    "id": "cbpa-106",
+    "title": {
+      "es": "Prova de Trabalho BH e IGP Jacarezinho - PR",
+      "en": "Prova de Trabalho BH e IGP Jacarezinho - PR",
+      "pt": "Prova de Trabalho BH e IGP Jacarezinho - PR"
+    },
+    "league": "CBPA",
+    "country": "BR",
+    "city": "Jacarezinho - PR",
+    "startDate": "2026-08-01",
+    "category": "IGP / BH",
+    "source": "CBPA",
+    "link": "https://clubepastoralemao.com.br/calendario/detalhes/106"
+  },
+  {
+    "id": "cbpa-107",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP Sao Jose dos Campos - SP",
+      "en": "Prova de Trabalho - BH e IGP Sao Jose dos Campos - SP",
+      "pt": "Prova de Trabalho - BH e IGP Sao Jose dos Campos - SP"
+    },
+    "league": "CBPA",
+    "country": "BR",
+    "city": "Sao Jose dos Campos - SP",
+    "startDate": "2026-08-01",
+    "category": "IGP / BH",
+    "source": "CBPA",
+    "link": "https://clubepastoralemao.com.br/calendario/detalhes/107"
+  },
+  {
+    "id": "cbpa-101",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP Aracoiaba da Serra - SP",
+      "en": "Prova de Trabalho - BH e IGP Aracoiaba da Serra - SP",
+      "pt": "Prova de Trabalho - BH e IGP Aracoiaba da Serra - SP"
+    },
+    "league": "CBPA",
+    "country": "BR",
+    "city": "Aracoiaba da Serra - SP",
+    "startDate": "2026-01-17",
+    "category": "IGP / BH",
+    "source": "CBPA",
+    "link": "https://clubepastoralemao.com.br/calendario/detalhes/101"
   }
 ]
