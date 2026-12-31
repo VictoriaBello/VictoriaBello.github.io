@@ -1,5 +1,35 @@
 [
   {
+    "id": "coapa-wp-1540",
+    "league": "COAPA",
+    "date": "2027-10-29",
+    "title": {
+      "es": "Campeonato Coapa de Crianza 2027",
+      "en": "Campeonato Coapa de Crianza 2027"
+    },
+    "location": {
+      "es": "América (COAPA)",
+      "en": "Americas (COAPA)"
+    },
+    "source": "COAPA",
+    "link": "https://coapa.org/campeonato-coapa-de-crianza-2027/"
+  },
+  {
+    "id": "coapa-wp-1545",
+    "league": "COAPA",
+    "date": "2027-10-27",
+    "title": {
+      "es": "Coapa Chile 27 y 28 de Octubre 2027",
+      "en": "Coapa Chile 27 y 28 de Octubre 2027"
+    },
+    "location": {
+      "es": "Chile",
+      "en": "Chile"
+    },
+    "source": "COAPA",
+    "link": "https://coapa.org/coapa-chile-27-y-28-de-octubre-2027/"
+  },
+  {
     "id": "cbkc-igp-276",
     "league": "CBKC",
     "date": "2026-12-12",
@@ -506,6 +536,21 @@
     },
     "source": "CBKC",
     "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=178"
+  },
+  {
+    "id": "coapa-wp-1459",
+    "league": "COAPA",
+    "date": "2026-05-25",
+    "title": {
+      "es": "Coapa Perú 2026",
+      "en": "Coapa Perú 2026"
+    },
+    "location": {
+      "es": "Perú",
+      "en": "Peru"
+    },
+    "source": "COAPA",
+    "link": "https://coapa.org/coapa-peru-2026/"
   },
   {
     "id": "cbkc-igp-226",
