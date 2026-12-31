@@ -5,6 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const leagueSelect = document.getElementById('results-league');
   const categorySelect = document.getElementById('results-category');
   const resetBtn = document.getElementById('results-reset');
+  const countEl = document.getElementById('results-count');
+  const paginationEl = document.getElementById('results-pagination');
   if (!container) return;
 
   let results = [];
@@ -15,6 +17,8 @@ document.addEventListener('DOMContentLoaded', () => {
   let activeSort = 'date-desc';
   const sortSelect = document.getElementById('results-sort');
   let activeCategory = '';
+  const PAGE_SIZE = 20;
+  let currentPage = 1;
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
 
   const labels = {
@@ -29,7 +33,11 @@ document.addEventListener('DOMContentLoaded', () => {
       sortLeagueAsc: 'Liga (A-Z)',
       allCategories: 'Todos los niveles',
       reset: 'Limpiar',
-      noResults: 'No hay resultados para este filtro.'
+      noResults: 'No hay resultados para este filtro.',
+      showing: (from, to, total) => `Mostrando ${from}–${to} de ${total}`,
+      prevPage: '← Anterior',
+      nextPage: 'Siguiente →',
+      pageInfo: (page, totalPages) => `Página ${page} de ${totalPages}`
     },
     en: {
       all: 'All',
@@ -37,9 +45,16 @@ document.addEventListener('DOMContentLoaded', () => {
       international: 'International',
       searchPlaceholder: 'Search dog, handler, title, country...',
       allLeagues: 'All leagues',
+      sortDateDesc: 'Date (newest)',
+      sortDateAsc: 'Date (oldest)',
+      sortLeagueAsc: 'League (A-Z)',
       allCategories: 'All levels',
       reset: 'Clear',
-      noResults: 'No results for this filter.'
+      noResults: 'No results for this filter.',
+      showing: (from, to, total) => `Showing ${from}–${to} of ${total}`,
+      prevPage: '← Previous',
+      nextPage: 'Next →',
+      pageInfo: (page, totalPages) => `Page ${page} of ${totalPages}`
     },
     pt: {
       all: 'Todos',
@@ -47,9 +62,16 @@ document.addEventListener('DOMContentLoaded', () => {
       international: 'Internacional',
       searchPlaceholder: 'Buscar cão, condutor, título, país...',
       allLeagues: 'Todas as ligas',
+      sortDateDesc: 'Data (recentes)',
+      sortDateAsc: 'Data (antigos)',
+      sortLeagueAsc: 'Liga (A-Z)',
       allCategories: 'Todos os níveis',
       reset: 'Limpar',
-      noResults: 'Nenhum resultado para este filtro.'
+      noResults: 'Nenhum resultado para este filtro.',
+      showing: (from, to, total) => `Mostrando ${from}–${to} de ${total}`,
+      prevPage: '← Anterior',
+      nextPage: 'Próxima →',
+      pageInfo: (page, totalPages) => `Página ${page} de ${totalPages}`
     }
   };
 
@@ -165,11 +187,61 @@ document.addEventListener('DOMContentLoaded', () => {
       });
 
     if (filtered.length === 0) {
+      if (countEl) countEl.textContent = '';
+      if (paginationEl) {
+        paginationEl.style.display = 'none';
+        paginationEl.innerHTML = '';
+      }
       container.innerHTML = `<p style="color:#777;">${labels[lang].noResults}</p>`;
       return;
     }
 
-    filtered.forEach(item => {
+    const totalPages = Math.ceil(filtered.length / PAGE_SIZE);
+    if (currentPage > totalPages) currentPage = totalPages;
+    if (currentPage < 1) currentPage = 1;
+    const startIdx = (currentPage - 1) * PAGE_SIZE;
+    const endIdx = Math.min(startIdx + PAGE_SIZE, filtered.length);
+    const pageItems = filtered.slice(startIdx, endIdx);
+
+    if (countEl) {
+      countEl.textContent = labels[lang].showing(startIdx + 1, endIdx, filtered.length);
+    }
+
+    if (paginationEl) {
+      if (totalPages <= 1) {
+        paginationEl.style.display = 'none';
+        paginationEl.innerHTML = '';
+      } else {
+        paginationEl.style.display = 'flex';
+        paginationEl.innerHTML = `
+          <button type="button" id="results-prev" ${currentPage <= 1 ? 'disabled' : ''} style="padding:0.4rem 0.8rem;border:1px solid #ccc;border-radius:6px;background:#fff;cursor:${currentPage <= 1 ? 'not-allowed' : 'pointer'};">${labels[lang].prevPage}</button>
+          <span id="results-page-info" style="font-size:0.9rem;color:#555;">${labels[lang].pageInfo(currentPage, totalPages)}</span>
+          <button type="button" id="results-next" ${currentPage >= totalPages ? 'disabled' : ''} style="padding:0.4rem 0.8rem;border:1px solid #ccc;border-radius:6px;background:#fff;cursor:${currentPage >= totalPages ? 'not-allowed' : 'pointer'};">${labels[lang].nextPage}</button>
+        `;
+        const prevBtn = document.getElementById('results-prev');
+        const nextBtn = document.getElementById('results-next');
+        if (prevBtn) {
+          prevBtn.addEventListener('click', () => {
+            if (currentPage > 1) {
+              currentPage -= 1;
+              renderResults();
+              container.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          });
+        }
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => {
+            if (currentPage < totalPages) {
+              currentPage += 1;
+              renderResults();
+              container.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          });
+        }
+      }
+    }
+
+    pageItems.forEach(item => {
       const card = document.createElement('div');
       const scopeClass = item.scope === 'national' ? 'national' : 'international';
       card.className = `event-card ${scopeClass}`;
@@ -232,6 +304,7 @@ document.addEventListener('DOMContentLoaded', () => {
       filterBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       activeScope = btn.dataset.scope;
+        currentPage = 1;
       renderResults();
     });
   });
@@ -239,6 +312,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       activeQuery = e.target.value.trim();
+        currentPage = 1;
       renderResults();
     });
   }
@@ -246,6 +320,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (leagueSelect) {
     leagueSelect.addEventListener('change', (e) => {
       activeLeague = e.target.value;
+        currentPage = 1;
       renderResults();
     });
   }
@@ -253,6 +328,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (categorySelect) {
     categorySelect.addEventListener('change', (e) => {
       activeCategory = e.target.value;
+        currentPage = 1;
       renderResults();
     });
   }
@@ -264,6 +340,7 @@ document.addEventListener('DOMContentLoaded', () => {
       activeLeague = '';
       activeCategory = '';
       activeSort = 'date-desc';
+    currentPage = 1;
       filterBtns.forEach(b => b.classList.toggle('active', b.dataset.scope === 'all'));
       if (searchInput) searchInput.value = '';
       if (leagueSelect) leagueSelect.value = '';
@@ -276,6 +353,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (sortSelect) {
     sortSelect.addEventListener('change', (e) => {
       activeSort = e.target.value;
+        currentPage = 1;
       renderResults();
     });
   }
