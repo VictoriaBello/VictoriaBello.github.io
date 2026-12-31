@@ -41,8 +41,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function getCountdownBadge(ev, lang) {
     const today = getTodayStart();
-    const start = new Date(ev.startDate + 'T00:00:00');
-    const end = new Date(ev.endDate + 'T23:59:59');
+    const start = new Date((ev.date || ev.startDate) + 'T00:00:00');
+    const end = new Date((ev.endDate || ev.date || ev.startDate) + 'T23:59:59');
     if (today >= start && today <= end) {
       return { text: lang === 'en' ? 'Ongoing' : (lang === 'pt' ? 'Em andamento' : 'En curso'), bg: '#2e7d32', color: '#fff' };
     }
@@ -146,11 +146,11 @@ document.addEventListener('DOMContentLoaded', () => {
       .filter(ev => selectedType === 'all' || ev.type === selectedType);
 
     const upcoming = baseFiltered
-      .filter(ev => new Date(ev.endDate + 'T23:59:59') >= today)
+      .filter(ev => new Date((ev.endDate || ev.date || ev.startDate) + 'T23:59:59') >= today)
       .sort((a, b) => (a.date || a.startDate || "").localeCompare(b.date || b.startDate || ""));
 
     const past = baseFiltered
-      .filter(ev => new Date(ev.endDate + 'T23:59:59') < today)
+      .filter(ev => new Date((ev.endDate || ev.date || ev.startDate) + 'T23:59:59') < today)
       .sort((a, b) => (b.date || b.startDate || "").localeCompare(a.date || a.startDate || ""));
 
     listContainer.innerHTML = '';
