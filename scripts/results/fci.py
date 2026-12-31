@@ -24,6 +24,7 @@ def parse_fci_results_html(html: str, year: str) -> list[dict[str, Any]]:
                 {
                     "id": f"fci-{year}-t{t_idx}-r{r_idx}",
                     "source": "fci",
+                    "league": "FCI",
                     "year": str(year),
                     "data": row_map,
                 }
