@@ -9,6 +9,10 @@ on:
     - cron: '0 9,21 * * *' # 06:00 y 18:00 AR (09:00 y 21:00 UTC)
   workflow_dispatch:
 
+permissions:
+  contents: read
+  issues: write
+
 jobs:
   playwright:
     runs-on: ubuntu-latest
@@ -25,6 +29,8 @@ jobs:
           echo "Live site status: $STATUS"
           test "$STATUS" -eq 200
       - name: Run Playwright E2E
+        env:
+          BASE_URL: ${{ github.event_name == 'schedule' && 'https://victoriabello.github.io' || '' }}
         run: npx playwright test --reporter=list
       - name: Upload Playwright report on failure
         if: failure()
@@ -33,3 +39,9 @@ jobs:
           name: playwright-report
           path: playwright-report/
           retention-days: 7
+      - name: Open issue on scheduled failure
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create             --title "Alerta: E2E nocturno falló en producción ($(date -u +%Y-%m-%d))"             --body "Falló la corrida programada de Playwright contra https://victoriabello.github.io/. Revisar el run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
