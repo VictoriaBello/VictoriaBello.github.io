@@ -19,6 +19,7 @@ if str(ROOT) not in sys.path:
 
 from scripts.common.events import HEADERS, fetch_text
 from scripts.events.cbkc import update_cbkc_events
+from scripts.events.cbpa import update_cbpa_events
 from scripts.events.coapa import update_coapa_events
 from scripts.events.poa import update_poa_events, update_poa_news
 from scripts.events.rsv2000 import update_rsv2000_events
@@ -99,6 +100,7 @@ def main() -> None:
         update_wusv_judges(events)
         | update_poa_events(events)
         | update_cbkc_events(events)
+        | update_cbpa_events(events)
         | update_rsv2000_events(events)
         | update_coapa_events(events)
         | update_fci_events(events)
