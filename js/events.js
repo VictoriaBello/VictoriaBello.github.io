@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function populateLeagueFilter() {
-    const leagues = [...new Set(events.map(ev => ev.league).filter(l => l && l.toLowerCase() !== 'caniva'))];
+    const leagues = [...new Set(events.map(ev => ev.league).filter(l => l && l.toLowerCase() !== 'caniva'))].sort();
     leagues.forEach(league => {
       const opt = document.createElement('option');
       opt.value = league;
@@ -105,8 +105,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const locLabel = lang === 'en' ? 'Location' : (lang === 'pt' ? 'Local' : 'Lugar');
     const gcalLabel = lang === 'en' ? 'Add to Google Calendar' : (lang === 'pt' ? 'Adicionar ao Google Agenda' : 'Agregar a Google Calendar');
     const icon = ev.type === 'international' ? '🌍' : '🇦🇷';
-    const title = ev.title[lang] || ev.title.es;
-    const loc = ev.location[lang] || ev.location.es;
+    const title = typeof ev.title === 'string' ? ev.title : (ev.title?.[lang] || ev.title?.es || ev.name || '');
+    const loc = typeof ev.location === 'string' ? ev.location : (ev.location?.[lang] || ev.location?.es || '');
     const badge = showBadge ? getCountdownBadge(ev, lang) : null;
     const badgeHtml = badge
       ? `<span style="display:inline-block;padding:2px 8px;border-radius:12px;font-size:0.75rem;font-weight:bold;background:${badge.bg};color:${badge.color};margin-left:8px;">${badge.text}</span>`
@@ -116,13 +116,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const card = document.createElement('div');
     card.className = `event-card ${ev.type}`;
+    card.dataset.league = ev.league || '';
     card.innerHTML = `
       <div class="event-header">
         <h4 class="event-title">${title}${badgeHtml}</h4>
         <span class="event-icon">${icon}</span>
       </div>
       <div class="event-details">
-        <p><strong>${dateLabel}:</strong> ${window.formatDateRange ? window.formatDateRange(ev.startDate, ev.endDate, lang) : ev.startDate + ' → ' + ev.endDate}</p>
+        <p><strong>${dateLabel}:</strong> ${window.formatDateRange ? window.formatDateRange(ev.startDate || ev.date, ev.endDate || ev.startDate || ev.date, lang) : (ev.startDate || ev.date) + ' → ' + (ev.endDate || ev.startDate || ev.date)}</p>
         <p><strong>${locLabel}:</strong> ${loc}</p>
         ${judgesHtml}
         <p style="display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:0.5rem;">
@@ -157,7 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let mainList = upcoming;
     if (selectedPeriod === '2026' || selectedPeriod === '2027') {
       mainList = baseFiltered
-        .filter(ev => ev.startDate.startsWith(selectedPeriod) || ev.endDate.startsWith(selectedPeriod))
+        .filter(ev => String(ev.startDate || ev.date || '').startsWith(selectedPeriod) || String(ev.endDate || ev.date || ev.startDate || '').startsWith(selectedPeriod))
         .sort((a, b) => (a.date || a.startDate || "").localeCompare(b.date || b.startDate || ""));
     } else if (selectedPeriod === 'all') {
       mainList = [...upcoming, ...past];

@@ -23,6 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
       national: 'Nacional',
       international: 'Internacional',
       searchPlaceholder: 'Buscar perro, guía, título, país...',
+      allLeagues: 'Todas las ligas',
       sortDateDesc: 'Fecha (recientes)',
       sortDateAsc: 'Fecha (antiguos)',
       sortLeagueAsc: 'Liga (A-Z)',
@@ -73,7 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function populateSelects() {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const t = labels[lang];
-    const leagues = [...new Set([...results.map(r => r.league), ...eventLeagues].filter(l => l && l.toLowerCase() !== 'caniva'))].sort();
+    const leagues = [...new Set(results.map(r => r.league).filter(l => l && l.toLowerCase() !== 'caniva'))].sort();
     const categories = [...new Set(results.map(r => r.category).filter(Boolean))].sort();
 
     if (leagueSelect) {
@@ -172,9 +173,12 @@ document.addEventListener('DOMContentLoaded', () => {
       const card = document.createElement('div');
       const scopeClass = item.scope === 'national' ? 'national' : 'international';
       card.className = `event-card ${scopeClass}`;
-      const title = item.title[lang] || item.title.es;
-      const loc = item.location[lang] || item.location.es;
-      const note = item.note ? `<p style="font-size:0.85rem;color:#777;"><em>${item.note[lang] || item.note.es}</em></p>` : '';
+      card.dataset.date = item.date || '';
+      card.dataset.league = item.league || '';
+      const title = typeof item.title === 'string' ? item.title : (item.title?.[lang] || item.title?.es || item.name || '');
+      const loc = typeof item.location === 'string' ? item.location : (item.location?.[lang] || item.location?.es || '');
+      const noteText = typeof item.note === 'string' ? item.note : (item.note?.[lang] || item.note?.es || '');
+      const note = noteText ? `<p style="font-size:0.85rem;color:#777;"><em>${noteText}</em></p>` : '';
       const catBadge = item.category ? `<span style="display:inline-block;padding:2px 8px;border-radius:4px;background:#e3f2fd;color:#1565c0;font-size:0.75rem;font-weight:bold;margin-left:8px;">${item.category}</span>` : '';
 
       let rows = '';
@@ -210,13 +214,13 @@ document.addEventListener('DOMContentLoaded', () => {
       card.innerHTML = `
         <div class="event-header">
           <h4 class="event-title">${title}${catBadge}</h4>
-          <span class="event-icon">${item.league}</span>
+          <span class="event-icon">${item.league || ''}</span>
         </div>
         <div class="event-details">
           <p><strong>${lang === 'en' ? 'Date' : (lang === 'pt' ? 'Data' : 'Fecha')}:</strong> ${(item.date && item.date.includes(" / ")) ? window.formatDateRange(...item.date.split(" / "), lang) : (window.formatDisplayDate ? window.formatDisplayDate(item.date, lang) : item.date)} · <strong>${lang === 'en' ? 'Location' : (lang === 'pt' ? 'Local' : 'Lugar')}:</strong> ${loc}</p>
           ${rows}
           ${note}
-          <p style="margin-top:0.6rem;"><a href="${item.link}" target="_blank">${item.source}</a></p>
+          ${item.link ? `<p style="margin-top:0.6rem;"><a href="${item.link}" target="_blank">${item.source || 'Fuente'}</a></p>` : ''}
         </div>
       `;
       container.appendChild(card);

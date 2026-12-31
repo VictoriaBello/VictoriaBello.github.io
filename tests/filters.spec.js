@@ -1,0 +1,267 @@
+const { test, expect } = require('@playwright/test');
+const fs = require('fs');
+const path = require('path');
+
+const BASE_URL = process.env.BASE_URL || 'http://localhost:8000';
+const DATA_DIR = path.join(__dirname, '..', 'data');
+
+function readJson(file) {
+  const full = path.join(DATA_DIR, file);
+  return fs.existsSync(full) ? JSON.parse(fs.readFileSync(full, 'utf-8')) : [];
+}
+
+function parseSortDate(d) {
+  if (!d) return 0;
+  const head = String(d).split(' / ')[0].trim();
+  const iso = /^(\d{4})-(\d{2})-(\d{2})/.exec(head);
+  if (iso) return Date.UTC(+iso[1], +iso[2] - 1, +iso[3]);
+  const dmy = /^(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(head);
+  if (dmy) return Date.UTC(+dmy[3], +dmy[2] - 1, +dmy[1]);
+  const ts = Date.parse(head);
+  return Number.isNaN(ts) ? 0 : ts;
+}
+
+const RESULT_FILES = [
+  'results_caniva.json',
+  'results_poa.json',
+  'results_fci.json',
+  'results_fmbb.json',
+  'results_rsv2000.json',
+  'results_wusv.json',
+];
+
+test.describe('Events filters (data-driven)', () => {
+  test('validates counts, empty states, content, league attr, and past-events visibility', async ({ page }) => {
+    const errors = [];
+    page.on('pageerror', (err) => errors.push(`pageerror: ${err.message}`));
+    page.on('console', (msg) => {
+      if (msg.type() === 'error' && !msg.text().includes('goatcounter')) errors.push(`console.error: ${msg.text()}`); console.log(`CONSOLE_ERROR: ${msg.text()}`);
+    });
+
+    const events = readJson('events.json');
+    const leagues = [...new Set(events.map((e) => e.league).filter((l) => l && l.toLowerCase() !== 'caniva'))].sort();
+
+    await page.goto(`/events.html`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#filter-league option:nth-child(2)', { state: 'attached' });
+
+    const periodFilter = page.locator('#filter-period');
+    const leagueFilter = page.locator('#filter-league');
+    const typeFilter = page.locator('#filter-type');
+    const list = page.locator('#event-list');
+    const cards = page.locator('#event-list .event-card');
+    const pastWrapper = page.locator('#past-events-wrapper');
+
+    const checkState = async (expectedCount, label, extraAssert) => {
+      const actualCount = await cards.count();
+      expect(actualCount, `Count mismatch for ${label}`).toBe(expectedCount);
+      if (expectedCount === 0) {
+        const text = (await list.innerText()).trim();
+        expect(text, `Missing empty-state message for ${label}`).toMatch(/no hay próximos eventos|no upcoming events|não há próximos eventos/i);
+      } else if (extraAssert) {
+        await extraAssert();
+      }
+    };
+
+    await periodFilter.selectOption('all');
+    const withDate = events.filter((ev) => ev.startDate || ev.date);
+    await checkState(withDate.length, 'period=all');
+    await expect(pastWrapper).toBeHidden();
+
+    for (const year of ['2026', '2027']) {
+      const expected = events.filter((ev) =>
+        String(ev.startDate || ev.date || '').startsWith(year) ||
+        String(ev.endDate || ev.date || ev.startDate || '').startsWith(year)
+      );
+      await periodFilter.selectOption(year);
+      await checkState(expected.length, `period=${year}`, async () => {
+        const texts = await cards.allInnerTexts();
+        for (const t of texts) {
+          expect(t, `Card missing year ${year}: ${t}`).toContain(year);
+        }
+      });
+      await expect(pastWrapper).toBeHidden();
+    }
+
+    await periodFilter.selectOption('all');
+    for (const league of leagues) {
+      const expected = withDate.filter((ev) => ev.league === league);
+      await leagueFilter.selectOption(league);
+      await checkState(expected.length, `league=${league}`, async () => {
+        const mismatched = await page.locator(`#event-list .event-card:not([data-league="${league}"])`).count();
+        expect(mismatched, `Found cards without data-league="${league}"`).toBe(0);
+      });
+    }
+    await leagueFilter.selectOption('all');
+
+    for (const type of ['international', 'national']) {
+      const expected = withDate.filter((ev) => ev.type === type);
+      await typeFilter.selectOption(type);
+      await checkState(expected.length, `type=${type}`, async () => {
+        const mismatched = await page.locator(`#event-list .event-card:not(.${type})`).count();
+        expect(mismatched, `Found cards without class .${type}`).toBe(0);
+      });
+    }
+
+    for (const league of leagues) {
+      for (const type of ['international', 'national']) {
+        const expected = withDate.filter((ev) => ev.league === league && ev.type === type);
+        await leagueFilter.selectOption(league);
+        await typeFilter.selectOption(type);
+        await checkState(expected.length, `league=${league} & type=${type}`, async () => {
+          const badLeague = await page.locator(`#event-list .event-card:not([data-league="${league}"])`).count();
+          const badType = await page.locator(`#event-list .event-card:not(.${type})`).count();
+          expect(badLeague).toBe(0);
+          expect(badType).toBe(0);
+        });
+      }
+    }
+
+    expect(errors).toEqual([]);
+  });
+});
+
+test.describe('Results filters (data-driven)', () => {
+  test('validates counts, empty states, content, sort order, search, reset, and lang switch', async ({ page }) => {
+    const errors = [];
+    page.on('pageerror', (err) => errors.push(`pageerror: ${err.message}`));
+    page.on('console', (msg) => {
+      if (msg.type() === 'error' && !msg.text().includes('goatcounter')) errors.push(`console.error: ${msg.text()}`); console.log(`CONSOLE_ERROR: ${msg.text()}`);
+    });
+
+    const results = RESULT_FILES.flatMap(readJson);
+    const leagues = [...new Set(results.map((r) => r.league).filter((l) => l && l.toLowerCase() !== 'caniva'))].sort();
+    const categories = [...new Set(results.map((r) => r.category).filter(Boolean))].sort();
+
+    await page.goto(`/results.html`, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#results-container .event-card');
+
+    const container = page.locator('#results-container');
+    const cards = page.locator('#results-container .event-card');
+    const leagueSelect = page.locator('#results-league');
+    const categorySelect = page.locator('#results-category');
+    const sortSelect = page.locator('#results-sort');
+    const searchInput = page.locator('#results-search');
+    const resetBtn = page.locator('#results-reset');
+
+    const checkNoUndefinedLabels = async () => {
+      for (const sel of [leagueSelect, categorySelect, sortSelect]) {
+        const texts = await sel.locator('option').allInnerTexts();
+        for (const t of texts) {
+          expect(t).not.toContain('undefined');
+        }
+      }
+    };
+    await checkNoUndefinedLabels();
+
+    const checkState = async (expectedCount, label, extraAssert) => {
+      const actualCount = await cards.count();
+      expect(actualCount, `Count mismatch for ${label}`).toBe(expectedCount);
+      if (expectedCount === 0) {
+        const text = (await container.innerText()).trim();
+        expect(text, `Missing empty-state message for ${label}`).toMatch(/no hay resultados|no results|nenhum resultado/i);
+      } else if (extraAssert) {
+        await extraAssert();
+      }
+    };
+
+    for (const scope of ['all', 'national', 'international']) {
+      const expected = scope === 'all' ? results : results.filter((r) => r.scope === scope);
+      await page.locator(`#results-filters .filter-btn[data-scope="${scope}"]`).click();
+      await checkState(expected.length, `scope=${scope}`, async () => {
+        if (scope !== 'all') {
+          const mismatched = await page.locator(`#results-container .event-card:not(.${scope})`).count();
+          expect(mismatched).toBe(0);
+        }
+      });
+    }
+    await page.locator('#results-filters .filter-btn[data-scope="all"]').click();
+
+    for (const league of leagues) {
+      const expected = results.filter((r) => r.league === league);
+      await leagueSelect.selectOption(league);
+      await checkState(expected.length, `league=${league}`, async () => {
+        const icons = await page.locator('#results-container .event-card .event-icon').allInnerTexts();
+        for (const ic of icons) {
+          expect(ic.trim()).toBe(league);
+        }
+      });
+    }
+    await leagueSelect.selectOption('');
+
+    for (const cat of categories) {
+      const expected = results.filter((r) => r.category === cat);
+      await categorySelect.selectOption(cat);
+      await checkState(expected.length, `category=${cat}`, async () => {
+        const texts = await cards.allInnerTexts();
+        for (const t of texts) {
+          expect(t).toContain(cat);
+        }
+      });
+    }
+    await categorySelect.selectOption('');
+
+    for (const scope of ['national', 'international']) {
+      await page.locator(`#results-filters .filter-btn[data-scope="${scope}"]`).click();
+      for (const league of leagues) {
+        const expected = results.filter((r) => r.scope === scope && r.league === league);
+        await leagueSelect.selectOption(league);
+        await checkState(expected.length, `scope=${scope} & league=${league}`);
+      }
+    }
+    await resetBtn.click();
+
+    for (const league of leagues) {
+      await leagueSelect.selectOption(league);
+      for (const cat of categories) {
+        const expected = results.filter((r) => r.league === league && r.category === cat);
+        await categorySelect.selectOption(cat);
+        await checkState(expected.length, `league=${league} & category=${cat}`);
+      }
+    }
+    await resetBtn.click();
+
+    await sortSelect.selectOption('date-desc');
+    const descDates = (await cards.evaluateAll((els) => els.map((e) => e.dataset.date || ''))).map(parseSortDate);
+    for (let i = 1; i < descDates.length; i++) {
+      expect(descDates[i]).toBeLessThanOrEqual(descDates[i - 1]);
+    }
+
+    await sortSelect.selectOption('date-asc');
+    const ascDates = (await cards.evaluateAll((els) => els.map((e) => e.dataset.date || ''))).map(parseSortDate);
+    for (let i = 1; i < ascDates.length; i++) {
+      expect(ascDates[i]).toBeGreaterThanOrEqual(ascDates[i - 1]);
+    }
+
+    await sortSelect.selectOption('league-asc');
+    const sortedLeagues = (await page.locator('#results-container .event-card .event-icon').allInnerTexts()).map((s) => s.trim());
+    for (let i = 1; i < sortedLeagues.length; i++) {
+      expect(sortedLeagues[i].localeCompare(sortedLeagues[i - 1], undefined, { sensitivity: 'base' }), `Out of order at ${i}: ${sortedLeagues[i - 1]} -> ${sortedLeagues[i]}`).toBeGreaterThanOrEqual(0);
+    }
+
+    await resetBtn.click();
+
+    const sampleLeague = leagues[0];
+    const expectedSearch = results.filter((r) => (r.league || '').toLowerCase() === sampleLeague.toLowerCase());
+    await searchInput.fill(`  ${sampleLeague.toLowerCase()}  `);
+    const searchCount = await cards.count();
+    expect(searchCount).toBeGreaterThanOrEqual(expectedSearch.length);
+
+    await searchInput.fill('zzzz_nonexistent_query_12345');
+    await checkState(0, 'search=nonexistent');
+    await resetBtn.click();
+    await checkState(results.length, 'reset');
+    await expect(searchInput).toHaveValue('');
+    await expect(leagueSelect).toHaveValue('');
+    await expect(categorySelect).toHaveValue('');
+    await expect(sortSelect).toHaveValue('date-desc');
+
+    for (const lang of ['en', 'pt', 'es']) {
+      await page.evaluate((l) => {
+        document.dispatchEvent(new CustomEvent('langChanged', { detail: { lang: l } }));
+      }, lang);
+      await checkNoUndefinedLabels();
+    }
+
+    expect(errors).toEqual([]);
+  });
+});
