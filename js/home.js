@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const RESULT_FILES = [
     'data/results_caniva.json',
     'data/results_poa.json',
+    'data/results_cbkc.json',
     'data/results_fci.json',
     'data/results_fmbb.json',
     'data/results_rsv2000.json',

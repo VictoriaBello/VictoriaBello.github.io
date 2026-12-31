@@ -24,6 +24,7 @@ function parseSortDate(d) {
 const RESULT_FILES = [
   'results_caniva.json',
   'results_poa.json',
+  'results_cbkc.json',
   'results_fci.json',
   'results_fmbb.json',
   'results_rsv2000.json',
