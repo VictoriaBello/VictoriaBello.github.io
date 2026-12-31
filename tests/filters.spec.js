@@ -153,9 +153,16 @@ test.describe('Results filters (data-driven)', () => {
     };
     await checkNoUndefinedLabels();
 
+    const PAGE_SIZE = 20;
+    const countEl = page.locator("#results-count");
     const checkState = async (expectedCount, label, extraAssert) => {
+      const expectedVisible = Math.min(expectedCount, PAGE_SIZE);
       const actualCount = await cards.count();
-      expect(actualCount, `Count mismatch for ${label}`).toBe(expectedCount);
+      expect(actualCount, `Visible card count mismatch for ${label}`).toBe(expectedVisible);
+      if (expectedCount > 0) {
+        const countText = (await countEl.innerText()).trim();
+        expect(countText, `Counter missing total ${expectedCount} for ${label}`).toContain(String(expectedCount));
+      }
       if (expectedCount === 0) {
         const text = (await container.innerText()).trim();
         expect(text, `Missing empty-state message for ${label}`).toMatch(/no hay resultados|no results|nenhum resultado/i);
@@ -244,7 +251,8 @@ test.describe('Results filters (data-driven)', () => {
     const expectedSearch = results.filter((r) => (r.league || '').toLowerCase() === sampleLeague.toLowerCase());
     await searchInput.fill(`  ${sampleLeague.toLowerCase()}  `);
     const searchCount = await cards.count();
-    expect(searchCount).toBeGreaterThanOrEqual(expectedSearch.length);
+    expect(searchCount).toBe(Math.min(expectedSearch.length, PAGE_SIZE));
+    expect(await countEl.innerText()).toContain(String(expectedSearch.length));
 
     await searchInput.fill('zzzz_nonexistent_query_12345');
     await checkState(0, 'search=nonexistent');
