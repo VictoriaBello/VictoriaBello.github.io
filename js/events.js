@@ -8,6 +8,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const periodFilter = document.getElementById('filter-period');
   const leagueFilter = document.getElementById('filter-league');
   const typeFilter = document.getElementById('filter-type');
+  const countryWrapper = document.getElementById('filter-country-wrapper');
+  const countryFilter = document.getElementById('filter-country');
   const limit = parseInt(listContainer.dataset.limit || '0', 10);
 
   let events = [];
@@ -18,6 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const res = await fetch('data/events.json');
       events = await res.json();
       if (leagueFilter) populateLeagueFilter();
+      if (countryFilter) populateCountryFilter();
       renderEvents();
     } catch (err) {
       console.error('Error cargando events.json:', err);
@@ -32,6 +35,37 @@ document.addEventListener('DOMContentLoaded', () => {
       opt.textContent = league;
       leagueFilter.appendChild(opt);
     });
+  }
+
+  function getCountryLabel(code, lang) {
+    try {
+      const dn = new Intl.DisplayNames([lang], { type: 'region' });
+      return dn.of(code) || code;
+    } catch {
+      return code;
+    }
+  }
+
+  function populateCountryFilter() {
+    if (!countryFilter) return;
+    const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
+    const current = countryFilter.value || 'all';
+    const allLabel = lang === 'en' ? 'All' : (lang === 'pt' ? 'Todos' : 'Todos');
+    const countries = [...new Set(
+      events
+        .filter(ev => ev.type === 'international')
+        .map(ev => (ev.country || '').trim().toUpperCase())
+        .filter(c => c && c !== 'INT')
+    )].sort((a, b) => getCountryLabel(a, lang).localeCompare(getCountryLabel(b, lang), lang));
+
+    countryFilter.innerHTML = `<option value="all">${allLabel}</option>`;
+    countries.forEach(code => {
+      const opt = document.createElement('option');
+      opt.value = code;
+      opt.textContent = getCountryLabel(code, lang);
+      countryFilter.appendChild(opt);
+    });
+    countryFilter.value = countries.includes(current) ? current : 'all';
   }
 
   function getTodayStart() {
@@ -141,10 +175,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const selectedPeriod = periodFilter ? periodFilter.value : 'upcoming';
     const selectedLeague = leagueFilter ? leagueFilter.value : 'all';
     const selectedType = typeFilter ? typeFilter.value : 'all';
+    const isIntl = selectedType === 'international';
+    if (countryWrapper) countryWrapper.style.display = isIntl ? '' : 'none';
+    if (!isIntl && countryFilter) countryFilter.value = 'all';
+    const selectedCountry = (isIntl && countryFilter) ? countryFilter.value : 'all';
 
     const baseFiltered = events
       .filter(ev => selectedLeague === 'all' || ev.league === selectedLeague)
-      .filter(ev => selectedType === 'all' || ev.type === selectedType);
+      .filter(ev => selectedType === 'all' || ev.type === selectedType)
+      .filter(ev => selectedCountry === 'all' || (ev.country || '').trim().toUpperCase() === selectedCountry);
 
     const upcoming = baseFiltered
       .filter(ev => new Date((ev.endDate || ev.date || ev.startDate) + 'T23:59:59') >= today)
@@ -185,9 +224,11 @@ document.addEventListener('DOMContentLoaded', () => {
   if (periodFilter) periodFilter.addEventListener('change', renderEvents);
   if (leagueFilter) leagueFilter.addEventListener('change', renderEvents);
   if (typeFilter) typeFilter.addEventListener('change', renderEvents);
+  if (countryFilter) countryFilter.addEventListener('change', renderEvents);
 
   document.addEventListener('langChanged', (e) => {
     activeLang = e.detail.lang;
+    if (countryFilter) populateCountryFilter();
     renderEvents();
   });
 

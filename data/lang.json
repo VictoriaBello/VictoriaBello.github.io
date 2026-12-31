@@ -38,7 +38,8 @@
       "filterPeriod": "Cuándo",
       "upcoming": "Próximos",
       "pastTitle": "Eventos pasados",
-      "emptyUpcoming": "No hay próximos eventos para este filtro."
+      "emptyUpcoming": "No hay próximos eventos para este filtro.",
+      "filterCountry": "País"
     },
     "results": {
       "title": "Resultados y Campeones",
@@ -222,7 +223,8 @@
       "filterPeriod": "When",
       "upcoming": "Upcoming",
       "pastTitle": "Past events",
-      "emptyUpcoming": "No upcoming events for this filter."
+      "emptyUpcoming": "No upcoming events for this filter.",
+      "filterCountry": "Country"
     },
     "results": {
       "title": "Results & Champions",
@@ -406,7 +408,8 @@
       "filterPeriod": "Quando",
       "upcoming": "Próximos",
       "pastTitle": "Eventos passados",
-      "emptyUpcoming": "Não há próximos eventos para este filtro."
+      "emptyUpcoming": "Não há próximos eventos para este filtro.",
+      "filterCountry": "País"
     },
     "results": {
       "title": "Resultados e Campeões",
