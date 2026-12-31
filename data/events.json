@@ -30,6 +30,514 @@
     "link": "https://coapa.org/coapa-chile-27-y-28-de-octubre-2027/"
   },
   {
+    "id": "cbkc-igp-276",
+    "league": "CBKC",
+    "date": "2026-12-12",
+    "title": {
+      "es": "Prova de Trabalho BH, IBGH, FH, TI e IGP - Suzano12/DEZ/2026",
+      "en": "Prova de Trabalho BH, IBGH, FH, TI e IGP - Suzano12/DEZ/2026",
+      "pt": "Prova de Trabalho BH, IBGH, FH, TI e IGP - Suzano12/DEZ/2026"
+    },
+    "location": {
+      "es": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP",
+      "en": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP",
+      "pt": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=276"
+  },
+  {
+    "id": "cbkc-igp-313",
+    "league": "CBKC",
+    "date": "2026-12-05",
+    "title": {
+      "es": "CBPA Prova de Trabalho-BH e IGP PT0092/26 CBKC: BRC/T-24566/26",
+      "en": "CBPA Prova de Trabalho-BH e IGP PT0092/26 CBKC: BRC/T-24566/26",
+      "pt": "CBPA Prova de Trabalho-BH e IGP PT0092/26 CBKC: BRC/T-24566/26"
+    },
+    "location": {
+      "es": "Rua Estrada da Graciosa, 7400 - Pinhais / PR",
+      "en": "Rua Estrada da Graciosa, 7400 - Pinhais / PR",
+      "pt": "Rua Estrada da Graciosa, 7400 - Pinhais / PR"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=313"
+  },
+  {
+    "id": "cbkc-igp-312",
+    "league": "CBKC",
+    "date": "2026-11-27",
+    "title": {
+      "es": "CBPA Prova de Trabalho-BH e IGP-PT0090/26 - BRC/T-24570/26 SPAC",
+      "en": "CBPA Prova de Trabalho-BH e IGP-PT0090/26 - BRC/T-24570/26 SPAC",
+      "pt": "CBPA Prova de Trabalho-BH e IGP-PT0090/26 - BRC/T-24570/26 SPAC"
+    },
+    "location": {
+      "es": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "en": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "pt": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=312"
+  },
+  {
+    "id": "cbkc-igp-273",
+    "league": "CBKC",
+    "date": "2026-11-21",
+    "title": {
+      "es": "CBPA Prova de Trabalho - PT0037/26/BRC/T-24444/26 - Serra Gaúch",
+      "en": "CBPA Prova de Trabalho - PT0037/26/BRC/T-24444/26 - Serra Gaúch",
+      "pt": "CBPA Prova de Trabalho - PT0037/26/BRC/T-24444/26 - Serra Gaúch"
+    },
+    "location": {
+      "es": "Campo Kalábia -  Estrada Municipal Linha Borges de Medeiros - Nova Prata / RS",
+      "en": "Campo Kalábia -  Estrada Municipal Linha Borges de Medeiros - Nova Prata / RS",
+      "pt": "Campo Kalábia -  Estrada Municipal Linha Borges de Medeiros - Nova Prata / RS"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=273"
+  },
+  {
+    "id": "cbkc-igp-315",
+    "league": "CBKC",
+    "date": "2026-11-14",
+    "title": {
+      "es": "CBPA Prova de Trabalho-BH e IGP PT0094/26 CBKC: BRC/T-24596/26",
+      "en": "CBPA Prova de Trabalho-BH e IGP PT0094/26 CBKC: BRC/T-24596/26",
+      "pt": "CBPA Prova de Trabalho-BH e IGP PT0094/26 CBKC: BRC/T-24596/26"
+    },
+    "location": {
+      "es": "Anhanguera Educacional - Av. Pedro Américo, 850 - Santo André / SP",
+      "en": "Anhanguera Educacional - Av. Pedro Américo, 850 - Santo André / SP",
+      "pt": "Anhanguera Educacional - Av. Pedro Américo, 850 - Santo André / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=315"
+  },
+  {
+    "id": "cbkc-igp-280",
+    "league": "CBKC",
+    "date": "2026-11-07",
+    "title": {
+      "es": "CBPA Prova de Trabalho - PT0079/26 BRC/T-24453/26 - Aracajú",
+      "en": "CBPA Prova de Trabalho - PT0079/26 BRC/T-24453/26 - Aracajú",
+      "pt": "CBPA Prova de Trabalho - PT0079/26 BRC/T-24453/26 - Aracajú"
+    },
+    "location": {
+      "es": "Parque Augusto Franco - Av. Jornalista Santos Santana, s/n - Aracajú / SE",
+      "en": "Parque Augusto Franco - Av. Jornalista Santos Santana, s/n - Aracajú / SE",
+      "pt": "Parque Augusto Franco - Av. Jornalista Santos Santana, s/n - Aracajú / SE"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=280"
+  },
+  {
+    "id": "cbkc-igp-249",
+    "league": "CBKC",
+    "date": "2026-11-07",
+    "title": {
+      "es": "CBPA Prova de Trabalho - PT000048/26/BRC/T-24305/26 - SCPABH",
+      "en": "CBPA Prova de Trabalho - PT000048/26/BRC/T-24305/26 - SCPABH",
+      "pt": "CBPA Prova de Trabalho - PT000048/26/BRC/T-24305/26 - SCPABH"
+    },
+    "location": {
+      "es": "Rua dos Arquitetos - Itabirito / MG",
+      "en": "Rua dos Arquitetos - Itabirito / MG",
+      "pt": "Rua dos Arquitetos - Itabirito / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=249"
+  },
+  {
+    "id": "cbkc-igp-309",
+    "league": "CBKC",
+    "date": "2026-11-01",
+    "title": {
+      "es": "CBPA Prova de Trabalho BH/IGP-PT0085/26-BRC/T-24559/26 - SJCCPA",
+      "en": "CBPA Prova de Trabalho BH/IGP-PT0085/26-BRC/T-24559/26 - SJCCPA",
+      "pt": "CBPA Prova de Trabalho BH/IGP-PT0085/26-BRC/T-24559/26 - SJCCPA"
+    },
+    "location": {
+      "es": "Estrada Eugênio Nass 935 - Pirabeiraba - Joinville / SC",
+      "en": "Estrada Eugênio Nass 935 - Pirabeiraba - Joinville / SC",
+      "pt": "Estrada Eugênio Nass 935 - Pirabeiraba - Joinville / SC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=309"
+  },
+  {
+    "id": "cbkc-igp-302",
+    "league": "CBKC",
+    "date": "2026-10-31",
+    "title": {
+      "es": "CBPA Prova de Trabalho BH/IGP-PT0086/26 - BRC/T-24529/26 - SVCPA",
+      "en": "CBPA Prova de Trabalho BH/IGP-PT0086/26 - BRC/T-24529/26 - SVCPA",
+      "pt": "CBPA Prova de Trabalho BH/IGP-PT0086/26 - BRC/T-24529/26 - SVCPA"
+    },
+    "location": {
+      "es": "Rua Santarem - São José dos Campos / SP",
+      "en": "Rua Santarem - São José dos Campos / SP",
+      "pt": "Rua Santarem - São José dos Campos / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=302"
+  },
+  {
+    "id": "cbkc-igp-290",
+    "league": "CBKC",
+    "date": "2026-10-24",
+    "title": {
+      "es": "Prova de Trabalho - Juiz de Fora/MG (BH, IGP, FH)",
+      "en": "Prova de Trabalho - Juiz de Fora/MG (BH, IGP, FH)",
+      "pt": "Prova de Trabalho - Juiz de Fora/MG (BH, IGP, FH)"
+    },
+    "location": {
+      "es": "Associação dos Funcionários da EMBRAPA, Rodovia MG 133, KM 42 - CORONEL PACHECO / MG",
+      "en": "Associação dos Funcionários da EMBRAPA, Rodovia MG 133, KM 42 - CORONEL PACHECO / MG",
+      "pt": "Associação dos Funcionários da EMBRAPA, Rodovia MG 133, KM 42 - CORONEL PACHECO / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=290"
+  },
+  {
+    "id": "cbkc-igp-272",
+    "league": "CBKC",
+    "date": "2026-10-24",
+    "title": {
+      "es": "Prova de Trabalho Aberto a todas as raças Uberlândia MG",
+      "en": "Prova de Trabalho Aberto a todas as raças Uberlândia MG",
+      "pt": "Prova de Trabalho Aberto a todas as raças Uberlândia MG"
+    },
+    "location": {
+      "es": "Rua Manoel da Mata Goncalves n°230 - Uberlândia / MG",
+      "en": "Rua Manoel da Mata Goncalves n°230 - Uberlândia / MG",
+      "pt": "Rua Manoel da Mata Goncalves n°230 - Uberlândia / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=272"
+  },
+  {
+    "id": "cbkc-igp-304",
+    "league": "CBKC",
+    "date": "2026-10-17",
+    "title": {
+      "es": "CBPA Prova de Trabalho-BH/IGP - PT0084/26 BRC/T-24545/26 NMCPA",
+      "en": "CBPA Prova de Trabalho-BH/IGP - PT0084/26 BRC/T-24545/26 NMCPA",
+      "pt": "CBPA Prova de Trabalho-BH/IGP - PT0084/26 BRC/T-24545/26 NMCPA"
+    },
+    "location": {
+      "es": "Rua Izidio Arruda, 35 - Lapinha - Lagoa Santa / MG",
+      "en": "Rua Izidio Arruda, 35 - Lapinha - Lagoa Santa / MG",
+      "pt": "Rua Izidio Arruda, 35 - Lapinha - Lagoa Santa / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=304"
+  },
+  {
+    "id": "cbkc-igp-296",
+    "league": "CBKC",
+    "date": "2026-10-17",
+    "title": {
+      "es": "Prova de Trabalho IGP",
+      "en": "Prova de Trabalho IGP",
+      "pt": "Prova de Trabalho IGP"
+    },
+    "location": {
+      "es": "Estrada João Ricardo Juliano, 972 - Guaíba Country Club - Eldorado do Sul / RS",
+      "en": "Estrada João Ricardo Juliano, 972 - Guaíba Country Club - Eldorado do Sul / RS",
+      "pt": "Estrada João Ricardo Juliano, 972 - Guaíba Country Club - Eldorado do Sul / RS"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=296"
+  },
+  {
+    "id": "cbkc-igp-294",
+    "league": "CBKC",
+    "date": "2026-09-26",
+    "title": {
+      "es": "CBPA Prova de Trabalho-BH e IGP-PT0083/26 - BRC/T-24498/26 SPAC",
+      "en": "CBPA Prova de Trabalho-BH e IGP-PT0083/26 - BRC/T-24498/26 SPAC",
+      "pt": "CBPA Prova de Trabalho-BH e IGP-PT0083/26 - BRC/T-24498/26 SPAC"
+    },
+    "location": {
+      "es": "Rod. SP127, Estrada Antônio Romano Schincariol, Km 26 - Tatuí / SP",
+      "en": "Rod. SP127, Estrada Antônio Romano Schincariol, Km 26 - Tatuí / SP",
+      "pt": "Rod. SP127, Estrada Antônio Romano Schincariol, Km 26 - Tatuí / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=294"
+  },
+  {
+    "id": "cbkc-igp-269",
+    "league": "CBKC",
+    "date": "2026-09-04",
+    "title": {
+      "es": "CBPA Prova de Trabalho - PT000072/26/BRC/T-24443/26 - CX DO SUL",
+      "en": "CBPA Prova de Trabalho - PT000072/26/BRC/T-24443/26 - CX DO SUL",
+      "pt": "CBPA Prova de Trabalho - PT000072/26/BRC/T-24443/26 - CX DO SUL"
+    },
+    "location": {
+      "es": "Campo Futebol Parada Cristal - Caxias do Sul / RS",
+      "en": "Campo Futebol Parada Cristal - Caxias do Sul / RS",
+      "pt": "Campo Futebol Parada Cristal - Caxias do Sul / RS"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=269"
+  },
+  {
+    "id": "cbkc-igp-288",
+    "league": "CBKC",
+    "date": "2026-08-22",
+    "title": {
+      "es": "Prova de trabalho",
+      "en": "Prova de trabalho",
+      "pt": "Prova de trabalho"
+    },
+    "location": {
+      "es": "Rodovia Monteiro Lobato, 1970, Buquirinha - São José dos Campos / SP",
+      "en": "Rodovia Monteiro Lobato, 1970, Buquirinha - São José dos Campos / SP",
+      "pt": "Rodovia Monteiro Lobato, 1970, Buquirinha - São José dos Campos / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=288"
+  },
+  {
+    "id": "cbkc-igp-223",
+    "league": "CBKC",
+    "date": "2026-08-15",
+    "title": {
+      "es": "CBPA Campeonato Nordeste de Detecção e Prova de Trabalho - BH",
+      "en": "CBPA Campeonato Nordeste de Detecção e Prova de Trabalho - BH",
+      "pt": "CBPA Campeonato Nordeste de Detecção e Prova de Trabalho - BH"
+    },
+    "location": {
+      "es": "Parque da Pecuária - Av. Siqueira Campos, 1211 - Maceio / AL",
+      "en": "Parque da Pecuária - Av. Siqueira Campos, 1211 - Maceio / AL",
+      "pt": "Parque da Pecuária - Av. Siqueira Campos, 1211 - Maceio / AL"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=223"
+  },
+  {
+    "id": "cbkc-igp-266",
+    "league": "CBKC",
+    "date": "2026-08-01",
+    "title": {
+      "es": "CBPA Prova de Trabalho BH/IGP - PT0067/26 - SPCPA Assis",
+      "en": "CBPA Prova de Trabalho BH/IGP - PT0067/26 - SPCPA Assis",
+      "pt": "CBPA Prova de Trabalho BH/IGP - PT0067/26 - SPCPA Assis"
+    },
+    "location": {
+      "es": "Rua Aroldo Bianch, 526 - Jacarezinho / PR",
+      "en": "Rua Aroldo Bianch, 526 - Jacarezinho / PR",
+      "pt": "Rua Aroldo Bianch, 526 - Jacarezinho / PR"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=266"
+  },
+  {
+    "id": "cbkc-igp-259",
+    "league": "CBKC",
+    "date": "2026-08-01",
+    "title": {
+      "es": "CBPA Prova de Trabalho BH/IGP - PT0063/26/BRC/T-24333/26 - SVCPA",
+      "en": "CBPA Prova de Trabalho BH/IGP - PT0063/26/BRC/T-24333/26 - SVCPA",
+      "pt": "CBPA Prova de Trabalho BH/IGP - PT0063/26/BRC/T-24333/26 - SVCPA"
+    },
+    "location": {
+      "es": "Rua Santarem - São José dos Campos / SP",
+      "en": "Rua Santarem - São José dos Campos / SP",
+      "pt": "Rua Santarem - São José dos Campos / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=259"
+  },
+  {
+    "id": "cbkc-igp-248",
+    "league": "CBKC",
+    "date": "2026-08-01",
+    "title": {
+      "es": "CBPA Prova de Trabalho - PT000047/26/BRC/T-24304/26 - SCPABH",
+      "en": "CBPA Prova de Trabalho - PT000047/26/BRC/T-24304/26 - SCPABH",
+      "pt": "CBPA Prova de Trabalho - PT000047/26/BRC/T-24304/26 - SCPABH"
+    },
+    "location": {
+      "es": "Rua dos Arquitetos - Itabirito / MG",
+      "en": "Rua dos Arquitetos - Itabirito / MG",
+      "pt": "Rua dos Arquitetos - Itabirito / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=248"
+  },
+  {
+    "id": "cbkc-igp-242",
+    "league": "CBKC",
+    "date": "2026-07-31",
+    "title": {
+      "es": "CAMPEONATO SUDESTE DE ADESTRAMENTO",
+      "en": "CAMPEONATO SUDESTE DE ADESTRAMENTO",
+      "pt": "CAMPEONATO SUDESTE DE ADESTRAMENTO"
+    },
+    "location": {
+      "es": "Rodovia BR-465, km 7 - Seropédica / RJ",
+      "en": "Rodovia BR-465, km 7 - Seropédica / RJ",
+      "pt": "Rodovia BR-465, km 7 - Seropédica / RJ"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=242"
+  },
+  {
+    "id": "cbkc-igp-256",
+    "league": "CBKC",
+    "date": "2026-07-27",
+    "title": {
+      "es": "KENNEL CLUB PB",
+      "en": "KENNEL CLUB PB",
+      "pt": "KENNEL CLUB PB"
+    },
+    "location": {
+      "es": "BR 230, N 525, JARDIM VENEZA - JOAO PESSOA / PB",
+      "en": "BR 230, N 525, JARDIM VENEZA - JOAO PESSOA / PB",
+      "pt": "BR 230, N 525, JARDIM VENEZA - JOAO PESSOA / PB"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=256"
+  },
+  {
+    "id": "cbkc-igp-252",
+    "league": "CBKC",
+    "date": "2026-07-18",
+    "title": {
+      "es": "Prova de Trabalho",
+      "en": "Prova de Trabalho",
+      "pt": "Prova de Trabalho"
+    },
+    "location": {
+      "es": "João Ricardo Juliano, 972 - Eldorado do Sul / RS",
+      "en": "João Ricardo Juliano, 972 - Eldorado do Sul / RS",
+      "pt": "João Ricardo Juliano, 972 - Eldorado do Sul / RS"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=252"
+  },
+  {
+    "id": "cbkc-igp-250",
+    "league": "CBKC",
+    "date": "2026-07-18",
+    "title": {
+      "es": "Prova de Trabalho Rio de Janeiro - IGP/BH/FH",
+      "en": "Prova de Trabalho Rio de Janeiro - IGP/BH/FH",
+      "pt": "Prova de Trabalho Rio de Janeiro - IGP/BH/FH"
+    },
+    "location": {
+      "es": "R. Paulo Emídio Barbosa, 485 - Cidade Universitária - Rio de Janeiro / RJ",
+      "en": "R. Paulo Emídio Barbosa, 485 - Cidade Universitária - Rio de Janeiro / RJ",
+      "pt": "R. Paulo Emídio Barbosa, 485 - Cidade Universitária - Rio de Janeiro / RJ"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=250"
+  },
+  {
+    "id": "cbkc-igp-215",
+    "league": "CBKC",
+    "country": "BR",
+    "type": "international",
+    "color": "#FFE5B4",
+    "startDate": "2026-06-26",
+    "endDate": "2026-06-28",
+    "location": {
+      "es": "R. José Bonome, 750 - Parque Rural Santa Genebra. - Paulínia / SP",
+      "en": "R. José Bonome, 750 - Parque Rural Santa Genebra. - Paulínia / SP",
+      "pt": "R. José Bonome, 750 - Parque Rural Santa Genebra. - Paulínia / SP"
+    },
+    "title": {
+      "es": "CAMPEONATO BRASILEIRO DE ADESTRAMENTO",
+      "en": "CAMPEONATO BRASILEIRO DE ADESTRAMENTO",
+      "pt": "CAMPEONATO BRASILEIRO DE ADESTRAMENTO"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=215",
+    "judges": [
+      "Sue Chandraratne (Alemanha)",
+      "João Batista",
+      "Gilson Ferreira Alves",
+      "Fernando Bigeschi"
+    ],
+    "date": "2026-06-26"
+  },
+  {
+    "id": "cbkc-igp-240",
+    "league": "CBKC",
+    "date": "2026-06-20",
+    "title": {
+      "es": "CBPA Prova de Trabalho-BH e IGP - PT0054/26 - NMCPA",
+      "en": "CBPA Prova de Trabalho-BH e IGP - PT0054/26 - NMCPA",
+      "pt": "CBPA Prova de Trabalho-BH e IGP - PT0054/26 - NMCPA"
+    },
+    "location": {
+      "es": "Rua Izidio Arruda, 35 - Lapinha - Lagoa Santa / MG",
+      "en": "Rua Izidio Arruda, 35 - Lapinha - Lagoa Santa / MG",
+      "pt": "Rua Izidio Arruda, 35 - Lapinha - Lagoa Santa / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=240"
+  },
+  {
+    "id": "cbkc-igp-200",
+    "league": "CBKC",
+    "date": "2026-06-04",
+    "title": {
+      "es": "CBPA Campeonato Brasileiro de Adestramento Raça Pastor Alemão",
+      "en": "CBPA Campeonato Brasileiro de Adestramento Raça Pastor Alemão",
+      "pt": "CBPA Campeonato Brasileiro de Adestramento Raça Pastor Alemão"
+    },
+    "location": {
+      "es": "Estádio Municipal Fábio Ferrari - Arthur Nogueira / SP",
+      "en": "Estádio Municipal Fábio Ferrari - Arthur Nogueira / SP",
+      "pt": "Estádio Municipal Fábio Ferrari - Arthur Nogueira / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=200",
+    "judges": [
+      "Alberto Martinez González (Espanha) – Obediência e Proteção Max Mendes Macedo – Obediência e Proteção",
+      "Gilson Ferreira Alves – Faro"
+    ]
+  },
+  {
+    "id": "cbkc-igp-214",
+    "league": "CBKC",
+    "date": "2026-05-30",
+    "title": {
+      "es": "CBPA Prova de Trabalho-BH e IGP - PT0041/26 CBKC: BRC/T-24209/26",
+      "en": "CBPA Prova de Trabalho-BH e IGP - PT0041/26 CBKC: BRC/T-24209/26",
+      "pt": "CBPA Prova de Trabalho-BH e IGP - PT0041/26 CBKC: BRC/T-24209/26"
+    },
+    "location": {
+      "es": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "en": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "pt": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=214"
+  },
+  {
+    "id": "cbkc-igp-178",
+    "league": "CBKC",
+    "date": "2026-05-30",
+    "title": {
+      "es": "Prova de Trabalho Rio de Janeiro - IGP/BH/FH/TI",
+      "en": "Prova de Trabalho Rio de Janeiro - IGP/BH/FH/TI",
+      "pt": "Prova de Trabalho Rio de Janeiro - IGP/BH/FH/TI"
+    },
+    "location": {
+      "es": "R. Paulo Emídio Barbosa, 485 - Cidade Universitária - Rio de Janeiro / RJ",
+      "en": "R. Paulo Emídio Barbosa, 485 - Cidade Universitária - Rio de Janeiro / RJ",
+      "pt": "R. Paulo Emídio Barbosa, 485 - Cidade Universitária - Rio de Janeiro / RJ"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=178"
+  },
+  {
     "id": "coapa-wp-1459",
     "league": "COAPA",
     "date": "2026-05-25",
@@ -43,6 +551,953 @@
     },
     "source": "COAPA",
     "link": "https://coapa.org/coapa-peru-2026/"
+  },
+  {
+    "id": "cbkc-igp-226",
+    "league": "CBKC",
+    "date": "2026-05-23",
+    "title": {
+      "es": "Prova de Trabalho Aberta Todas as Raças",
+      "en": "Prova de Trabalho Aberta Todas as Raças",
+      "pt": "Prova de Trabalho Aberta Todas as Raças"
+    },
+    "location": {
+      "es": "Chácara São Pedro - Aparecida de Goiânia / GO",
+      "en": "Chácara São Pedro - Aparecida de Goiânia / GO",
+      "pt": "Chácara São Pedro - Aparecida de Goiânia / GO"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=226"
+  },
+  {
+    "id": "cbkc-igp-208",
+    "league": "CBKC",
+    "date": "2026-05-23",
+    "title": {
+      "es": "Prova de Trabalho TCS, TI, BH e IGP - Suzano/SP 23 de maio 2026",
+      "en": "Prova de Trabalho TCS, TI, BH e IGP - Suzano/SP 23 de maio 2026",
+      "pt": "Prova de Trabalho TCS, TI, BH e IGP - Suzano/SP 23 de maio 2026"
+    },
+    "location": {
+      "es": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP",
+      "en": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP",
+      "pt": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=208"
+  },
+  {
+    "id": "cbkc-igp-217",
+    "league": "CBKC",
+    "date": "2026-05-16",
+    "title": {
+      "es": "PROVA DE TRABALHO - BH / IGP / FH - JUIZ DE FORA/MG",
+      "en": "PROVA DE TRABALHO - BH / IGP / FH - JUIZ DE FORA/MG",
+      "pt": "PROVA DE TRABALHO - BH / IGP / FH - JUIZ DE FORA/MG"
+    },
+    "location": {
+      "es": "ROD MG 133 - KM 42 - CORONEL PACHECO / MG",
+      "en": "ROD MG 133 - KM 42 - CORONEL PACHECO / MG",
+      "pt": "ROD MG 133 - KM 42 - CORONEL PACHECO / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=217"
+  },
+  {
+    "id": "cbkc-igp-188",
+    "league": "CBKC",
+    "date": "2026-04-18",
+    "title": {
+      "es": "Prova de Trabalho Abril Eldorado do Sul",
+      "en": "Prova de Trabalho Abril Eldorado do Sul",
+      "pt": "Prova de Trabalho Abril Eldorado do Sul"
+    },
+    "location": {
+      "es": "Estrada João Ricardo Juliano - Guaíba Country Club - Eldorado do Sul / RS",
+      "en": "Estrada João Ricardo Juliano - Guaíba Country Club - Eldorado do Sul / RS",
+      "pt": "Estrada João Ricardo Juliano - Guaíba Country Club - Eldorado do Sul / RS"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=188"
+  },
+  {
+    "id": "cbkc-igp-164",
+    "league": "CBKC",
+    "date": "2026-04-18",
+    "title": {
+      "es": "CBPA Prova de Trabalho - BH e IGP - PT0001/26 - BRC/T-24008/25",
+      "en": "CBPA Prova de Trabalho - BH e IGP - PT0001/26 - BRC/T-24008/25",
+      "pt": "CBPA Prova de Trabalho - BH e IGP - PT0001/26 - BRC/T-24008/25"
+    },
+    "location": {
+      "es": "Av. Belarmino Pereira de Carvalho, 4100 - Mairiporã / SP",
+      "en": "Av. Belarmino Pereira de Carvalho, 4100 - Mairiporã / SP",
+      "pt": "Av. Belarmino Pereira de Carvalho, 4100 - Mairiporã / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=164"
+  },
+  {
+    "id": "cbkc-igp-204",
+    "league": "CBKC",
+    "date": "2026-04-10",
+    "title": {
+      "es": "CBPA Prova de Trabalho - PT0018/26 CBKC: BRC/T-24159/26 BH e IGP",
+      "en": "CBPA Prova de Trabalho - PT0018/26 CBKC: BRC/T-24159/26 BH e IGP",
+      "pt": "CBPA Prova de Trabalho - PT0018/26 CBKC: BRC/T-24159/26 BH e IGP"
+    },
+    "location": {
+      "es": "Fazeventos - Estrada da Aldeia km07 - Camaragibe / PE",
+      "en": "Fazeventos - Estrada da Aldeia km07 - Camaragibe / PE",
+      "pt": "Fazeventos - Estrada da Aldeia km07 - Camaragibe / PE"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=204"
+  },
+  {
+    "id": "cbkc-igp-201",
+    "league": "CBKC",
+    "date": "2026-03-27",
+    "title": {
+      "es": "24147 – PROVA DE TRABALHO NO IPO VALLEY",
+      "en": "24147 – PROVA DE TRABALHO NO IPO VALLEY",
+      "pt": "24147 – PROVA DE TRABALHO NO IPO VALLEY"
+    },
+    "location": {
+      "es": "Júpiter 480 - Teresópolis / RJ",
+      "en": "Júpiter 480 - Teresópolis / RJ",
+      "pt": "Júpiter 480 - Teresópolis / RJ"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=201"
+  },
+  {
+    "id": "cbkc-igp-196",
+    "league": "CBKC",
+    "date": "2026-03-27",
+    "title": {
+      "es": "CBPA Prova de Trabalho - BH e IGP - PT0022/26 BRC/T-24135/26",
+      "en": "CBPA Prova de Trabalho - BH e IGP - PT0022/26 BRC/T-24135/26",
+      "pt": "CBPA Prova de Trabalho - BH e IGP - PT0022/26 BRC/T-24135/26"
+    },
+    "location": {
+      "es": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "en": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "pt": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=196"
+  },
+  {
+    "id": "cbkc-igp-198",
+    "league": "CBKC",
+    "date": "2026-03-21",
+    "title": {
+      "es": "PROVA DE TRABALHO - RIO BRANCO - ACRE",
+      "en": "PROVA DE TRABALHO - RIO BRANCO - ACRE",
+      "pt": "PROVA DE TRABALHO - RIO BRANCO - ACRE"
+    },
+    "location": {
+      "es": "Rua dos Engenheiros II, no64, Bairro Parques das Palmeiras - Rio Branco / AC",
+      "en": "Rua dos Engenheiros II, no64, Bairro Parques das Palmeiras - Rio Branco / AC",
+      "pt": "Rua dos Engenheiros II, no64, Bairro Parques das Palmeiras - Rio Branco / AC"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=198"
+  },
+  {
+    "id": "cbkc-igp-180",
+    "league": "CBKC",
+    "date": "2026-02-28",
+    "title": {
+      "es": "Prova de Trabalho, Guararema - SP",
+      "en": "Prova de Trabalho, Guararema - SP",
+      "pt": "Prova de Trabalho, Guararema - SP"
+    },
+    "location": {
+      "es": "Rua Pierre Giovanni, 1902 - Guararema / SP",
+      "en": "Rua Pierre Giovanni, 1902 - Guararema / SP",
+      "pt": "Rua Pierre Giovanni, 1902 - Guararema / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=180",
+    "judges": [
+      "Martha Ruiz e Misael Fragoso"
+    ]
+  },
+  {
+    "id": "cbkc-igp-177",
+    "league": "CBKC",
+    "date": "2026-02-21",
+    "title": {
+      "es": "CBPA Prova de Trabalho - BH e IGP - PT0010/26 - BRC/T-24091/26",
+      "en": "CBPA Prova de Trabalho - BH e IGP - PT0010/26 - BRC/T-24091/26",
+      "pt": "CBPA Prova de Trabalho - BH e IGP - PT0010/26 - BRC/T-24091/26"
+    },
+    "location": {
+      "es": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "en": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "pt": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=177"
+  },
+  {
+    "id": "cbkc-igp-176",
+    "league": "CBKC",
+    "date": "2026-02-21",
+    "title": {
+      "es": "CBPA Prova de Trabalho - BH e IGP - PT0009/26 - BRC/T-24077/26",
+      "en": "CBPA Prova de Trabalho - BH e IGP - PT0009/26 - BRC/T-24077/26",
+      "pt": "CBPA Prova de Trabalho - BH e IGP - PT0009/26 - BRC/T-24077/26"
+    },
+    "location": {
+      "es": "Rua Izidio Arruda, 35 - Lapinha - Lagoa Santa / MG",
+      "en": "Rua Izidio Arruda, 35 - Lapinha - Lagoa Santa / MG",
+      "pt": "Rua Izidio Arruda, 35 - Lapinha - Lagoa Santa / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=176"
+  },
+  {
+    "id": "cbkc-igp-173",
+    "league": "CBKC",
+    "date": "2026-01-31",
+    "title": {
+      "es": "Prova de trabalho",
+      "en": "Prova de trabalho",
+      "pt": "Prova de trabalho"
+    },
+    "location": {
+      "es": "Rodovia Monteiro Lobato - São José dos Campos / SP",
+      "en": "Rodovia Monteiro Lobato - São José dos Campos / SP",
+      "pt": "Rodovia Monteiro Lobato - São José dos Campos / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=173"
+  },
+  {
+    "id": "cbkc-igp-171",
+    "league": "CBKC",
+    "date": "2026-01-31",
+    "title": {
+      "es": "CBPA Prova de Trabalho - BH e IGP - PT0004/26 - BRC/T-24017/26",
+      "en": "CBPA Prova de Trabalho - BH e IGP - PT0004/26 - BRC/T-24017/26",
+      "pt": "CBPA Prova de Trabalho - BH e IGP - PT0004/26 - BRC/T-24017/26"
+    },
+    "location": {
+      "es": "Avenida Washington Luiz - Araraquara / SP",
+      "en": "Avenida Washington Luiz - Araraquara / SP",
+      "pt": "Avenida Washington Luiz - Araraquara / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=171"
+  },
+  {
+    "id": "cbkc-igp-167",
+    "league": "CBKC",
+    "date": "2026-01-17",
+    "title": {
+      "es": "CBPA Prova de Trabalho - BH e IGP - PT0003/26 - BRC/T-24018/26",
+      "en": "CBPA Prova de Trabalho - BH e IGP - PT0003/26 - BRC/T-24018/26",
+      "pt": "CBPA Prova de Trabalho - BH e IGP - PT0003/26 - BRC/T-24018/26"
+    },
+    "location": {
+      "es": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "en": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "pt": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=167"
+  },
+  {
+    "id": "cbkc-igp-162",
+    "league": "CBKC",
+    "date": "2025-12-13",
+    "title": {
+      "es": "Prova de Trabalho BH e IGP",
+      "en": "Prova de Trabalho BH e IGP",
+      "pt": "Prova de Trabalho BH e IGP"
+    },
+    "location": {
+      "es": "Rua Júpiter 380 - Teresópolis / RJ",
+      "en": "Rua Júpiter 380 - Teresópolis / RJ",
+      "pt": "Rua Júpiter 380 - Teresópolis / RJ"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=162"
+  },
+  {
+    "id": "cbkc-igp-155",
+    "league": "CBKC",
+    "date": "2025-12-06",
+    "title": {
+      "es": "Prova de Trabalho Aberta a Todas as Raças",
+      "en": "Prova de Trabalho Aberta a Todas as Raças",
+      "pt": "Prova de Trabalho Aberta a Todas as Raças"
+    },
+    "location": {
+      "es": "Chacara Sao Pedro - Aparecida de Goiânia / GO - Goiânia / GO",
+      "en": "Chacara Sao Pedro - Aparecida de Goiânia / GO - Goiânia / GO",
+      "pt": "Chacara Sao Pedro - Aparecida de Goiânia / GO - Goiânia / GO"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=155"
+  },
+  {
+    "id": "cbkc-igp-150",
+    "league": "CBKC",
+    "date": "2025-12-06",
+    "title": {
+      "es": "Prova de Trabalho ZTP para raça Rottweiler",
+      "en": "Prova de Trabalho ZTP para raça Rottweiler",
+      "pt": "Prova de Trabalho ZTP para raça Rottweiler"
+    },
+    "location": {
+      "es": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP",
+      "en": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP",
+      "pt": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=150"
+  },
+  {
+    "id": "cbkc-igp-147",
+    "league": "CBKC",
+    "date": "2025-12-06",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP PT0075/25 - BRC/T-23961/25 - Voraus",
+      "en": "Prova de Trabalho - BH e IGP PT0075/25 - BRC/T-23961/25 - Voraus",
+      "pt": "Prova de Trabalho - BH e IGP PT0075/25 - BRC/T-23961/25 - Voraus"
+    },
+    "location": {
+      "es": "Estrada Nova de Colombo, 5487 - Curitiba / PR",
+      "en": "Estrada Nova de Colombo, 5487 - Curitiba / PR",
+      "pt": "Estrada Nova de Colombo, 5487 - Curitiba / PR"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=147"
+  },
+  {
+    "id": "cbkc-igp-132",
+    "league": "CBKC",
+    "date": "2025-12-06",
+    "title": {
+      "es": "Prova de Trabalho TCS, TI, ZTP, BH e IGP - Suzano/SP 2025",
+      "en": "Prova de Trabalho TCS, TI, ZTP, BH e IGP - Suzano/SP 2025",
+      "pt": "Prova de Trabalho TCS, TI, ZTP, BH e IGP - Suzano/SP 2025"
+    },
+    "location": {
+      "es": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP",
+      "en": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP",
+      "pt": "Rua Benedito da Silva Pinto, 205 - SESC - Suzano / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=132"
+  },
+  {
+    "id": "cbkc-igp-109",
+    "league": "CBKC",
+    "date": "2025-11-22",
+    "title": {
+      "es": "Campeonato Regional Sul de IGP - BRC/T-23789/25",
+      "en": "Campeonato Regional Sul de IGP - BRC/T-23789/25",
+      "pt": "Campeonato Regional Sul de IGP - BRC/T-23789/25"
+    },
+    "location": {
+      "es": "Estádio Municipal Pedro Vilela. Rua Dr. Heráclio Gomes, 821 - Jacarezinho / PR",
+      "en": "Estádio Municipal Pedro Vilela. Rua Dr. Heráclio Gomes, 821 - Jacarezinho / PR",
+      "pt": "Estádio Municipal Pedro Vilela. Rua Dr. Heráclio Gomes, 821 - Jacarezinho / PR"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=109"
+  },
+  {
+    "id": "cbkc-igp-104",
+    "league": "CBKC",
+    "date": "2025-11-21",
+    "title": {
+      "es": "Campeonato Sudeste de Adestramento IGP",
+      "en": "Campeonato Sudeste de Adestramento IGP",
+      "pt": "Campeonato Sudeste de Adestramento IGP"
+    },
+    "location": {
+      "es": "Estádio José Flavio de Carvalho - Itaúna / MG",
+      "en": "Estádio José Flavio de Carvalho - Itaúna / MG",
+      "pt": "Estádio José Flavio de Carvalho - Itaúna / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=104"
+  },
+  {
+    "id": "cbkc-igp-115",
+    "league": "CBKC",
+    "date": "2025-11-08",
+    "title": {
+      "es": "Prova de Trabalho Uberlândia BH,IGP 1, IGP 2, IGP 3, TI.",
+      "en": "Prova de Trabalho Uberlândia BH,IGP 1, IGP 2, IGP 3, TI.",
+      "pt": "Prova de Trabalho Uberlândia BH,IGP 1, IGP 2, IGP 3, TI."
+    },
+    "location": {
+      "es": "Rua Manoel Da Mata Gonçalves n° 230 - Uberlândia / MG",
+      "en": "Rua Manoel Da Mata Gonçalves n° 230 - Uberlândia / MG",
+      "pt": "Rua Manoel Da Mata Gonçalves n° 230 - Uberlândia / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=115"
+  },
+  {
+    "id": "cbkc-igp-122",
+    "league": "CBKC",
+    "date": "2025-11-01",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP - PT0059/25 CBKC: BRC/T-23854/25",
+      "en": "Prova de Trabalho - BH e IGP - PT0059/25 CBKC: BRC/T-23854/25",
+      "pt": "Prova de Trabalho - BH e IGP - PT0059/25 CBKC: BRC/T-23854/25"
+    },
+    "location": {
+      "es": "Rua Ladi Santarém, 318 - Caxias do Sul / RS",
+      "en": "Rua Ladi Santarém, 318 - Caxias do Sul / RS",
+      "pt": "Rua Ladi Santarém, 318 - Caxias do Sul / RS"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=122"
+  },
+  {
+    "id": "cbkc-igp-128",
+    "league": "CBKC",
+    "date": "2025-10-25",
+    "title": {
+      "es": "Prova de Trabalho - PT0065/25 CBKC : BRC/T-23875/25 - NPV",
+      "en": "Prova de Trabalho - PT0065/25 CBKC : BRC/T-23875/25 - NPV",
+      "pt": "Prova de Trabalho - PT0065/25 CBKC : BRC/T-23875/25 - NPV"
+    },
+    "location": {
+      "es": "Avenida Pedro Américo, 850 - Santo André / SP",
+      "en": "Avenida Pedro Américo, 850 - Santo André / SP",
+      "pt": "Avenida Pedro Américo, 850 - Santo André / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=128"
+  },
+  {
+    "id": "cbkc-igp-142",
+    "league": "CBKC",
+    "date": "2025-10-23",
+    "title": {
+      "es": "Prova de Trabalho-PT0070/25 CBKC: BRC/T-23953/25 ACCPAJF/NJCCPA",
+      "en": "Prova de Trabalho-PT0070/25 CBKC: BRC/T-23953/25 ACCPAJF/NJCCPA",
+      "pt": "Prova de Trabalho-PT0070/25 CBKC: BRC/T-23953/25 ACCPAJF/NJCCPA"
+    },
+    "location": {
+      "es": "Rua Fazenda Vista Alegre, Condomínio Enseada - Juiz de Fora / MG",
+      "en": "Rua Fazenda Vista Alegre, Condomínio Enseada - Juiz de Fora / MG",
+      "pt": "Rua Fazenda Vista Alegre, Condomínio Enseada - Juiz de Fora / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=142"
+  },
+  {
+    "id": "cbkc-igp-118",
+    "league": "CBKC",
+    "date": "2025-10-11",
+    "title": {
+      "es": "Prova de IGP Eldorado do Sul",
+      "en": "Prova de IGP Eldorado do Sul",
+      "pt": "Prova de IGP Eldorado do Sul"
+    },
+    "location": {
+      "es": "Estr. João Ricardo Juliano, 972 - Eldorado do Sul / RS",
+      "en": "Estr. João Ricardo Juliano, 972 - Eldorado do Sul / RS",
+      "pt": "Estr. João Ricardo Juliano, 972 - Eldorado do Sul / RS"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=118"
+  },
+  {
+    "id": "cbkc-igp-130",
+    "league": "CBKC",
+    "date": "2025-10-05",
+    "title": {
+      "es": "BH (todas as Raças) e ZTP (Rottweiler)",
+      "en": "BH (todas as Raças) e ZTP (Rottweiler)",
+      "pt": "BH (todas as Raças) e ZTP (Rottweiler)"
+    },
+    "location": {
+      "es": "Al. dos Uirapurus 1460 - Indaiatuba / SP",
+      "en": "Al. dos Uirapurus 1460 - Indaiatuba / SP",
+      "pt": "Al. dos Uirapurus 1460 - Indaiatuba / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=130"
+  },
+  {
+    "id": "cbkc-igp-131",
+    "league": "CBKC",
+    "date": "2025-10-04",
+    "title": {
+      "es": "Prova de Trabalho - PT0062/25 CBKC : BRC/T-23940/25 - SVCPA",
+      "en": "Prova de Trabalho - PT0062/25 CBKC : BRC/T-23940/25 - SVCPA",
+      "pt": "Prova de Trabalho - PT0062/25 CBKC : BRC/T-23940/25 - SVCPA"
+    },
+    "location": {
+      "es": "Rua Santarem, 724 - São José dos Campos / SP",
+      "en": "Rua Santarem, 724 - São José dos Campos / SP",
+      "pt": "Rua Santarem, 724 - São José dos Campos / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=131"
+  },
+  {
+    "id": "cbkc-igp-110",
+    "league": "CBKC",
+    "date": "2025-09-26",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP PT0052/25 CBKC: BRC/T-23810/25",
+      "en": "Prova de Trabalho - BH e IGP PT0052/25 CBKC: BRC/T-23810/25",
+      "pt": "Prova de Trabalho - BH e IGP PT0052/25 CBKC: BRC/T-23810/25"
+    },
+    "location": {
+      "es": "R. Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "en": "R. Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "pt": "R. Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=110"
+  },
+  {
+    "id": "cbkc-igp-112",
+    "league": "CBKC",
+    "date": "2025-09-20",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP PT0053/25 CBKC: BRC/T-23826/25",
+      "en": "Prova de Trabalho - BH e IGP PT0053/25 CBKC: BRC/T-23826/25",
+      "pt": "Prova de Trabalho - BH e IGP PT0053/25 CBKC: BRC/T-23826/25"
+    },
+    "location": {
+      "es": "Rua Francisco Alves Cordeiro Filho, 1533 - Piraquara / PR",
+      "en": "Rua Francisco Alves Cordeiro Filho, 1533 - Piraquara / PR",
+      "pt": "Rua Francisco Alves Cordeiro Filho, 1533 - Piraquara / PR"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=112"
+  },
+  {
+    "id": "cbkc-igp-96",
+    "league": "CBKC",
+    "date": "2025-08-03",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP PT0043/25 CBKC: BRC/T-23756/25",
+      "en": "Prova de Trabalho - BH e IGP PT0043/25 CBKC: BRC/T-23756/25",
+      "pt": "Prova de Trabalho - BH e IGP PT0043/25 CBKC: BRC/T-23756/25"
+    },
+    "location": {
+      "es": "Rua Santarem, 724 - São José dos Campos / SP",
+      "en": "Rua Santarem, 724 - São José dos Campos / SP",
+      "pt": "Rua Santarem, 724 - São José dos Campos / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=96"
+  },
+  {
+    "id": "cbkc-igp-59",
+    "league": "CBKC",
+    "date": "2025-08-02",
+    "title": {
+      "es": "Kennel Club da Paraiba",
+      "en": "Kennel Club da Paraiba",
+      "pt": "Kennel Club da Paraiba"
+    },
+    "location": {
+      "es": "BR 101/ 230 Km 29, n 525 - João Pessoa / PB",
+      "en": "BR 101/ 230 Km 29, n 525 - João Pessoa / PB",
+      "pt": "BR 101/ 230 Km 29, n 525 - João Pessoa / PB"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=59"
+  },
+  {
+    "id": "cbkc-igp-73",
+    "league": "CBKC",
+    "date": "2025-07-26",
+    "title": {
+      "es": "Prova de Trabalho",
+      "en": "Prova de Trabalho",
+      "pt": "Prova de Trabalho"
+    },
+    "location": {
+      "es": "Estr. João Ricardo Juliano, 972 - Eldorado do Sul / RS",
+      "en": "Estr. João Ricardo Juliano, 972 - Eldorado do Sul / RS",
+      "pt": "Estr. João Ricardo Juliano, 972 - Eldorado do Sul / RS"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=73"
+  },
+  {
+    "id": "cbkc-igp-78",
+    "league": "CBKC",
+    "date": "2025-07-19",
+    "title": {
+      "es": "Brasil Kennel Club",
+      "en": "Brasil Kennel Club",
+      "pt": "Brasil Kennel Club"
+    },
+    "location": {
+      "es": "AMA – Ilha do Fundão - Rio de Janeiro / RJ",
+      "en": "AMA – Ilha do Fundão - Rio de Janeiro / RJ",
+      "pt": "AMA – Ilha do Fundão - Rio de Janeiro / RJ"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=78"
+  },
+  {
+    "id": "cbkc-igp-72",
+    "league": "CBKC",
+    "date": "2025-07-10",
+    "title": {
+      "es": "COAPA 2025/Campeonato Brasileiro Adestramento CBPA/Seletiva WUSV",
+      "en": "COAPA 2025/Campeonato Brasileiro Adestramento CBPA/Seletiva WUSV",
+      "pt": "COAPA 2025/Campeonato Brasileiro Adestramento CBPA/Seletiva WUSV"
+    },
+    "location": {
+      "es": "Colégio São José - Rua Artur Paioli - Campinas / SP",
+      "en": "Colégio São José - Rua Artur Paioli - Campinas / SP",
+      "pt": "Colégio São José - Rua Artur Paioli - Campinas / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=72"
+  },
+  {
+    "id": "cbkc-igp-49",
+    "league": "CBKC",
+    "date": "2025-06-19",
+    "title": {
+      "es": "Olimpíadas CBKC - IGP",
+      "en": "Olimpíadas CBKC - IGP",
+      "pt": "Olimpíadas CBKC - IGP"
+    },
+    "location": {
+      "es": "R. José Bonome, 750 - Parque Rural Santa Genebra - Paulínia / SP",
+      "en": "R. José Bonome, 750 - Parque Rural Santa Genebra - Paulínia / SP",
+      "pt": "R. José Bonome, 750 - Parque Rural Santa Genebra - Paulínia / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=49",
+    "judges": [
+      "• Manfred Strecher",
+      "• Gilson Alves",
+      "• Fernando Bigeschi",
+      "• Heitor Vieira"
+    ]
+  },
+  {
+    "id": "cbkc-igp-63",
+    "league": "CBKC",
+    "date": "2025-06-14",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP PT0027/25 CBKC : BRC/T-23599/25",
+      "en": "Prova de Trabalho - BH e IGP PT0027/25 CBKC : BRC/T-23599/25",
+      "pt": "Prova de Trabalho - BH e IGP PT0027/25 CBKC : BRC/T-23599/25"
+    },
+    "location": {
+      "es": "Rua Francisco Alves Cordeiro Filho, 1533 - Piraquara / PR",
+      "en": "Rua Francisco Alves Cordeiro Filho, 1533 - Piraquara / PR",
+      "pt": "Rua Francisco Alves Cordeiro Filho, 1533 - Piraquara / PR"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=63"
+  },
+  {
+    "id": "cbkc-igp-65",
+    "league": "CBKC",
+    "date": "2025-06-07",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP PT0031/25 CBKC : BRC/T-23600/25",
+      "en": "Prova de Trabalho - BH e IGP PT0031/25 CBKC : BRC/T-23600/25",
+      "pt": "Prova de Trabalho - BH e IGP PT0031/25 CBKC : BRC/T-23600/25"
+    },
+    "location": {
+      "es": "Rua Santarem, 724 - São José dos Campos / SP",
+      "en": "Rua Santarem, 724 - São José dos Campos / SP",
+      "pt": "Rua Santarem, 724 - São José dos Campos / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=65"
+  },
+  {
+    "id": "cbkc-igp-76",
+    "league": "CBKC",
+    "date": "2025-06-01",
+    "title": {
+      "es": "Prova de trabalho aberta a todas as raças KCFLU/RJ",
+      "en": "Prova de trabalho aberta a todas as raças KCFLU/RJ",
+      "pt": "Prova de trabalho aberta a todas as raças KCFLU/RJ"
+    },
+    "location": {
+      "es": "Estrada Júpiter, 480 - Teresópolis / RJ",
+      "en": "Estrada Júpiter, 480 - Teresópolis / RJ",
+      "pt": "Estrada Júpiter, 480 - Teresópolis / RJ"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=76"
+  },
+  {
+    "id": "cbkc-igp-69",
+    "league": "CBKC",
+    "date": "2025-05-31",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP PT0033/25 CBKC : BRC/T-23634/25",
+      "en": "Prova de Trabalho - BH e IGP PT0033/25 CBKC : BRC/T-23634/25",
+      "pt": "Prova de Trabalho - BH e IGP PT0033/25 CBKC : BRC/T-23634/25"
+    },
+    "location": {
+      "es": "R. Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "en": "R. Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "pt": "R. Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=69"
+  },
+  {
+    "id": "cbkc-igp-57",
+    "league": "CBKC",
+    "date": "2025-05-24",
+    "title": {
+      "es": "Prova de Trabalho Aberta a Todas as Raças",
+      "en": "Prova de Trabalho Aberta a Todas as Raças",
+      "pt": "Prova de Trabalho Aberta a Todas as Raças"
+    },
+    "location": {
+      "es": "Chacara Sao Pedro - Aparecida de Goiânia / GO - Goiânia / GO",
+      "en": "Chacara Sao Pedro - Aparecida de Goiânia / GO - Goiânia / GO",
+      "pt": "Chacara Sao Pedro - Aparecida de Goiânia / GO - Goiânia / GO"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=57"
+  },
+  {
+    "id": "cbkc-igp-64",
+    "league": "CBKC",
+    "date": "2025-05-18",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP PT0028/25 CBKC : BRC/T-23580/25",
+      "en": "Prova de Trabalho - BH e IGP PT0028/25 CBKC : BRC/T-23580/25",
+      "pt": "Prova de Trabalho - BH e IGP PT0028/25 CBKC : BRC/T-23580/25"
+    },
+    "location": {
+      "es": "Rodovia Washington Luiz KM 260 - Araraquara / SP",
+      "en": "Rodovia Washington Luiz KM 260 - Araraquara / SP",
+      "pt": "Rodovia Washington Luiz KM 260 - Araraquara / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=64"
+  },
+  {
+    "id": "cbkc-igp-42",
+    "league": "CBKC",
+    "date": "2025-04-26",
+    "title": {
+      "es": "Prova de titulação em BH e IGP",
+      "en": "Prova de titulação em BH e IGP",
+      "pt": "Prova de titulação em BH e IGP"
+    },
+    "location": {
+      "es": "Rua Gerson Luiz lopes 469 Jd val flor - Embú Guaçu / SP",
+      "en": "Rua Gerson Luiz lopes 469 Jd val flor - Embú Guaçu / SP",
+      "pt": "Rua Gerson Luiz lopes 469 Jd val flor - Embú Guaçu / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=42"
+  },
+  {
+    "id": "cbkc-igp-31",
+    "league": "CBKC",
+    "date": "2025-04-26",
+    "title": {
+      "es": "PROVA CAc (BH)",
+      "en": "PROVA CAc (BH)",
+      "pt": "PROVA CAc (BH)"
+    },
+    "location": {
+      "es": "Estrada da Remonta, 700 - Galpão A - Bairro Jóquei Clube - Juiz de Fora / MG",
+      "en": "Estrada da Remonta, 700 - Galpão A - Bairro Jóquei Clube - Juiz de Fora / MG",
+      "pt": "Estrada da Remonta, 700 - Galpão A - Bairro Jóquei Clube - Juiz de Fora / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=31"
+  },
+  {
+    "id": "cbkc-igp-47",
+    "league": "CBKC",
+    "date": "2025-04-20",
+    "title": {
+      "es": "Prova de Trabalho (BH/IGP) do KCFlu",
+      "en": "Prova de Trabalho (BH/IGP) do KCFlu",
+      "pt": "Prova de Trabalho (BH/IGP) do KCFlu"
+    },
+    "location": {
+      "es": "IPO Valley Dog Center - Estrada Júpiter, 480 - Montanhas - Teresópolis / RJ",
+      "en": "IPO Valley Dog Center - Estrada Júpiter, 480 - Montanhas - Teresópolis / RJ",
+      "pt": "IPO Valley Dog Center - Estrada Júpiter, 480 - Montanhas - Teresópolis / RJ"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=47"
+  },
+  {
+    "id": "cbkc-igp-8",
+    "league": "CBKC",
+    "date": "2025-04-19",
+    "title": {
+      "es": "Prova de Trabalho IGP - KC Guaíba - 19/04/2025",
+      "en": "Prova de Trabalho IGP - KC Guaíba - 19/04/2025",
+      "pt": "Prova de Trabalho IGP - KC Guaíba - 19/04/2025"
+    },
+    "location": {
+      "es": "Estr. João Ricardo Juliano, 972 - Eldorado do Sul / RS",
+      "en": "Estr. João Ricardo Juliano, 972 - Eldorado do Sul / RS",
+      "pt": "Estr. João Ricardo Juliano, 972 - Eldorado do Sul / RS"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=8"
+  },
+  {
+    "id": "cbkc-igp-36",
+    "league": "CBKC",
+    "date": "2025-04-19",
+    "title": {
+      "es": "Prova de Trabalho",
+      "en": "Prova de Trabalho",
+      "pt": "Prova de Trabalho"
+    },
+    "location": {
+      "es": "Chacara Sao Pedro - Aparecida de Goiânia / GO",
+      "en": "Chacara Sao Pedro - Aparecida de Goiânia / GO",
+      "pt": "Chacara Sao Pedro - Aparecida de Goiânia / GO"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=36"
+  },
+  {
+    "id": "cbkc-igp-19",
+    "league": "CBKC",
+    "date": "2025-03-29",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP - PT0017/25 CBKC: BRC/T-23449/25",
+      "en": "Prova de Trabalho - BH e IGP - PT0017/25 CBKC: BRC/T-23449/25",
+      "pt": "Prova de Trabalho - BH e IGP - PT0017/25 CBKC: BRC/T-23449/25"
+    },
+    "location": {
+      "es": "Local: CT Leonel Queiroz - Rua Izidio Arruda, 35 - Lagoa Santa / MG",
+      "en": "Local: CT Leonel Queiroz - Rua Izidio Arruda, 35 - Lagoa Santa / MG",
+      "pt": "Local: CT Leonel Queiroz - Rua Izidio Arruda, 35 - Lagoa Santa / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=19"
+  },
+  {
+    "id": "cbkc-igp-18",
+    "league": "CBKC",
+    "date": "2025-03-22",
+    "title": {
+      "es": "Prova de Trabalho - BH - IGP1 - IGP2 - IGP3",
+      "en": "Prova de Trabalho - BH - IGP1 - IGP2 - IGP3",
+      "pt": "Prova de Trabalho - BH - IGP1 - IGP2 - IGP3"
+    },
+    "location": {
+      "es": "Av. Francisca Lerário, 4730, Parque Agrinco - Guararema / SP",
+      "en": "Av. Francisca Lerário, 4730, Parque Agrinco - Guararema / SP",
+      "pt": "Av. Francisca Lerário, 4730, Parque Agrinco - Guararema / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=18"
+  },
+  {
+    "id": "cbkc-igp-16",
+    "league": "CBKC",
+    "date": "2025-03-15",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP - PT0011/25 CBKC : BRC/T-23413/25",
+      "en": "Prova de Trabalho - BH e IGP - PT0011/25 CBKC : BRC/T-23413/25",
+      "pt": "Prova de Trabalho - BH e IGP - PT0011/25 CBKC : BRC/T-23413/25"
+    },
+    "location": {
+      "es": "Rua Santarem, 724 - São José dos Campos / SP",
+      "en": "Rua Santarem, 724 - São José dos Campos / SP",
+      "pt": "Rua Santarem, 724 - São José dos Campos / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=16"
+  },
+  {
+    "id": "cbkc-igp-14",
+    "league": "CBKC",
+    "date": "2025-03-15",
+    "title": {
+      "es": "Prova de Trabalho Uberlândia BH,IGP 1, IGP 2, IGP 3",
+      "en": "Prova de Trabalho Uberlândia BH,IGP 1, IGP 2, IGP 3",
+      "pt": "Prova de Trabalho Uberlândia BH,IGP 1, IGP 2, IGP 3"
+    },
+    "location": {
+      "es": "Rua Manoel Da Mata Gonçalves n° 230 - Uberlândia / MG",
+      "en": "Rua Manoel Da Mata Gonçalves n° 230 - Uberlândia / MG",
+      "pt": "Rua Manoel Da Mata Gonçalves n° 230 - Uberlândia / MG"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=14"
+  },
+  {
+    "id": "cbkc-igp-13",
+    "league": "CBKC",
+    "date": "2025-03-08",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP - PT0012/25 - CBKC: BRC/T-23415/25",
+      "en": "Prova de Trabalho - BH e IGP - PT0012/25 - CBKC: BRC/T-23415/25",
+      "pt": "Prova de Trabalho - BH e IGP - PT0012/25 - CBKC: BRC/T-23415/25"
+    },
+    "location": {
+      "es": "Avenida Pedro Américo, 850 - Santo André / SP",
+      "en": "Avenida Pedro Américo, 850 - Santo André / SP",
+      "pt": "Avenida Pedro Américo, 850 - Santo André / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=13"
+  },
+  {
+    "id": "cbkc-igp-7",
+    "league": "CBKC",
+    "date": "2025-02-22",
+    "title": {
+      "es": "Prova de Trabalho - BH e IGP - PT0010/25 CBKC: BRC/T-23414/25",
+      "en": "Prova de Trabalho - BH e IGP - PT0010/25 CBKC: BRC/T-23414/25",
+      "pt": "Prova de Trabalho - BH e IGP - PT0010/25 CBKC: BRC/T-23414/25"
+    },
+    "location": {
+      "es": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "en": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP",
+      "pt": "Rua Maria Aparecida de Freitas, 41 - Araçoiaba da Serra / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=7"
+  },
+  {
+    "id": "cbkc-igp-99",
+    "league": "CBKC",
+    "date": "2024-07-26",
+    "title": {
+      "es": "Prova de Trabalho SBCPA - BH, IGP 1, IGP 2, IGP 3, FH - Taubaté",
+      "en": "Prova de Trabalho SBCPA - BH, IGP 1, IGP 2, IGP 3, FH - Taubaté",
+      "pt": "Prova de Trabalho SBCPA - BH, IGP 1, IGP 2, IGP 3, FH - Taubaté"
+    },
+    "location": {
+      "es": "Campo Dito Costa, Bairro Pinheiro - Taubaté / SP",
+      "en": "Campo Dito Costa, Bairro Pinheiro - Taubaté / SP",
+      "pt": "Campo Dito Costa, Bairro Pinheiro - Taubaté / SP"
+    },
+    "source": "CBKC",
+    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=99",
+    "judges": [
+      "Diego da Silva Marcelino - Marcio de Luna Cerqueira"
+    ]
   },
   {
     "id": "wusv-wm-ip-2027",
@@ -942,28 +2397,6 @@
     "link": "https://coapa.org/",
     "judges": [
       "Christoph Ludwig (Alemania)"
-    ]
-  },
-  {
-    "id": "cbkc-igp-2026",
-    "league": "CBKC",
-    "country": "BR",
-    "type": "international",
-    "color": "#FFE5B4",
-    "startDate": "2026-06-26",
-    "endDate": "2026-06-28",
-    "location": {
-      "es": "Brasil",
-      "en": "Brazil"
-    },
-    "title": {
-      "es": "14° Campeonato Brasileiro de Adestramento IGP 2026 (CBKC)",
-      "en": "14th Brazilian IGP Training Championship 2026 (CBKC)"
-    },
-    "source": "CBKC",
-    "link": "https://cnacbkc.com.br/app/views/detalhe-competicao.php?id=215",
-    "judges": [
-      "Sue Chandraratne (Alemanha) João Batista Gilson Ferreira Alves Fernando Bigeschi"
     ]
   },
   {

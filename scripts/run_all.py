@@ -3,6 +3,7 @@ from scripts.results.caniva import main as run_caniva_results
 from scripts.results.poa import main as run_poa_results
 from scripts.results.rsv2000 import main as run_rsv2000_results
 from scripts.results.cbkc import main as run_cbkc_results
+from scripts.results.missing import report_missing_results
 import json
 import re
 import sys
@@ -117,6 +118,7 @@ def main() -> None:
         except Exception as exc:
             print(f"[ERR {name}] {exc}")
     check_oveman()
+    report_missing_results(events)
 
     if ev_changed:
         events.sort(key=lambda r: r.get("startDate", ""))
