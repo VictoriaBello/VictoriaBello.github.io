@@ -147,18 +147,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const upcoming = baseFiltered
       .filter(ev => new Date(ev.endDate + 'T23:59:59') >= today)
-      .sort((a, b) => a.startDate.localeCompare(b.startDate));
+      .sort((a, b) => (a.date || a.startDate || "").localeCompare(b.date || b.startDate || ""));
 
     const past = baseFiltered
       .filter(ev => new Date(ev.endDate + 'T23:59:59') < today)
-      .sort((a, b) => b.startDate.localeCompare(a.startDate));
+      .sort((a, b) => (b.date || b.startDate || "").localeCompare(a.date || a.startDate || ""));
 
     listContainer.innerHTML = '';
     let mainList = upcoming;
     if (selectedPeriod === '2026' || selectedPeriod === '2027') {
       mainList = baseFiltered
         .filter(ev => ev.startDate.startsWith(selectedPeriod) || ev.endDate.startsWith(selectedPeriod))
-        .sort((a, b) => a.startDate.localeCompare(b.startDate));
+        .sort((a, b) => (a.date || a.startDate || "").localeCompare(b.date || b.startDate || ""));
     } else if (selectedPeriod === 'all') {
       mainList = [...upcoming, ...past];
     }

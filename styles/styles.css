@@ -1052,3 +1052,13 @@ header.home-header nav a {
 .sponsor-card-cta:hover {
   text-decoration: underline;
 }
+
+.sponsor-card-img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  flex-shrink: 0;
+}

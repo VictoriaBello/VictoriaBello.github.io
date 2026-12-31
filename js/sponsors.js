@@ -24,6 +24,7 @@
         const cta = (s.cta && (s.cta[lang] || s.cta.es)) || "→";
         return `
           <div class="sponsor-card" data-sponsor-id="${s.id}">
+            ${s.image ? `<img src="${s.image}" alt="${s.name}" class="sponsor-card-img">` : ""}
             <div class="sponsor-card-body">
               <strong class="sponsor-card-name">${s.name}</strong>
               <p class="sponsor-card-tagline">${tagline}</p>
