@@ -1164,3 +1164,45 @@ header.home-header nav a {
   background: #f3ede2;
   border-color: #c08a2e;
 }
+
+/* ===== Mobile Nav Toggle (#277) ===== */
+.nav-toggle {
+  display: none;
+  background: #6c9a7d;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 6px;
+  padding: 0.35rem 0.65rem;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0.5rem auto 0;
+  }
+
+  header nav,
+  header.home-header nav {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  header nav.is-open,
+  header.home-header nav.is-open {
+    display: flex;
+  }
+
+  header nav a,
+  header.home-header nav a {
+    padding: 0.55rem 0.75rem;
+    text-align: left;
+  }
+}
