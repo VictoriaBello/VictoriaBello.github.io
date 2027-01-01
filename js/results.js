@@ -21,6 +21,46 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentPage = 1;
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
 
+
+  function readResultParams() {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('scope')) activeScope = params.get('scope');
+    if (params.get('q')) activeQuery = params.get('q');
+    if (params.get('league')) activeLeague = params.get('league');
+    if (params.get('category')) activeCategory = params.get('category');
+    if (params.get('sort')) activeSort = params.get('sort');
+    const p = parseInt(params.get('page'), 10);
+    if (!Number.isNaN(p) && p >= 1) currentPage = p;
+
+    if (searchInput) searchInput.value = activeQuery;
+    if (leagueSelect) readResultParams();
+      leagueSelect.value = activeLeague;
+    if (categorySelect) categorySelect.value = activeCategory;
+    if (sortSelect) sortSelect.value = activeSort;
+    if (filterBtns && filterBtns.length) {
+      filterBtns.forEach(btn => btn.classList.toggle('active', btn.dataset.scope === activeScope));
+    }
+  }
+
+  function syncResultParams() {
+    const params = new URLSearchParams(window.location.search);
+    if (activeScope && activeScope !== 'all') params.set('scope', activeScope);
+    else params.delete('scope');
+    if (activeQuery) params.set('q', activeQuery);
+    else params.delete('q');
+    if (activeLeague) params.set('league', activeLeague);
+    else params.delete('league');
+    if (activeCategory) params.set('category', activeCategory);
+    else params.delete('category');
+    if (activeSort && activeSort !== 'date-desc') params.set('sort', activeSort);
+    else params.delete('sort');
+    if (currentPage > 1) params.set('page', String(currentPage));
+    else params.delete('page');
+    const qs = params.toString();
+    const newUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, '', newUrl);
+  }
+
   const fallbackLabels = {
     es: {
       all: 'Todos',
@@ -134,6 +174,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (leagueSelect) {
       leagueSelect.innerHTML = `<option value="">${t.allLeagues}</option>` +
         leagues.map(l => `<option value="${l}">${l}</option>`).join('');
+      readResultParams();
       leagueSelect.value = activeLeague;
     }
 
@@ -230,6 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     const totalPages = Math.ceil(filtered.length / PAGE_SIZE);
+    syncResultParams();
     if (currentPage > totalPages) currentPage = totalPages;
     if (currentPage < 1) currentPage = 1;
     const startIdx = (currentPage - 1) * PAGE_SIZE;
