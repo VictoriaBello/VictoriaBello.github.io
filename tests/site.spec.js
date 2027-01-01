@@ -259,3 +259,26 @@ test('integridad mobile y de recursos: sin overflow, imágenes y enlaces', async
     expect(badLinks, `Enlaces inválidos en ${route}`).toEqual([]);
   }
 });
+
+test('menú hamburguesa mobile: ausente en home y toggleable en vistas secundarias', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+
+  await page.goto('/');
+  await expect(page.locator('header .nav-toggle')).toHaveCount(0);
+  await expect(page.locator('header nav')).toBeVisible();
+
+  await page.goto('/about.html');
+  const toggle = page.locator('header:not(.home-header) .nav-toggle');
+  const nav = page.locator('header:not(.home-header) nav');
+  await expect(toggle).toBeVisible();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  await expect(nav).toBeHidden();
+
+  await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+  await expect(nav).toBeVisible();
+
+  await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  await expect(nav).toBeHidden();
+});
