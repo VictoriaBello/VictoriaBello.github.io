@@ -1081,3 +1081,67 @@ header.home-header nav a {
 .results-score-warn { display: inline-block; margin-left: 4px; padding: 1px 6px; border-radius: 4px; font-size: 0.75em; background: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
 .results-source-warn-link { font-size: 0.75em; margin-left: 4px; }
 .home-podium-table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; font-size: 0.9rem; }
+
+/* ===== Formulario de Sugerencias ===== */
+.suggestions-card {
+  background-color: #fffdf9;
+  border: 1px solid #e0d6c8;
+  border-left: 6px solid #c08a2e;
+  border-radius: 10px;
+  padding: 2rem;
+  max-width: 640px;
+  margin: 1.5rem auto 2.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+.suggestions-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  margin-top: 1.5rem;
+}
+.suggestions-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-weight: 600;
+  color: #2f3a34;
+  font-size: 0.95rem;
+}
+.suggestions-form input,
+.suggestions-form select,
+.suggestions-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: #1f2937;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0.75rem 0.9rem;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.suggestions-form input:focus,
+.suggestions-form select:focus,
+.suggestions-form textarea:focus {
+  outline: none;
+  border-color: #6c9a7d;
+  box-shadow: 0 0 0 3px rgba(108, 154, 125, 0.2);
+}
+.suggestions-form .btn-primary {
+  border: none;
+  cursor: pointer;
+  align-self: flex-start;
+  font-size: 1rem;
+  padding: 0.75rem 1.6rem;
+}
+@media (max-width: 600px) {
+  .suggestions-card {
+    padding: 1.25rem;
+    margin: 1rem 0 2rem;
+  }
+  .suggestions-form .btn-primary {
+    width: 100%;
+    text-align: center;
+  }
+}
