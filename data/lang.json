@@ -32,11 +32,11 @@
       "location": "Lugar",
       "international": "Internacional",
       "national": "Nacional",
-      "all": "Todos",
+      "all": "Todos (incluye pasados)",
       "filterLeague": "Liga",
       "filterType": "Tipo",
       "filterPeriod": "Cuándo",
-      "upcoming": "Próximos",
+      "upcoming": "Futuros",
       "pastTitle": "Eventos pasados",
       "emptyUpcoming": "No hay próximos eventos para este filtro.",
       "filterCountry": "País",
@@ -218,6 +218,10 @@
       "newsEmpty": "No hay noticias cargadas todavía.",
       "newsNoResults": "No hay noticias para este filtro.",
       "newsLoadMore": "Ver más"
+    },
+    "error404": {
+      "badge": "ERROR 404 · ¿TE ROBARON LA MANGA?",
+      "subtitle": "Puede que la URL haya cambiado, vencido o nunca haya existido."
     }
   },
   "en": {
@@ -253,7 +257,7 @@
       "location": "Location",
       "international": "International",
       "national": "National",
-      "all": "All",
+      "all": "All (incl. past)",
       "filterLeague": "League",
       "filterType": "Type",
       "filterPeriod": "When",
@@ -439,6 +443,10 @@
       "newsEmpty": "No news posted yet.",
       "newsNoResults": "No news for this filter.",
       "newsLoadMore": "Show more"
+    },
+    "error404": {
+      "badge": "ERROR 404 · DID SOMEONE STEAL THE SLEEVE?",
+      "subtitle": "The URL may have changed, expired, or never existed."
     }
   },
   "pt": {
@@ -474,11 +482,11 @@
       "location": "Local",
       "international": "Internacional",
       "national": "Nacional",
-      "all": "Todos",
+      "all": "Todos (incl. passados)",
       "filterLeague": "Liga",
       "filterType": "Tipo",
       "filterPeriod": "Quando",
-      "upcoming": "Próximos",
+      "upcoming": "Futuros",
       "pastTitle": "Eventos passados",
       "emptyUpcoming": "Não há próximos eventos para este filtro.",
       "filterCountry": "País",
@@ -660,6 +668,10 @@
       "newsEmpty": "Nenhuma notícia publicada ainda.",
       "newsNoResults": "Nenhuma notícia para este filtro.",
       "newsLoadMore": "Ver mais"
+    },
+    "error404": {
+      "badge": "ERROR 404 · ROUBARAM A MANGA?",
+      "subtitle": "A URL pode ter mudado, expirado ou nunca existido."
     }
   }
 }

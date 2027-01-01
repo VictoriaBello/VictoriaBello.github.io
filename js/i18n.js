@@ -26,7 +26,7 @@ window.formatDateRange = function(startStr, endStr, lang) {
 
 async function loadTranslations() {
   try {
-    const res = await fetch('data/lang.json');
+    const res = await fetch('/data/lang.json');
     translations = await res.json();
     applyLanguage(currentLang);
   } catch (err) {

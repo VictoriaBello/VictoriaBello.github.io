@@ -9,18 +9,33 @@
 <body>
   <header>
     <div class="header-top">
-      <a href="/index.html" class="logo-link">
-        <img class="logo-img" src="/images/logo.webp" alt="IGP News Logo">
-      </a>
-      <h1 class="logo-text">IGP News - Argentina</h1>
+      <a href="/index.html" class="logo-link"><img class="logo-img" src="/images/logo.webp" alt="IGP News Logo"></a>
+      <div class="logo-text">IGP News - Argentina</div>
+      <div class="language-switcher">
+        <a href="#" data-set-lang="es">ES</a> | <a href="#" data-set-lang="en">EN</a> | <a href="#" data-set-lang="pt">PT</a>
+      </div>
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
+    <nav>
+      <a href="/index.html" data-i18n="nav.home">Inicio</a>
+      <a href="/about.html" data-i18n="nav.about">¿Qué es IGP?</a>
+      <a href="/leagues.html" data-i18n="nav.leagues">Ligas</a>
+      <a href="/events.html" data-i18n="nav.events">Eventos</a>
+      <a href="/results.html" data-i18n="nav.results">Resultados</a>
+      <a href="/news.html" data-i18n="nav.news">Noticias</a>
+      <a href="/resources.html" data-i18n="nav.resources">Recursos</a>
+      <a href="/suggestions.html" data-i18n="nav.suggestions">Sugerencias</a>
+    </nav>
   </header>
 
   <main class="container" style="text-align:center; padding:3rem 1rem;">
     <img src="/images/404-manga.webp" alt="Aporte sin presa" style="max-width:360px; width:100%; height:auto; border-radius:12px; margin-bottom:1.5rem;">
-    <h2>404 - Aporte sin presa</h2>
-    <p>La página que buscás no existe o cambió de lugar.</p>
-    <p><a href="/index.html">Volver al inicio</a></p>
+    <h1 data-i18n="error404.badge">ERROR 404 · ¿TE ROBARON LA MANGA?</h1>
+    <p data-i18n="error404.subtitle">Puede que la URL haya cambiado, vencido o nunca haya existido.</p>
+    <p><a href="/index.html" data-i18n="nav.home">Inicio</a></p>
   </main>
+
+  <script src="/js/i18n.js"></script>
+  <script src="/js/nav.js"></script>
 </body>
 </html>
