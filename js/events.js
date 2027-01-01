@@ -10,7 +10,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const typeFilter = document.getElementById('filter-type');
   const countryWrapper = document.getElementById('filter-country-wrapper');
   const countryFilter = document.getElementById('filter-country');
+  const paginationContainer = document.getElementById('events-pagination');
   const limit = parseInt(listContainer.dataset.limit || '0', 10);
+  const PAGE_SIZE = 18;
+  let currentPage = 1;
 
   let events = [];
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
@@ -34,6 +37,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (typeFilter && params.get('type')) typeFilter.value = params.get('type');
     if (countryFilter && params.get('country')) countryFilter.value = params.get('country');
+    const rawPage = parseInt(params.get('page') || '1', 10);
+    currentPage = (!Number.isNaN(rawPage) && rawPage >= 1) ? rawPage : 1;
     hydratedFromUrl = true;
   }
   function syncEventParams() {
@@ -47,9 +52,11 @@ document.addEventListener('DOMContentLoaded', () => {
     else params.delete('type');
     if (countryFilter && countryFilter.value && countryFilter.value !== 'all') params.set('country', countryFilter.value);
     else params.delete('country');
+    if (limit === 0 && currentPage > 1) params.set('page', String(currentPage));
+    else params.delete('page');
     const qs = params.toString();
     const newUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
-    window.history.replaceState(null, '', newUrl);
+    try { window.history.replaceState(null, '', newUrl); } catch {}
   }
 
   async function loadEvents() {
@@ -211,7 +218,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function renderEvents() {
-    syncEventParams();
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const today = getTodayStart();
     const selectedPeriod = periodFilter ? periodFilter.value : 'upcoming';
@@ -220,7 +226,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const isIntl = selectedType === 'international';
     if (countryWrapper) countryWrapper.style.display = isIntl ? '' : 'none';
     if (!isIntl && countryFilter) countryFilter.value = 'all';
-    const selectedCountry = (isIntl && countryFilter) ? countryFilter.value : 'all';
+    const selectedCountry = (isIntl && countryFilter && countryFilter.value) ? countryFilter.value : 'all';
 
     const baseFiltered = events
       .filter(ev => selectedLeague === 'all' || ev.league === selectedLeague)
@@ -235,9 +241,42 @@ document.addEventListener('DOMContentLoaded', () => {
       .filter(ev => new Date((ev.endDate || ev.date || ev.startDate) + 'T23:59:59') < today)
       .sort((a, b) => (b.date || b.startDate || "").localeCompare(a.date || a.startDate || ""));
 
+    const emptyTexts = {
+      es: {
+        msg: 'No encontramos eventos para esos filtros. Si buscás uno que no aparece,',
+        link: 'avisanos desde Sugerencias',
+        prev: 'Anterior',
+        next: 'Siguiente',
+        info: (p, t, c) => `Página ${p} de ${t} (${c} eventos)`
+      },
+      en: {
+        msg: "No events match these filters. If you're looking for one that isn't listed,",
+        link: 'let us know via Suggestions',
+        prev: 'Previous',
+        next: 'Next',
+        info: (p, t, c) => `Page ${p} of ${t} (${c} events)`
+      },
+      pt: {
+        msg: 'Não encontramos eventos para esses filtros. Se você procura um que não aparece,',
+        link: 'avise-nos em Sugestões',
+        prev: 'Anterior',
+        next: 'Próxima',
+        info: (p, t, c) => `Página ${p} de ${t} (${c} eventos)`
+      }
+    };
+    const t = emptyTexts[lang] || emptyTexts.es;
+
     listContainer.innerHTML = '';
     let mainList = upcoming;
-    if (selectedPeriod === '2026' || selectedPeriod === '2027') {
+    if (selectedPeriod === 'next30') {
+      const end30 = new Date(today);
+      end30.setDate(end30.getDate() + 30);
+      end30.setHours(23, 59, 59, 999);
+      mainList = upcoming.filter(ev => {
+        const start = new Date((ev.startDate || ev.date) + 'T00:00:00');
+        return start <= end30;
+      });
+    } else if (selectedPeriod === '2026' || selectedPeriod === '2027') {
       mainList = baseFiltered
         .filter(ev => String(ev.startDate || ev.date || '').startsWith(selectedPeriod) || String(ev.endDate || ev.date || ev.startDate || '').startsWith(selectedPeriod))
         .sort((a, b) => (a.date || a.startDate || "").localeCompare(b.date || b.startDate || ""));
@@ -245,11 +284,58 @@ document.addEventListener('DOMContentLoaded', () => {
       mainList = [...upcoming, ...past];
     }
 
-    const toRender = limit > 0 ? mainList.slice(0, limit) : mainList;
+    const totalItems = mainList.length;
+    const totalPages = limit > 0 ? 1 : Math.max(1, Math.ceil(totalItems / PAGE_SIZE));
+    if (currentPage > totalPages) currentPage = totalPages;
+    if (currentPage < 1) currentPage = 1;
+    syncEventParams();
+
+    const toRender = limit > 0
+      ? mainList.slice(0, limit)
+      : mainList.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+
     if (toRender.length === 0) {
-      listContainer.innerHTML = `<p>${lang === 'en' ? 'No upcoming events for this filter.' : (lang === 'pt' ? 'Não há próximos eventos para este filtro.' : 'No hay próximos eventos para este filtro.')}</p>`;
+      listContainer.innerHTML = `<p class="events-empty">${t.msg} <a href="suggestions.html">${t.link}</a>.</p>`;
     } else {
       toRender.forEach(ev => listContainer.appendChild(buildCard(ev, lang, true)));
+    }
+
+    if (paginationContainer) {
+      if (limit > 0 || totalItems <= PAGE_SIZE) {
+        paginationContainer.style.display = 'none';
+        paginationContainer.innerHTML = '';
+      } else {
+        paginationContainer.style.display = 'flex';
+        paginationContainer.innerHTML = '';
+        const prevBtn = document.createElement('button');
+        prevBtn.type = 'button';
+        prevBtn.textContent = t.prev;
+        prevBtn.disabled = currentPage <= 1;
+        prevBtn.addEventListener('click', () => {
+          if (currentPage > 1) {
+            currentPage -= 1;
+            renderEvents();
+            listContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+        const info = document.createElement('span');
+        info.id = 'events-page-info';
+        info.textContent = t.info(currentPage, totalPages, totalItems);
+        const nextBtn = document.createElement('button');
+        nextBtn.type = 'button';
+        nextBtn.textContent = t.next;
+        nextBtn.disabled = currentPage >= totalPages;
+        nextBtn.addEventListener('click', () => {
+          if (currentPage < totalPages) {
+            currentPage += 1;
+            renderEvents();
+            listContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+        paginationContainer.appendChild(prevBtn);
+        paginationContainer.appendChild(info);
+        paginationContainer.appendChild(nextBtn);
+      }
     }
 
     if (pastWrapper && pastList && pastSummary) {
@@ -263,10 +349,11 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  if (periodFilter) periodFilter.addEventListener('change', renderEvents);
-  if (leagueFilter) leagueFilter.addEventListener('change', renderEvents);
-  if (typeFilter) typeFilter.addEventListener('change', renderEvents);
-  if (countryFilter) countryFilter.addEventListener('change', renderEvents);
+  const onFilterChange = () => { currentPage = 1; renderEvents(); };
+  if (periodFilter) periodFilter.addEventListener('change', onFilterChange);
+  if (leagueFilter) leagueFilter.addEventListener('change', onFilterChange);
+  if (typeFilter) typeFilter.addEventListener('change', onFilterChange);
+  if (countryFilter) countryFilter.addEventListener('change', onFilterChange);
 
   document.addEventListener('langChanged', (e) => {
     const prevLeague = leagueFilter ? leagueFilter.value : 'all';
