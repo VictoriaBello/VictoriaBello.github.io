@@ -16,15 +16,28 @@ document.addEventListener('DOMContentLoaded', () => {
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
 
 
+  let hydratedFromUrl = false;
   function readEventParams() {
     const params = new URLSearchParams(window.location.search);
     if (periodFilter && params.get('period')) periodFilter.value = params.get('period');
-    if (leagueFilter && params.get('league')) leagueFilter.value = params.get('league');
+    if (leagueFilter && params.get('league')) {
+      const raw = params.get('league').trim();
+      const match = [...leagueFilter.options].find(o => o.value.toLowerCase() === raw.toLowerCase());
+      const val = match ? match.value : raw;
+      if (!match) {
+        const opt = document.createElement('option');
+        opt.value = val;
+        opt.textContent = val;
+        leagueFilter.appendChild(opt);
+      }
+      leagueFilter.value = val;
+    }
     if (typeFilter && params.get('type')) typeFilter.value = params.get('type');
     if (countryFilter && params.get('country')) countryFilter.value = params.get('country');
+    hydratedFromUrl = true;
   }
-
   function syncEventParams() {
+    if (!hydratedFromUrl) return;
     const params = new URLSearchParams(window.location.search);
     if (periodFilter && periodFilter.value && periodFilter.value !== 'all') params.set('period', periodFilter.value);
     else params.delete('period');
@@ -46,7 +59,10 @@ document.addEventListener('DOMContentLoaded', () => {
       if (leagueFilter) populateLeagueFilter();
       if (countryFilter) populateCountryFilter();
       readEventParams();
+      if (countryFilter && countryFilter.value !== 'all') populateCountryFilter();
       renderEvents();
+      queueMicrotask(readEventParams);
+      setTimeout(readEventParams, 0);
     } catch (err) {
       console.error('Error cargando events.json:', err);
     }
@@ -253,9 +269,11 @@ document.addEventListener('DOMContentLoaded', () => {
   if (countryFilter) countryFilter.addEventListener('change', renderEvents);
 
   document.addEventListener('langChanged', (e) => {
+    const prevLeague = leagueFilter ? leagueFilter.value : 'all';
     activeLang = e.detail.lang;
     if (countryFilter) populateCountryFilter();
     renderEvents();
+    if (leagueFilter && prevLeague && prevLeague !== 'all') leagueFilter.value = prevLeague;
   });
 
   loadEvents();

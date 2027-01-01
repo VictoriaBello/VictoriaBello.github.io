@@ -218,6 +218,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const events = evRes && evRes.ok ? await evRes.json() : [];
       eventLeagues = Array.isArray(events) ? events.map(e => e.league).filter(Boolean) : [];
       populateSelects();
+      readResultParams();
       updateFilterLabels();
       renderResults();
     } catch (err) {

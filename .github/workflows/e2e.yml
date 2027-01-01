@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: 20
       - run: npm ci
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium webkit
       - name: Check live site uptime
         run: |
           STATUS=$(curl -sL -o /dev/null -w "%{http_code}" https://victoriabello.github.io/)
