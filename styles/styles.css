@@ -1179,29 +1179,37 @@ header.home-header nav a {
 }
 
 @media (max-width: 768px) {
-  .nav-toggle {
-    display: inline-flex;
+  header:not(.home-header) .header-top {
+    display: flex;
     align-items: center;
-    justify-content: center;
-    margin: 0.5rem auto 0;
+    flex-wrap: wrap;
+    gap: 0.5rem;
   }
 
-  header nav,
-  header.home-header nav {
-    display: none;
+  header:not(.home-header) .language-switcher {
+    position: static;
+    margin-left: auto;
+  }
+
+  header:not(.home-header) .nav-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+
+  header:not(.home-header) nav {
+    display: none !important;
     flex-direction: column;
     align-items: stretch;
     gap: 0.25rem;
     padding: 0.5rem 0.75rem;
   }
 
-  header nav.is-open,
-  header.home-header nav.is-open {
-    display: flex;
+  header:not(.home-header) nav.is-open {
+    display: flex !important;
   }
 
-  header nav a,
-  header.home-header nav a {
+  header:not(.home-header) nav a {
     padding: 0.55rem 0.75rem;
     text-align: left;
   }
