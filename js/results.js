@@ -33,8 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!Number.isNaN(p) && p >= 1) currentPage = p;
 
     if (searchInput) searchInput.value = activeQuery;
-    if (leagueSelect) readResultParams();
-      leagueSelect.value = activeLeague;
+        leagueSelect.value = activeLeague;
     if (categorySelect) categorySelect.value = activeCategory;
     if (sortSelect) sortSelect.value = activeSort;
     if (filterBtns && filterBtns.length) {
@@ -174,7 +173,6 @@ document.addEventListener('DOMContentLoaded', () => {
     if (leagueSelect) {
       leagueSelect.innerHTML = `<option value="">${t.allLeagues}</option>` +
         leagues.map(l => `<option value="${l}">${l}</option>`).join('');
-      readResultParams();
       leagueSelect.value = activeLeague;
     }
 
