@@ -8,11 +8,15 @@ body {
 }
 
 a {
-  transition: 0.3s;
+  color: #4f7f5f;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s;
 }
 
 a:hover {
-  opacity: 0.8;
+  color: #3d644a;
+  text-decoration: underline;
 }
 
 /* ===== Header ===== */
@@ -1072,12 +1076,12 @@ header.home-header nav a {
 .results-page-btn:disabled { cursor: not-allowed; }
 .results-page-info { font-size: 0.9rem; color: #555; }
 .results-note { font-size: 0.85rem; color: #777; }
-.results-cat-badge { display: inline-block; padding: 2px 8px; border-radius: 4px; background: #e3f2fd; color: #1565c0; font-size: 0.75rem; font-weight: bold; margin-left: 8px; }
+.results-cat-badge { display: inline-block; padding: 2px 8px; border-radius: 6px; background: #eef4f0; color: #3d644a; font-size: 0.75rem; font-weight: 600; margin-left: 8px; }
 .results-table-wrap { overflow-x: auto; }
 .results-table { width: 100%; border-collapse: collapse; margin-top: 0.8rem; font-size: 0.9rem; }
 .results-head-row { border-bottom: 1px solid #ddd; text-align: left; }
 .results-row { border-bottom: 1px solid #f0f0f0; }
-.results-cell { padding: 4px; }
+.results-cell { padding: 6px 8px; white-space: nowrap; }
 .results-score-warn { display: inline-block; margin-left: 4px; padding: 1px 6px; border-radius: 4px; font-size: 0.75em; background: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
 .results-source-warn-link { font-size: 0.75em; margin-left: 4px; }
 .home-podium-table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; font-size: 0.9rem; }
@@ -1144,4 +1148,19 @@ header.home-header nav a {
     width: 100%;
     text-align: center;
   }
+}
+
+.btn-reset {
+  padding: 0.45rem 0.85rem;
+  border: 1px solid #d4ccc0;
+  border-radius: 6px;
+  background: #fffdf9;
+  color: #2f3a34;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.btn-reset:hover {
+  background: #f3ede2;
+  border-color: #c08a2e;
 }
