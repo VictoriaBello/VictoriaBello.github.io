@@ -39,7 +39,13 @@
       "upcoming": "Próximos",
       "pastTitle": "Eventos pasados",
       "emptyUpcoming": "No hay próximos eventos para este filtro.",
-      "filterCountry": "País"
+      "filterCountry": "País",
+      "next30": "Próximos 30 días",
+      "emptyFilter": "No encontramos eventos para esos filtros. Si buscás uno que no aparece,",
+      "emptyFilterLink": "avisanos desde Sugerencias",
+      "prevPage": "Anterior",
+      "nextPage": "Siguiente",
+      "pageInfo": "Página {page} de {total} ({count} eventos)"
     },
     "results": {
       "title": "Resultados y Campeones",
@@ -254,7 +260,13 @@
       "upcoming": "Upcoming",
       "pastTitle": "Past events",
       "emptyUpcoming": "No upcoming events for this filter.",
-      "filterCountry": "Country"
+      "filterCountry": "Country",
+      "next30": "Next 30 days",
+      "emptyFilter": "No events match these filters. If you're looking for one that isn't listed,",
+      "emptyFilterLink": "let us know via Suggestions",
+      "prevPage": "Previous",
+      "nextPage": "Next",
+      "pageInfo": "Page {page} of {total} ({count} events)"
     },
     "results": {
       "title": "Results & Champions",
@@ -469,7 +481,13 @@
       "upcoming": "Próximos",
       "pastTitle": "Eventos passados",
       "emptyUpcoming": "Não há próximos eventos para este filtro.",
-      "filterCountry": "País"
+      "filterCountry": "País",
+      "next30": "Próximos 30 dias",
+      "emptyFilter": "Não encontramos eventos para esses filtros. Se você procura um que não aparece,",
+      "emptyFilterLink": "avise-nos em Sugestões",
+      "prevPage": "Anterior",
+      "nextPage": "Próxima",
+      "pageInfo": "Página {page} de {total} ({count} eventos)"
     },
     "results": {
       "title": "Resultados e Campeões",

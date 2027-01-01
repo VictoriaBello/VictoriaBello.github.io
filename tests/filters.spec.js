@@ -52,12 +52,22 @@ test.describe('Events filters (data-driven)', () => {
     const cards = page.locator('#event-list .event-card');
     const pastWrapper = page.locator('#past-events-wrapper');
 
+    const PAGE_SIZE = 18;
+    const pagination = page.locator('#events-pagination');
+    const pageInfo = page.locator('#events-page-info');
     const checkState = async (expectedCount, label, extraAssert) => {
-      const actualCount = await cards.count();
-      expect(actualCount, `Count mismatch for ${label}`).toBe(expectedCount);
+      const expectedOnPage = Math.min(expectedCount, PAGE_SIZE);
+      await expect(cards, `Count mismatch for ${label}`).toHaveCount(expectedOnPage);
+      if (expectedCount > PAGE_SIZE) {
+        await expect(pagination).toBeVisible();
+        await expect(pageInfo).toContainText(`(${expectedCount} `);
+      } else {
+        await expect(pagination).toBeHidden();
+      }
       if (expectedCount === 0) {
         const text = (await list.innerText()).trim();
-        expect(text, `Missing empty-state message for ${label}`).toMatch(/no hay próximos eventos|no upcoming events|não há próximos eventos/i);
+        expect(text, `Missing empty-state message for ${label}`).toMatch(/no encontramos eventos|no events match|não encontramos eventos/i);
+        await expect(list.locator('a[href="suggestions.html"]')).toBeVisible();
       } else if (extraAssert) {
         await extraAssert();
       }
@@ -67,6 +77,20 @@ test.describe('Events filters (data-driven)', () => {
     const withDate = events.filter((ev) => ev.startDate || ev.date);
     await checkState(withDate.length, 'period=all');
     await expect(pastWrapper).toBeHidden();
+
+    // Next 30 days filter
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const end30 = new Date(today);
+    end30.setDate(end30.getDate() + 30);
+    end30.setHours(23, 59, 59, 999);
+    const expectedNext30 = withDate.filter((ev) => {
+      const end = new Date((ev.endDate || ev.date || ev.startDate) + 'T23:59:59');
+      const start = new Date((ev.startDate || ev.date) + 'T00:00:00');
+      return end >= today && start <= end30;
+    });
+    await periodFilter.selectOption('next30');
+    await checkState(expectedNext30.length, 'period=next30');
 
     for (const year of ['2026', '2027']) {
       const expected = events.filter((ev) =>
