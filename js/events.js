@@ -15,12 +15,37 @@ document.addEventListener('DOMContentLoaded', () => {
   let events = [];
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
 
+
+  function readEventParams() {
+    const params = new URLSearchParams(window.location.search);
+    if (periodFilter && params.get('period')) periodFilter.value = params.get('period');
+    if (leagueFilter && params.get('league')) leagueFilter.value = params.get('league');
+    if (typeFilter && params.get('type')) typeFilter.value = params.get('type');
+    if (countryFilter && params.get('country')) countryFilter.value = params.get('country');
+  }
+
+  function syncEventParams() {
+    const params = new URLSearchParams(window.location.search);
+    if (periodFilter && periodFilter.value && periodFilter.value !== 'all') params.set('period', periodFilter.value);
+    else params.delete('period');
+    if (leagueFilter && leagueFilter.value && leagueFilter.value !== 'all') params.set('league', leagueFilter.value);
+    else params.delete('league');
+    if (typeFilter && typeFilter.value && typeFilter.value !== 'all') params.set('type', typeFilter.value);
+    else params.delete('type');
+    if (countryFilter && countryFilter.value && countryFilter.value !== 'all') params.set('country', countryFilter.value);
+    else params.delete('country');
+    const qs = params.toString();
+    const newUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, '', newUrl);
+  }
+
   async function loadEvents() {
     try {
       const res = await fetch('data/events.json');
       events = await res.json();
       if (leagueFilter) populateLeagueFilter();
       if (countryFilter) populateCountryFilter();
+      readEventParams();
       renderEvents();
     } catch (err) {
       console.error('Error cargando events.json:', err);
@@ -170,6 +195,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function renderEvents() {
+    syncEventParams();
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const today = getTodayStart();
     const selectedPeriod = periodFilter ? periodFilter.value : 'upcoming';

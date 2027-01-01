@@ -44,11 +44,11 @@ document.addEventListener('DOMContentLoaded', () => {
         ? (lang === 'en' ? 'National' : 'Nacional')
         : (lang === 'en' ? 'International' : 'Internacional');
       const podiumRows = (item.podium || []).slice(0, 3).map(p => `
-        <tr style="border-bottom:1px solid #f0f0f0;">
-          <td style="padding:4px;"><strong>${p.place}°</strong></td>
-          <td style="padding:4px;">${p.handler} (${p.country})</td>
-          <td style="padding:4px;">${p.dog}</td>
-          <td style="padding:4px;"><strong>${p.total ?? '-'}</strong></td>
+        <tr class="results-row">
+          <td class="results-cell"><strong>${p.place}°</strong></td>
+          <td class="results-cell">${p.handler} (${p.country})</td>
+          <td class="results-cell">${p.dog}</td>
+          <td class="results-cell"><strong>${p.total ?? '-'}</strong></td>
         </tr>
       `).join('');
 
@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <div class="event-details">
             <p>${loc}</p>
-            ${podiumRows ? `<div class="table-scroll"><table style="width:100%;border-collapse:collapse;margin-top:0.5rem;font-size:0.9rem;"><tbody>${podiumRows}</tbody></table></div>` : ''}
+            ${podiumRows ? `<div class="table-scroll"><table class="home-podium-table"><tbody>${podiumRows}</tbody></table></div>` : ''}
           </div>
         </div>
       `;

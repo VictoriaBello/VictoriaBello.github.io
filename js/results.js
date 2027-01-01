@@ -21,7 +21,46 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentPage = 1;
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
 
-  const labels = {
+
+  function readResultParams() {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('scope')) activeScope = params.get('scope');
+    if (params.get('q')) activeQuery = params.get('q');
+    if (params.get('league')) activeLeague = params.get('league');
+    if (params.get('category')) activeCategory = params.get('category');
+    if (params.get('sort')) activeSort = params.get('sort');
+    const p = parseInt(params.get('page'), 10);
+    if (!Number.isNaN(p) && p >= 1) currentPage = p;
+
+    if (searchInput) searchInput.value = activeQuery;
+        leagueSelect.value = activeLeague;
+    if (categorySelect) categorySelect.value = activeCategory;
+    if (sortSelect) sortSelect.value = activeSort;
+    if (filterBtns && filterBtns.length) {
+      filterBtns.forEach(btn => btn.classList.toggle('active', btn.dataset.scope === activeScope));
+    }
+  }
+
+  function syncResultParams() {
+    const params = new URLSearchParams(window.location.search);
+    if (activeScope && activeScope !== 'all') params.set('scope', activeScope);
+    else params.delete('scope');
+    if (activeQuery) params.set('q', activeQuery);
+    else params.delete('q');
+    if (activeLeague) params.set('league', activeLeague);
+    else params.delete('league');
+    if (activeCategory) params.set('category', activeCategory);
+    else params.delete('category');
+    if (activeSort && activeSort !== 'date-desc') params.set('sort', activeSort);
+    else params.delete('sort');
+    if (currentPage > 1) params.set('page', String(currentPage));
+    else params.delete('page');
+    const qs = params.toString();
+    const newUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, '', newUrl);
+  }
+
+  const fallbackLabels = {
     es: {
       all: 'Todos',
       national: 'Nacional',
@@ -77,7 +116,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function updateFilterLabels() {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
-    const t = labels[lang];
+    const t = Object.assign({}, fallbackLabels[lang], {
+      all: window.getUiLabel ? window.getUiLabel('all', fallbackLabels[lang].all) : fallbackLabels[lang].all,
+      national: window.getUiLabel ? window.getUiLabel('national', fallbackLabels[lang].national) : fallbackLabels[lang].national,
+      international: window.getUiLabel ? window.getUiLabel('international', fallbackLabels[lang].international) : fallbackLabels[lang].international,
+      searchPlaceholder: window.getUiLabel ? window.getUiLabel('searchPlaceholder', fallbackLabels[lang].searchPlaceholder) : fallbackLabels[lang].searchPlaceholder,
+      allLeagues: window.getUiLabel ? window.getUiLabel('allLeagues', fallbackLabels[lang].allLeagues) : fallbackLabels[lang].allLeagues,
+      sortDateDesc: window.getUiLabel ? window.getUiLabel('sortDateDesc', fallbackLabels[lang].sortDateDesc) : fallbackLabels[lang].sortDateDesc,
+      sortDateAsc: window.getUiLabel ? window.getUiLabel('sortDateAsc', fallbackLabels[lang].sortDateAsc) : fallbackLabels[lang].sortDateAsc,
+      sortLeagueAsc: window.getUiLabel ? window.getUiLabel('sortLeagueAsc', fallbackLabels[lang].sortLeagueAsc) : fallbackLabels[lang].sortLeagueAsc,
+      allCategories: window.getUiLabel ? window.getUiLabel('allCategories', fallbackLabels[lang].allCategories) : fallbackLabels[lang].allCategories,
+      reset: window.getUiLabel ? window.getUiLabel('reset', fallbackLabels[lang].reset) : fallbackLabels[lang].reset,
+      noResults: window.getUiLabel ? window.getUiLabel('noResults', fallbackLabels[lang].noResults) : fallbackLabels[lang].noResults,
+      prevPage: window.getUiLabel ? window.getUiLabel('prevPage', fallbackLabels[lang].prevPage) : fallbackLabels[lang].prevPage,
+      nextPage: window.getUiLabel ? window.getUiLabel('nextPage', fallbackLabels[lang].nextPage) : fallbackLabels[lang].nextPage,
+      showing: (from, to, total) => window.getUiLabel ? window.getUiLabel('showing', fallbackLabels[lang].showing(from, to, total), { from, to, total }) : fallbackLabels[lang].showing(from, to, total),
+      pageInfo: (page, totalPages) => window.getUiLabel ? window.getUiLabel('pageInfo', fallbackLabels[lang].pageInfo(page, totalPages), { page, totalPages }) : fallbackLabels[lang].pageInfo(page, totalPages)
+    });
     filterBtns.forEach(btn => {
       const scope = btn.dataset.scope;
       if (t[scope]) btn.textContent = t[scope];
@@ -95,7 +150,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function populateSelects() {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
-    const t = labels[lang];
+    const t = Object.assign({}, fallbackLabels[lang], {
+      all: window.getUiLabel ? window.getUiLabel('all', fallbackLabels[lang].all) : fallbackLabels[lang].all,
+      national: window.getUiLabel ? window.getUiLabel('national', fallbackLabels[lang].national) : fallbackLabels[lang].national,
+      international: window.getUiLabel ? window.getUiLabel('international', fallbackLabels[lang].international) : fallbackLabels[lang].international,
+      searchPlaceholder: window.getUiLabel ? window.getUiLabel('searchPlaceholder', fallbackLabels[lang].searchPlaceholder) : fallbackLabels[lang].searchPlaceholder,
+      allLeagues: window.getUiLabel ? window.getUiLabel('allLeagues', fallbackLabels[lang].allLeagues) : fallbackLabels[lang].allLeagues,
+      sortDateDesc: window.getUiLabel ? window.getUiLabel('sortDateDesc', fallbackLabels[lang].sortDateDesc) : fallbackLabels[lang].sortDateDesc,
+      sortDateAsc: window.getUiLabel ? window.getUiLabel('sortDateAsc', fallbackLabels[lang].sortDateAsc) : fallbackLabels[lang].sortDateAsc,
+      sortLeagueAsc: window.getUiLabel ? window.getUiLabel('sortLeagueAsc', fallbackLabels[lang].sortLeagueAsc) : fallbackLabels[lang].sortLeagueAsc,
+      allCategories: window.getUiLabel ? window.getUiLabel('allCategories', fallbackLabels[lang].allCategories) : fallbackLabels[lang].allCategories,
+      reset: window.getUiLabel ? window.getUiLabel('reset', fallbackLabels[lang].reset) : fallbackLabels[lang].reset,
+      noResults: window.getUiLabel ? window.getUiLabel('noResults', fallbackLabels[lang].noResults) : fallbackLabels[lang].noResults,
+      prevPage: window.getUiLabel ? window.getUiLabel('prevPage', fallbackLabels[lang].prevPage) : fallbackLabels[lang].prevPage,
+      nextPage: window.getUiLabel ? window.getUiLabel('nextPage', fallbackLabels[lang].nextPage) : fallbackLabels[lang].nextPage,
+      showing: (from, to, total) => window.getUiLabel ? window.getUiLabel('showing', fallbackLabels[lang].showing(from, to, total), { from, to, total }) : fallbackLabels[lang].showing(from, to, total),
+      pageInfo: (page, totalPages) => window.getUiLabel ? window.getUiLabel('pageInfo', fallbackLabels[lang].pageInfo(page, totalPages), { page, totalPages }) : fallbackLabels[lang].pageInfo(page, totalPages)
+    });
     const leagues = [...new Set(results.map(r => r.league).filter(l => l && l.toLowerCase() !== 'caniva'))].sort();
     const categories = [...new Set(results.map(r => r.category).filter(Boolean))].sort();
 
@@ -193,11 +264,12 @@ document.addEventListener('DOMContentLoaded', () => {
         paginationEl.style.display = 'none';
         paginationEl.innerHTML = '';
       }
-      container.innerHTML = `<p style="color:#777;">${labels[lang].noResults}</p>`;
+      container.innerHTML = `<p class="results-empty">${(window.getUiLabel ? window.getUiLabel('noResults', fallbackLabels[lang].noResults) : fallbackLabels[lang].noResults)}</p>`;
       return;
     }
 
     const totalPages = Math.ceil(filtered.length / PAGE_SIZE);
+    syncResultParams();
     if (currentPage > totalPages) currentPage = totalPages;
     if (currentPage < 1) currentPage = 1;
     const startIdx = (currentPage - 1) * PAGE_SIZE;
@@ -205,7 +277,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const pageItems = filtered.slice(startIdx, endIdx);
 
     if (countEl) {
-      countEl.textContent = labels[lang].showing(startIdx + 1, endIdx, filtered.length);
+      countEl.textContent = (window.getUiLabel ? window.getUiLabel('showing', fallbackLabels[lang].showing(startIdx + 1, endIdx, filtered.length), { from: startIdx + 1, to: endIdx, total: filtered.length }) : fallbackLabels[lang].showing(startIdx + 1, endIdx, filtered.length));
     }
 
     if (paginationEl) {
@@ -215,9 +287,9 @@ document.addEventListener('DOMContentLoaded', () => {
       } else {
         paginationEl.style.display = 'flex';
         paginationEl.innerHTML = `
-          <button type="button" id="results-prev" ${currentPage <= 1 ? 'disabled' : ''} style="padding:0.4rem 0.8rem;border:1px solid #ccc;border-radius:6px;background:#fff;cursor:${currentPage <= 1 ? 'not-allowed' : 'pointer'};">${labels[lang].prevPage}</button>
-          <span id="results-page-info" style="font-size:0.9rem;color:#555;">${labels[lang].pageInfo(currentPage, totalPages)}</span>
-          <button type="button" id="results-next" ${currentPage >= totalPages ? 'disabled' : ''} style="padding:0.4rem 0.8rem;border:1px solid #ccc;border-radius:6px;background:#fff;cursor:${currentPage >= totalPages ? 'not-allowed' : 'pointer'};">${labels[lang].nextPage}</button>
+          <button type="button" id="results-prev" ${currentPage <= 1 ? 'disabled' : ''} class="results-page-btn">${(window.getUiLabel ? window.getUiLabel('prevPage', fallbackLabels[lang].prevPage) : fallbackLabels[lang].prevPage)}</button>
+          <span id="results-page-info" class="results-page-info">${(window.getUiLabel ? window.getUiLabel('pageInfo', fallbackLabels[lang].pageInfo(currentPage, totalPages), { page: currentPage, totalPages }) : fallbackLabels[lang].pageInfo(currentPage, totalPages))}</span>
+          <button type="button" id="results-next" ${currentPage >= totalPages ? 'disabled' : ''} class="results-page-btn">${(window.getUiLabel ? window.getUiLabel('nextPage', fallbackLabels[lang].nextPage) : fallbackLabels[lang].nextPage)}</button>
         `;
         const prevBtn = document.getElementById('results-prev');
         const nextBtn = document.getElementById('results-next');
@@ -251,31 +323,31 @@ document.addEventListener('DOMContentLoaded', () => {
       const title = typeof item.title === 'string' ? item.title : (item.title?.[lang] || item.title?.es || item.name || '');
       const loc = typeof item.location === 'string' ? item.location : (item.location?.[lang] || item.location?.es || '');
       const noteText = typeof item.note === 'string' ? item.note : (item.note?.[lang] || item.note?.es || '');
-      const note = noteText ? `<p style="font-size:0.85rem;color:#777;"><em>${noteText}</em></p>` : '';
-      const catBadge = item.category ? `<span style="display:inline-block;padding:2px 8px;border-radius:4px;background:#e3f2fd;color:#1565c0;font-size:0.75rem;font-weight:bold;margin-left:8px;">${item.category}</span>` : '';
+      const note = noteText ? `<p class="results-note"><em>${noteText}</em></p>` : '';
+      const catBadge = item.category ? `<span class="results-cat-badge">${item.category}</span>` : '';
 
       let rows = '';
       if (item.podium && item.podium.length > 0) {
         rows = `
-          <div style="overflow-x:auto;">
-            <div class="table-scroll"><table style="width:100%;border-collapse:collapse;margin-top:0.8rem;font-size:0.9rem;">
+          <div class="results-table-wrap">
+            <div class="table-scroll"><table class="results-table">
               <thead>
-                <tr style="border-bottom:1px solid #ddd;text-align:left;">
-                  <th style="padding:4px;">#</th>
-                  <th style="padding:4px;">${lang === 'en' ? 'Handler' : (lang === 'pt' ? 'Condutor' : 'Guía')}</th>
-                  <th style="padding:4px;">${lang === 'en' ? 'Dog' : (lang === 'pt' ? 'Cão' : 'Perro')}</th>
-                  <th style="padding:4px;">A / B / C</th>
-                  <th style="padding:4px;">Total</th>
+                <tr class="results-head-row">
+                  <th class="results-cell">#</th>
+                  <th class="results-cell">${lang === 'en' ? 'Handler' : (lang === 'pt' ? 'Condutor' : 'Guía')}</th>
+                  <th class="results-cell">${lang === 'en' ? 'Dog' : (lang === 'pt' ? 'Cão' : 'Perro')}</th>
+                  <th class="results-cell">A / B / C</th>
+                  <th class="results-cell">Total</th>
                 </tr>
               </thead>
               <tbody>
                 ${item.podium.map(p => `
-                  <tr style="border-bottom:1px solid #f0f0f0;">
-                    <td style="padding:4px;"><strong>${p.place}°</strong></td>
-                    <td style="padding:4px;">${p.handler} (${p.country})</td>
-                    <td style="padding:4px;">${p.dog}</td>
-                    <td style="padding:4px;">${p.a ?? '-'} / ${p.b ?? '-'} / ${p.c ?? '-'}</td>
-                    <td style="padding:4px;"><strong>${p.total ?? '-'}</strong> ${p.rating || ''}${p.scoreWarning ? ` <span title="${p.scoreWarning}" style="display:inline-block;margin-left:4px;padding:1px 6px;border-radius:4px;font-size:0.75em;background:#fff3cd;color:#856404;border:1px solid #ffeeba;">⚠ ${p.computedTotal} calc.</span>` : ''}${p.scoreWarning && item.link ? ` <a href="${item.link}" target="_blank" rel="noopener noreferrer" style="font-size:0.75em;margin-left:4px;">fuente oficial</a>` : ''}</td>
+                  <tr class="results-row">
+                    <td class="results-cell"><strong>${p.place}°</strong></td>
+                    <td class="results-cell">${p.handler} (${p.country})</td>
+                    <td class="results-cell">${p.dog}</td>
+                    <td class="results-cell">${p.a ?? '-'} / ${p.b ?? '-'} / ${p.c ?? '-'}</td>
+                    <td class="results-cell"><strong>${p.total ?? '-'}</strong> ${p.rating || ''}${p.scoreWarning ? ` <span title="${p.scoreWarning}" class="results-score-warn">⚠ ${p.computedTotal} calc.</span>` : ''}${p.scoreWarning && item.link ? ` <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="results-source-warn-link">fuente oficial</a>` : ''}</td>
                   </tr>
                 `).join('')}
               </tbody>
@@ -293,7 +365,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <p><strong>${lang === 'en' ? 'Date' : (lang === 'pt' ? 'Data' : 'Fecha')}:</strong> ${(item.date && item.date.includes(" / ")) ? window.formatDateRange(...item.date.split(" / "), lang) : (window.formatDisplayDate ? window.formatDisplayDate(item.date, lang) : item.date)} · <strong>${lang === 'en' ? 'Location' : (lang === 'pt' ? 'Local' : 'Lugar')}:</strong> ${loc}</p>
           ${rows}
           ${note}
-          ${item.link ? `<p style="margin-top:0.6rem;"><a href="${item.link}" target="_blank">${item.source || 'Fuente'}</a></p>` : ''}
+          ${item.link ? `<p class="results-source-link"><a href="${item.link}" target="_blank" rel="noopener noreferrer">${item.source || 'Fuente'}</a></p>` : ''}
         </div>
       `;
       container.appendChild(card);

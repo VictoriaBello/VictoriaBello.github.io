@@ -34,6 +34,20 @@ async function loadTranslations() {
   }
 }
 
+
+window.getUiLabel = function(key, fallback = '', vars = null) {
+  const safeLang = ['es', 'en', 'pt'].includes(currentLang) ? currentLang : 'es';
+  const dict = translations[safeLang] || translations.es || {};
+  const fallbackDict = translations.es || {};
+  let text = (dict.ui && dict.ui[key]) ?? (fallbackDict.ui && fallbackDict.ui[key]) ?? fallback;
+  if (vars && typeof text === 'string') {
+    for (const [k, v] of Object.entries(vars)) {
+      text = text.replaceAll(`{${k}}`, String(v));
+    }
+  }
+  return text;
+};
+
 function getNestedValue(obj, path) {
   return path.split('.').reduce((acc, part) => acc && acc[part], obj);
 }
