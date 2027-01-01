@@ -32,28 +32,21 @@ def fetch_fca_kca_events(timeout: int = 15) -> list[dict[str, Any]]:
     return events
 
 
-def update_fca_kca_events(events_path: str = "data/events.json") -> int:
-    import json
-    from pathlib import Path
-
-    path = Path(events_path)
-    existing_list = json.loads(path.read_text()) if path.exists() else []
+def update_fca_kca_events(events: list[dict[str, Any]]) -> bool:
     by_key = {
         (e.get("source"), e.get("title"), e.get("url")): i
-        for i, e in enumerate(existing_list)
+        for i, e in enumerate(events)
     }
-    changed_count = 0
+    changed_any = False
     for item in fetch_fca_kca_events():
         key = (item.get("source"), item.get("title"), item.get("url"))
         if key in by_key:
-            merged, changed = upsert_event_record(existing_list[by_key[key]], item)
+            merged, changed = upsert_event_record(events[by_key[key]], item)
             if changed:
-                existing_list[by_key[key]] = merged
-                changed_count += 1
+                events[by_key[key]] = merged
+                changed_any = True
         else:
-            existing_list.append(item)
-            by_key[key] = len(existing_list) - 1
-            changed_count += 1
-    if changed_count:
-        path.write_text(json.dumps(existing_list, ensure_ascii=False, indent=2) + "\n")
-    return changed_count
+            events.append(item)
+            by_key[key] = len(events) - 1
+            changed_any = True
+    return changed_any
