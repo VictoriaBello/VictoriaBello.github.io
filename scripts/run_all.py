@@ -105,7 +105,7 @@ def main() -> None:
         | update_rsv2000_events(events)
         | update_coapa_events(events)
         | update_fci_events(events)
-        | update_fca_kca_events(str(EVENTS_PATH))
+        | update_fca_kca_events(events)
     )
     nw_changed = update_poa_news(news)
 
