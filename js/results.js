@@ -193,7 +193,7 @@ document.addEventListener('DOMContentLoaded', () => {
         paginationEl.style.display = 'none';
         paginationEl.innerHTML = '';
       }
-      container.innerHTML = `<p style="color:#777;">${labels[lang].noResults}</p>`;
+      container.innerHTML = `<p class="results-empty">${labels[lang].noResults}</p>`;
       return;
     }
 
@@ -215,9 +215,9 @@ document.addEventListener('DOMContentLoaded', () => {
       } else {
         paginationEl.style.display = 'flex';
         paginationEl.innerHTML = `
-          <button type="button" id="results-prev" ${currentPage <= 1 ? 'disabled' : ''} style="padding:0.4rem 0.8rem;border:1px solid #ccc;border-radius:6px;background:#fff;cursor:${currentPage <= 1 ? 'not-allowed' : 'pointer'};">${labels[lang].prevPage}</button>
-          <span id="results-page-info" style="font-size:0.9rem;color:#555;">${labels[lang].pageInfo(currentPage, totalPages)}</span>
-          <button type="button" id="results-next" ${currentPage >= totalPages ? 'disabled' : ''} style="padding:0.4rem 0.8rem;border:1px solid #ccc;border-radius:6px;background:#fff;cursor:${currentPage >= totalPages ? 'not-allowed' : 'pointer'};">${labels[lang].nextPage}</button>
+          <button type="button" id="results-prev" ${currentPage <= 1 ? 'disabled' : ''} class="results-page-btn">${labels[lang].prevPage}</button>
+          <span id="results-page-info" class="results-page-info">${labels[lang].pageInfo(currentPage, totalPages)}</span>
+          <button type="button" id="results-next" ${currentPage >= totalPages ? 'disabled' : ''} class="results-page-btn">${labels[lang].nextPage}</button>
         `;
         const prevBtn = document.getElementById('results-prev');
         const nextBtn = document.getElementById('results-next');
@@ -251,31 +251,31 @@ document.addEventListener('DOMContentLoaded', () => {
       const title = typeof item.title === 'string' ? item.title : (item.title?.[lang] || item.title?.es || item.name || '');
       const loc = typeof item.location === 'string' ? item.location : (item.location?.[lang] || item.location?.es || '');
       const noteText = typeof item.note === 'string' ? item.note : (item.note?.[lang] || item.note?.es || '');
-      const note = noteText ? `<p style="font-size:0.85rem;color:#777;"><em>${noteText}</em></p>` : '';
-      const catBadge = item.category ? `<span style="display:inline-block;padding:2px 8px;border-radius:4px;background:#e3f2fd;color:#1565c0;font-size:0.75rem;font-weight:bold;margin-left:8px;">${item.category}</span>` : '';
+      const note = noteText ? `<p class="results-note"><em>${noteText}</em></p>` : '';
+      const catBadge = item.category ? `<span class="results-cat-badge">${item.category}</span>` : '';
 
       let rows = '';
       if (item.podium && item.podium.length > 0) {
         rows = `
-          <div style="overflow-x:auto;">
-            <div class="table-scroll"><table style="width:100%;border-collapse:collapse;margin-top:0.8rem;font-size:0.9rem;">
+          <div class="results-table-wrap">
+            <div class="table-scroll"><table class="results-table">
               <thead>
-                <tr style="border-bottom:1px solid #ddd;text-align:left;">
-                  <th style="padding:4px;">#</th>
-                  <th style="padding:4px;">${lang === 'en' ? 'Handler' : (lang === 'pt' ? 'Condutor' : 'Guía')}</th>
-                  <th style="padding:4px;">${lang === 'en' ? 'Dog' : (lang === 'pt' ? 'Cão' : 'Perro')}</th>
-                  <th style="padding:4px;">A / B / C</th>
-                  <th style="padding:4px;">Total</th>
+                <tr class="results-head-row">
+                  <th class="results-cell">#</th>
+                  <th class="results-cell">${lang === 'en' ? 'Handler' : (lang === 'pt' ? 'Condutor' : 'Guía')}</th>
+                  <th class="results-cell">${lang === 'en' ? 'Dog' : (lang === 'pt' ? 'Cão' : 'Perro')}</th>
+                  <th class="results-cell">A / B / C</th>
+                  <th class="results-cell">Total</th>
                 </tr>
               </thead>
               <tbody>
                 ${item.podium.map(p => `
-                  <tr style="border-bottom:1px solid #f0f0f0;">
-                    <td style="padding:4px;"><strong>${p.place}°</strong></td>
-                    <td style="padding:4px;">${p.handler} (${p.country})</td>
-                    <td style="padding:4px;">${p.dog}</td>
-                    <td style="padding:4px;">${p.a ?? '-'} / ${p.b ?? '-'} / ${p.c ?? '-'}</td>
-                    <td style="padding:4px;"><strong>${p.total ?? '-'}</strong> ${p.rating || ''}${p.scoreWarning ? ` <span title="${p.scoreWarning}" style="display:inline-block;margin-left:4px;padding:1px 6px;border-radius:4px;font-size:0.75em;background:#fff3cd;color:#856404;border:1px solid #ffeeba;">⚠ ${p.computedTotal} calc.</span>` : ''}${p.scoreWarning && item.link ? ` <a href="${item.link}" target="_blank" rel="noopener noreferrer" style="font-size:0.75em;margin-left:4px;">fuente oficial</a>` : ''}</td>
+                  <tr class="results-row">
+                    <td class="results-cell"><strong>${p.place}°</strong></td>
+                    <td class="results-cell">${p.handler} (${p.country})</td>
+                    <td class="results-cell">${p.dog}</td>
+                    <td class="results-cell">${p.a ?? '-'} / ${p.b ?? '-'} / ${p.c ?? '-'}</td>
+                    <td class="results-cell"><strong>${p.total ?? '-'}</strong> ${p.rating || ''}${p.scoreWarning ? ` <span title="${p.scoreWarning}" class="results-score-warn">⚠ ${p.computedTotal} calc.</span>` : ''}${p.scoreWarning && item.link ? ` <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="results-source-warn-link">fuente oficial</a>` : ''}</td>
                   </tr>
                 `).join('')}
               </tbody>
