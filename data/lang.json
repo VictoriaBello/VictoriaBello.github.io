@@ -182,6 +182,19 @@
         "correction": "Corrección",
         "other": "Otro"
       }
+    },
+    "ui": {
+      "noResults": "No se encontraron resultados con los filtros actuales.",
+      "showing": "Mostrando {start}–{end} de {total} resultados",
+      "prevPage": "Anterior",
+      "nextPage": "Siguiente",
+      "pageInfo": "Página {page} de {total}",
+      "handler": "Guía",
+      "dog": "Perro",
+      "sourceFallback": "Fuente",
+      "officialSource": "fuente oficial",
+      "newsNoItems": "No hay noticias disponibles.",
+      "newsReadMore": "Leer más"
     }
   },
   "en": {
@@ -367,6 +380,19 @@
         "correction": "Correction",
         "other": "Other"
       }
+    },
+    "ui": {
+      "noResults": "No results match the current filters.",
+      "showing": "Showing {start}–{end} of {total} results",
+      "prevPage": "Previous",
+      "nextPage": "Next",
+      "pageInfo": "Page {page} of {total}",
+      "handler": "Handler",
+      "dog": "Dog",
+      "sourceFallback": "Source",
+      "officialSource": "official source",
+      "newsNoItems": "No news available.",
+      "newsReadMore": "Read more"
     }
   },
   "pt": {
@@ -552,6 +578,19 @@
         "correction": "Correção",
         "other": "Outro"
       }
+    },
+    "ui": {
+      "noResults": "Nenhum resultado encontrado com os filtros atuais.",
+      "showing": "Mostrando {start}–{end} de {total} resultados",
+      "prevPage": "Anterior",
+      "nextPage": "Próxima",
+      "pageInfo": "Página {page} de {total}",
+      "handler": "Condutor",
+      "dog": "Cão",
+      "sourceFallback": "Fonte",
+      "officialSource": "fonte oficial",
+      "newsNoItems": "Não há notícias disponíveis.",
+      "newsReadMore": "Leia mais"
     }
   }
 }
