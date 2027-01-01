@@ -37,40 +37,35 @@
     </header>
 
     <main class="container">
-        <div class="content">
-            <h2 data-i18n="suggestions.title">Sugerencias y contacto</h2>
-            <p data-i18n="suggestions.subtitle">¿Tenés una fecha, resultado o mejora para IGP News? Mandanos tu mensaje.</p>
-
-            <form action="https://formspree.io/f/maejdpwr" method="POST" style="display:flex;flex-direction:column;gap:1rem;max-width:600px;margin-top:1.5rem;">
-                <label style="display:flex;flex-direction:column;gap:0.25rem;">
-                    <span data-i18n="suggestions.name">Nombre</span>
-                    <input type="text" name="name" required style="padding:0.5rem;">
-                </label>
-
-                <label style="display:flex;flex-direction:column;gap:0.25rem;">
-                    <span data-i18n="suggestions.email">Email (opcional)</span>
-                    <input type="email" name="email" style="padding:0.5rem;">
-                </label>
-
-                <label style="display:flex;flex-direction:column;gap:0.25rem;">
-                    <span data-i18n="suggestions.type">Tipo de mensaje</span>
-                    <select name="type" style="padding:0.5rem;">
-                        <option value="event" data-i18n="suggestions.types.event">Nueva fecha / evento</option>
-                        <option value="result" data-i18n="suggestions.types.result">Resultado</option>
-                        <option value="correction" data-i18n="suggestions.types.correction">Corrección</option>
-                        <option value="other" data-i18n="suggestions.types.other">Otro</option>
-                    </select>
-                </label>
-
-                <label style="display:flex;flex-direction:column;gap:0.25rem;">
-                    <span data-i18n="suggestions.message">Mensaje</span>
-                    <textarea name="message" rows="5" required style="padding:0.5rem;"></textarea>
-                </label>
-
-                <button type="submit" style="padding:0.75rem 1.25rem;cursor:pointer;align-self:flex-start;" data-i18n="suggestions.send">Enviar</button>
-            </form>
-        </div>
-    </main>
+  <div class="content suggestions-card">
+    <h2 data-i18n="suggestions.title">Sugerencias y contacto</h2>
+    <p data-i18n="suggestions.subtitle">¿Tenés una fecha, resultado o mejora para IGP News? Mandanos tu mensaje.</p>
+    <form class="suggestions-form" action="https://formspree.io/f/maejdpwr" method="POST">
+      <label>
+        <span data-i18n="suggestions.name">Nombre</span>
+        <input type="text" name="name" required>
+      </label>
+      <label>
+        <span data-i18n="suggestions.email">Email (opcional)</span>
+        <input type="email" name="email">
+      </label>
+      <label>
+        <span data-i18n="suggestions.type">Tipo de mensaje</span>
+        <select name="type">
+          <option value="event" data-i18n="suggestions.types.event">Nueva fecha / evento</option>
+          <option value="result" data-i18n="suggestions.types.result">Resultado</option>
+          <option value="correction" data-i18n="suggestions.types.correction">Corrección</option>
+          <option value="other" data-i18n="suggestions.types.other">Otro</option>
+        </select>
+      </label>
+      <label>
+        <span data-i18n="suggestions.message">Mensaje</span>
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <button type="submit" class="btn-primary" data-i18n="suggestions.send">Enviar</button>
+    </form>
+  </div>
+</main>
 
     <footer>
         <div class="container">
