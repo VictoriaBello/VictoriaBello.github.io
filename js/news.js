@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const PAGE_SIZE = 6;
   let visibleCount = PAGE_SIZE;
 
-  const labels = {
+  const fallbackLabels = {
     es: {
       searchPlaceholder: 'Buscar noticia, fuente...',
       allCategories: 'Todas las categorías',
@@ -55,7 +55,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function updateFilterLabels() {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
-    const t = labels[lang];
+    const t = Object.assign({}, fallbackLabels[lang], {
+      searchPlaceholder: window.getUiLabel ? window.getUiLabel('newsSearchPlaceholder', fallbackLabels[lang].searchPlaceholder) : fallbackLabels[lang].searchPlaceholder,
+      allCategories: window.getUiLabel ? window.getUiLabel('newsAllCategories', fallbackLabels[lang].allCategories) : fallbackLabels[lang].allCategories,
+      allSources: window.getUiLabel ? window.getUiLabel('newsAllSources', fallbackLabels[lang].allSources) : fallbackLabels[lang].allSources,
+      reset: window.getUiLabel ? window.getUiLabel('reset', fallbackLabels[lang].reset) : fallbackLabels[lang].reset,
+      source: window.getUiLabel ? window.getUiLabel('newsSource', fallbackLabels[lang].source) : fallbackLabels[lang].source,
+      empty: window.getUiLabel ? window.getUiLabel('newsEmpty', fallbackLabels[lang].empty) : fallbackLabels[lang].empty,
+      noResults: window.getUiLabel ? window.getUiLabel('newsNoResults', fallbackLabels[lang].noResults) : fallbackLabels[lang].noResults,
+      loadMore: window.getUiLabel ? window.getUiLabel('newsLoadMore', fallbackLabels[lang].loadMore) : fallbackLabels[lang].loadMore
+    });
     if (searchInput) searchInput.placeholder = t.searchPlaceholder;
     if (categorySelect && categorySelect.options.length > 0) categorySelect.options[0].textContent = t.allCategories;
     if (sourceSelect && sourceSelect.options.length > 0) sourceSelect.options[0].textContent = t.allSources;
@@ -64,7 +73,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function populateSelects() {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
-    const t = labels[lang];
+    const t = Object.assign({}, fallbackLabels[lang], {
+      searchPlaceholder: window.getUiLabel ? window.getUiLabel('newsSearchPlaceholder', fallbackLabels[lang].searchPlaceholder) : fallbackLabels[lang].searchPlaceholder,
+      allCategories: window.getUiLabel ? window.getUiLabel('newsAllCategories', fallbackLabels[lang].allCategories) : fallbackLabels[lang].allCategories,
+      allSources: window.getUiLabel ? window.getUiLabel('newsAllSources', fallbackLabels[lang].allSources) : fallbackLabels[lang].allSources,
+      reset: window.getUiLabel ? window.getUiLabel('reset', fallbackLabels[lang].reset) : fallbackLabels[lang].reset,
+      source: window.getUiLabel ? window.getUiLabel('newsSource', fallbackLabels[lang].source) : fallbackLabels[lang].source,
+      empty: window.getUiLabel ? window.getUiLabel('newsEmpty', fallbackLabels[lang].empty) : fallbackLabels[lang].empty,
+      noResults: window.getUiLabel ? window.getUiLabel('newsNoResults', fallbackLabels[lang].noResults) : fallbackLabels[lang].noResults,
+      loadMore: window.getUiLabel ? window.getUiLabel('newsLoadMore', fallbackLabels[lang].loadMore) : fallbackLabels[lang].loadMore
+    });
     const categories = [...new Set(items.map(n => getCategory(n, lang)).filter(Boolean))].sort();
     const sources = [...new Set(items.map(n => n.source).filter(Boolean))].sort();
 
@@ -134,7 +152,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderNews() {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
-    const t = labels[lang];
+    const t = Object.assign({}, fallbackLabels[lang], {
+      searchPlaceholder: window.getUiLabel ? window.getUiLabel('newsSearchPlaceholder', fallbackLabels[lang].searchPlaceholder) : fallbackLabels[lang].searchPlaceholder,
+      allCategories: window.getUiLabel ? window.getUiLabel('newsAllCategories', fallbackLabels[lang].allCategories) : fallbackLabels[lang].allCategories,
+      allSources: window.getUiLabel ? window.getUiLabel('newsAllSources', fallbackLabels[lang].allSources) : fallbackLabels[lang].allSources,
+      reset: window.getUiLabel ? window.getUiLabel('reset', fallbackLabels[lang].reset) : fallbackLabels[lang].reset,
+      source: window.getUiLabel ? window.getUiLabel('newsSource', fallbackLabels[lang].source) : fallbackLabels[lang].source,
+      empty: window.getUiLabel ? window.getUiLabel('newsEmpty', fallbackLabels[lang].empty) : fallbackLabels[lang].empty,
+      noResults: window.getUiLabel ? window.getUiLabel('newsNoResults', fallbackLabels[lang].noResults) : fallbackLabels[lang].noResults,
+      loadMore: window.getUiLabel ? window.getUiLabel('newsLoadMore', fallbackLabels[lang].loadMore) : fallbackLabels[lang].loadMore
+    });
 
     if (!items.length) {
       list.innerHTML = `<p>${t.empty}</p>`;

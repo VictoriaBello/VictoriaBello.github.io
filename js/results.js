@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentPage = 1;
   let activeLang = localStorage.getItem('lang') || document.documentElement.lang || 'es';
 
-  const labels = {
+  const fallbackLabels = {
     es: {
       all: 'Todos',
       national: 'Nacional',
@@ -77,7 +77,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function updateFilterLabels() {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
-    const t = labels[lang];
+    const t = Object.assign({}, fallbackLabels[lang], {
+      all: window.getUiLabel ? window.getUiLabel('all', fallbackLabels[lang].all) : fallbackLabels[lang].all,
+      national: window.getUiLabel ? window.getUiLabel('national', fallbackLabels[lang].national) : fallbackLabels[lang].national,
+      international: window.getUiLabel ? window.getUiLabel('international', fallbackLabels[lang].international) : fallbackLabels[lang].international,
+      searchPlaceholder: window.getUiLabel ? window.getUiLabel('searchPlaceholder', fallbackLabels[lang].searchPlaceholder) : fallbackLabels[lang].searchPlaceholder,
+      allLeagues: window.getUiLabel ? window.getUiLabel('allLeagues', fallbackLabels[lang].allLeagues) : fallbackLabels[lang].allLeagues,
+      sortDateDesc: window.getUiLabel ? window.getUiLabel('sortDateDesc', fallbackLabels[lang].sortDateDesc) : fallbackLabels[lang].sortDateDesc,
+      sortDateAsc: window.getUiLabel ? window.getUiLabel('sortDateAsc', fallbackLabels[lang].sortDateAsc) : fallbackLabels[lang].sortDateAsc,
+      sortLeagueAsc: window.getUiLabel ? window.getUiLabel('sortLeagueAsc', fallbackLabels[lang].sortLeagueAsc) : fallbackLabels[lang].sortLeagueAsc,
+      allCategories: window.getUiLabel ? window.getUiLabel('allCategories', fallbackLabels[lang].allCategories) : fallbackLabels[lang].allCategories,
+      reset: window.getUiLabel ? window.getUiLabel('reset', fallbackLabels[lang].reset) : fallbackLabels[lang].reset,
+      noResults: window.getUiLabel ? window.getUiLabel('noResults', fallbackLabels[lang].noResults) : fallbackLabels[lang].noResults,
+      prevPage: window.getUiLabel ? window.getUiLabel('prevPage', fallbackLabels[lang].prevPage) : fallbackLabels[lang].prevPage,
+      nextPage: window.getUiLabel ? window.getUiLabel('nextPage', fallbackLabels[lang].nextPage) : fallbackLabels[lang].nextPage,
+      showing: (from, to, total) => window.getUiLabel ? window.getUiLabel('showing', fallbackLabels[lang].showing(from, to, total), { from, to, total }) : fallbackLabels[lang].showing(from, to, total),
+      pageInfo: (page, totalPages) => window.getUiLabel ? window.getUiLabel('pageInfo', fallbackLabels[lang].pageInfo(page, totalPages), { page, totalPages }) : fallbackLabels[lang].pageInfo(page, totalPages)
+    });
     filterBtns.forEach(btn => {
       const scope = btn.dataset.scope;
       if (t[scope]) btn.textContent = t[scope];
@@ -95,7 +111,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function populateSelects() {
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
-    const t = labels[lang];
+    const t = Object.assign({}, fallbackLabels[lang], {
+      all: window.getUiLabel ? window.getUiLabel('all', fallbackLabels[lang].all) : fallbackLabels[lang].all,
+      national: window.getUiLabel ? window.getUiLabel('national', fallbackLabels[lang].national) : fallbackLabels[lang].national,
+      international: window.getUiLabel ? window.getUiLabel('international', fallbackLabels[lang].international) : fallbackLabels[lang].international,
+      searchPlaceholder: window.getUiLabel ? window.getUiLabel('searchPlaceholder', fallbackLabels[lang].searchPlaceholder) : fallbackLabels[lang].searchPlaceholder,
+      allLeagues: window.getUiLabel ? window.getUiLabel('allLeagues', fallbackLabels[lang].allLeagues) : fallbackLabels[lang].allLeagues,
+      sortDateDesc: window.getUiLabel ? window.getUiLabel('sortDateDesc', fallbackLabels[lang].sortDateDesc) : fallbackLabels[lang].sortDateDesc,
+      sortDateAsc: window.getUiLabel ? window.getUiLabel('sortDateAsc', fallbackLabels[lang].sortDateAsc) : fallbackLabels[lang].sortDateAsc,
+      sortLeagueAsc: window.getUiLabel ? window.getUiLabel('sortLeagueAsc', fallbackLabels[lang].sortLeagueAsc) : fallbackLabels[lang].sortLeagueAsc,
+      allCategories: window.getUiLabel ? window.getUiLabel('allCategories', fallbackLabels[lang].allCategories) : fallbackLabels[lang].allCategories,
+      reset: window.getUiLabel ? window.getUiLabel('reset', fallbackLabels[lang].reset) : fallbackLabels[lang].reset,
+      noResults: window.getUiLabel ? window.getUiLabel('noResults', fallbackLabels[lang].noResults) : fallbackLabels[lang].noResults,
+      prevPage: window.getUiLabel ? window.getUiLabel('prevPage', fallbackLabels[lang].prevPage) : fallbackLabels[lang].prevPage,
+      nextPage: window.getUiLabel ? window.getUiLabel('nextPage', fallbackLabels[lang].nextPage) : fallbackLabels[lang].nextPage,
+      showing: (from, to, total) => window.getUiLabel ? window.getUiLabel('showing', fallbackLabels[lang].showing(from, to, total), { from, to, total }) : fallbackLabels[lang].showing(from, to, total),
+      pageInfo: (page, totalPages) => window.getUiLabel ? window.getUiLabel('pageInfo', fallbackLabels[lang].pageInfo(page, totalPages), { page, totalPages }) : fallbackLabels[lang].pageInfo(page, totalPages)
+    });
     const leagues = [...new Set(results.map(r => r.league).filter(l => l && l.toLowerCase() !== 'caniva'))].sort();
     const categories = [...new Set(results.map(r => r.category).filter(Boolean))].sort();
 
@@ -193,7 +225,7 @@ document.addEventListener('DOMContentLoaded', () => {
         paginationEl.style.display = 'none';
         paginationEl.innerHTML = '';
       }
-      container.innerHTML = `<p class="results-empty">${labels[lang].noResults}</p>`;
+      container.innerHTML = `<p class="results-empty">${(window.getUiLabel ? window.getUiLabel('noResults', fallbackLabels[lang].noResults) : fallbackLabels[lang].noResults)}</p>`;
       return;
     }
 
@@ -205,7 +237,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const pageItems = filtered.slice(startIdx, endIdx);
 
     if (countEl) {
-      countEl.textContent = labels[lang].showing(startIdx + 1, endIdx, filtered.length);
+      countEl.textContent = (window.getUiLabel ? window.getUiLabel('showing', fallbackLabels[lang].showing(startIdx + 1, endIdx, filtered.length), { from: startIdx + 1, to: endIdx, total: filtered.length }) : fallbackLabels[lang].showing(startIdx + 1, endIdx, filtered.length));
     }
 
     if (paginationEl) {
@@ -215,9 +247,9 @@ document.addEventListener('DOMContentLoaded', () => {
       } else {
         paginationEl.style.display = 'flex';
         paginationEl.innerHTML = `
-          <button type="button" id="results-prev" ${currentPage <= 1 ? 'disabled' : ''} class="results-page-btn">${labels[lang].prevPage}</button>
-          <span id="results-page-info" class="results-page-info">${labels[lang].pageInfo(currentPage, totalPages)}</span>
-          <button type="button" id="results-next" ${currentPage >= totalPages ? 'disabled' : ''} class="results-page-btn">${labels[lang].nextPage}</button>
+          <button type="button" id="results-prev" ${currentPage <= 1 ? 'disabled' : ''} class="results-page-btn">${(window.getUiLabel ? window.getUiLabel('prevPage', fallbackLabels[lang].prevPage) : fallbackLabels[lang].prevPage)}</button>
+          <span id="results-page-info" class="results-page-info">${(window.getUiLabel ? window.getUiLabel('pageInfo', fallbackLabels[lang].pageInfo(currentPage, totalPages), { page: currentPage, totalPages }) : fallbackLabels[lang].pageInfo(currentPage, totalPages))}</span>
+          <button type="button" id="results-next" ${currentPage >= totalPages ? 'disabled' : ''} class="results-page-btn">${(window.getUiLabel ? window.getUiLabel('nextPage', fallbackLabels[lang].nextPage) : fallbackLabels[lang].nextPage)}</button>
         `;
         const prevBtn = document.getElementById('results-prev');
         const nextBtn = document.getElementById('results-next');
