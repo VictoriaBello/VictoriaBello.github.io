@@ -1081,6 +1081,7 @@ header.home-header nav a {
 .results-table { width: 100%; border-collapse: collapse; margin-top: 0.8rem; font-size: 0.9rem; }
 .results-head-row { border-bottom: 1px solid #ddd; text-align: left; }
 .results-row { border-bottom: 1px solid #f0f0f0; }
+.results-row-match { background-color: #fff8e1; box-shadow: inset 3px 0 0 #d97706; }
 .results-cell { padding: 6px 8px; white-space: nowrap; }
 .results-score-warn { display: inline-block; margin-left: 4px; padding: 1px 6px; border-radius: 4px; font-size: 0.75em; background: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
 .results-source-warn-link { font-size: 0.75em; margin-left: 4px; }
