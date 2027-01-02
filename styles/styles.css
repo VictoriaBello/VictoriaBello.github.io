@@ -1180,38 +1180,39 @@ header.home-header nav a {
 
 @media (max-width: 768px) {
   header:not(.home-header) .header-top {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas:
+      "logo title toggle"
+      "lang lang lang";
     align-items: center;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 0.4rem 0.5rem;
+    gap: 0.5rem;
   }
 
   header:not(.home-header) .logo-link {
-    order: 1;
+    grid-area: logo;
   }
 
   header:not(.home-header) .logo-text {
-    order: 2;
-    flex: 1;
+    grid-area: title;
     text-align: center;
   }
 
   header:not(.home-header) .nav-toggle {
-    order: 3;
+    grid-area: toggle;
     display: inline-flex !important;
     align-items: center;
     justify-content: center;
   }
 
   header:not(.home-header) .language-switcher {
-    order: 4;
+    grid-area: lang;
+    justify-self: center;
     position: static;
-    flex-basis: auto;
     width: fit-content;
     display: inline-flex;
     justify-content: center;
-    margin: 0.25rem auto 0;
+    margin: 0;
   }
 
   header:not(.home-header) nav {
