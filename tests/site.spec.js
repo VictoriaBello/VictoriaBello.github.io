@@ -294,9 +294,11 @@ test('header mobile: fila 1 (logo, título, hamburguesa) y fila 2 (idioma centra
 
   expect(logo && title && toggle && lang).toBeTruthy();
 
-  // Fila 1: orden horizontal logo < título < toggle
+  // Fila 1: orden horizontal logo < título < toggle con separación real
   expect(logo.x).toBeLessThan(title.x);
   expect(title.x).toBeLessThan(toggle.x);
+  expect(title.x - (logo.x + logo.width)).toBeGreaterThanOrEqual(8);
+  expect(toggle.x - (title.x + title.width)).toBeGreaterThanOrEqual(8);
 
   // Fila 1: alineados verticalmente (centros en Y con margen de tolerancia)
   const logoCY = logo.y + logo.height / 2;
