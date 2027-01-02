@@ -66,11 +66,13 @@ def main():
     RESULT_FILES = (
         "data/results_caniva.json",
         "data/results_poa.json",
+        "data/results_cbkc.json",
         "data/results_fci.json",
         "data/results_fmbb.json",
         "data/results_rsv2000.json",
         "data/results_wusv.json",
     )
+    ALLOWED_SCOPES = {"national", "latam", "international"}
 
     for name in ("data/news.json", "data/events.json", *RESULT_FILES):
         data = loaded.get(name)
@@ -95,12 +97,19 @@ def main():
                 if DATE_RE.match(str(start_date)) and DATE_RE.match(str(end_date)) and str(start_date) > str(end_date):
                     errors.append(f"{name}[{i}]: startDate ({start_date}) > endDate ({end_date})")
 
-    # Validar puntajes en results_*.json
+    # Validar scope y puntajes en results_*.json
     for rname in RESULT_FILES:
         results = loaded.get(rname)
         if not isinstance(results, list):
             continue
         for i, item in enumerate(results):
+            scope = item.get("scope")
+            if scope not in ALLOWED_SCOPES:
+                errors.append(f"{rname}[{i}] ({item.get('id', '?')}): scope inválido '{scope}' (permitidos: {sorted(ALLOWED_SCOPES)})")
+            if rname == "data/results_poa.json" and scope != "national":
+                errors.append(f"{rname}[{i}] ({item.get('id', '?')}): POA debe tener scope='national', tiene '{scope}'")
+            if rname == "data/results_cbkc.json" and scope != "latam":
+                errors.append(f"{rname}[{i}] ({item.get('id', '?')}): CBKC debe tener scope='latam', tiene '{scope}'")
             podium = item.get("podium") or []
             for p in podium:
                 a, b, c, total = p.get("a"), p.get("b"), p.get("c"), p.get("total")
