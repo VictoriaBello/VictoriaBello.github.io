@@ -45,7 +45,10 @@
       "emptyFilterLink": "avisanos desde Sugerencias",
       "prevPage": "Anterior",
       "nextPage": "Siguiente",
-      "pageInfo": "Página {page} de {total} ({count} eventos)"
+      "pageInfo": "Página {page} de {total} ({count} eventos)",
+      "allLeagues": "Todas las ligas",
+      "allTypes": "Todos los tipos",
+      "allCountries": "Todos los países"
     },
     "results": {
       "title": "Resultados y Campeones",
@@ -271,7 +274,10 @@
       "emptyFilterLink": "let us know via Suggestions",
       "prevPage": "Previous",
       "nextPage": "Next",
-      "pageInfo": "Page {page} of {total} ({count} events)"
+      "pageInfo": "Page {page} of {total} ({count} events)",
+      "allLeagues": "All leagues",
+      "allTypes": "All types",
+      "allCountries": "All countries"
     },
     "results": {
       "title": "Results & Champions",
@@ -497,7 +503,10 @@
       "emptyFilterLink": "avise-nos em Sugestões",
       "prevPage": "Anterior",
       "nextPage": "Próxima",
-      "pageInfo": "Página {page} de {total} ({count} eventos)"
+      "pageInfo": "Página {page} de {total} ({count} eventos)",
+      "allLeagues": "Todas as ligas",
+      "allTypes": "Todos os tipos",
+      "allCountries": "Todos os países"
     },
     "results": {
       "title": "Resultados e Campeões",

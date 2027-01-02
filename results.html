@@ -47,15 +47,15 @@
                 <button class="filter-btn" data-scope="latam">LATAM</button>
                 <button class="filter-btn" data-scope="international">Internacional</button>
             </div>
-            <div id="results-advanced-filters" style="display:flex;flex-wrap:wrap;gap:0.5rem;margin:0 0 1.2rem 0;">
-                <input type="search" id="results-search" placeholder="Buscar perro, guía, título, país..." style="flex:1 1 220px;min-width:0;padding:0.45rem 0.65rem;border:1px solid #ccc;border-radius:6px;font-size:0.95rem;">
-                <select id="results-league" style="padding:0.45rem 0.65rem;border:1px solid #ccc;border-radius:6px;font-size:0.95rem;background:#fff;">
+            <div id="results-advanced-filters" class="filters-bar results-filters-bar">
+                <input type="search" id="results-search" placeholder="Buscar perro, guía, título, país...">
+                <select id="results-league">
                     <option value="">Todas las ligas</option>
                 </select>
-                <select id="results-category" style="padding:0.45rem 0.65rem;border:1px solid #ccc;border-radius:6px;font-size:0.95rem;background:#fff;">
+                <select id="results-category">
                     <option value="">Todos los niveles</option>
                 </select>
-                <select id="results-sort" style="padding:0.45rem 0.65rem;border:1px solid #ccc;border-radius:6px;font-size:0.95rem;background:#fff;">
+                <select id="results-sort">
                     <option value="date-desc">Fecha (recientes)</option>
                     <option value="date-asc">Fecha (antiguos)</option>
                     <option value="league-asc">Liga (A-Z)</option>
