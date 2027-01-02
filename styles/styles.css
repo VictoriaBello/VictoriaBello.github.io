@@ -1183,18 +1183,34 @@ header.home-header nav a {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    justify-content: space-between;
+    gap: 0.4rem 0.5rem;
   }
 
-  header:not(.home-header) .language-switcher {
-    position: static;
-    margin-left: auto;
+  header:not(.home-header) .logo-link {
+    order: 1;
+  }
+
+  header:not(.home-header) .logo-text {
+    order: 2;
+    flex: 1;
+    text-align: center;
   }
 
   header:not(.home-header) .nav-toggle {
+    order: 3;
     display: inline-flex !important;
     align-items: center;
     justify-content: center;
+  }
+
+  header:not(.home-header) .language-switcher {
+    order: 4;
+    position: static;
+    flex-basis: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 0.25rem auto 0;
   }
 
   header:not(.home-header) nav {
