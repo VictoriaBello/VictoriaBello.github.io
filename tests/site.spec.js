@@ -335,3 +335,14 @@ test('results.html: no renderiza cards vacías y muestra resultados agrupados de
   const canivaLinks = await page.locator('.event-card a[href*="caniva.com"]').count();
   expect(canivaLinks).toBeGreaterThan(0);
 });
+
+
+test("results.html never renders null° or undefined° in rank column (#293)", async ({ page }) => {
+  await page.goto("/results.html");
+  const cells = page.locator("td.results-cell:first-child");
+  await expect(cells.first()).toBeVisible();
+  const bodyText = await page.locator("tbody").allTextContents();
+  const joined = bodyText.join(" ");
+  expect(joined).not.toContain("null°");
+  expect(joined).not.toContain("undefined°");
+});
