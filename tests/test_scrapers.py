@@ -66,3 +66,40 @@ def test_caniva_helpers():
     assert fetch_caniva_results.extract_int("98 pts") is None
     assert fetch_caniva_results.extract_int("-") is None
     assert fetch_caniva_results.build_api_url("https://www.caniva.com/result/12345").startswith("http")
+
+
+def test_facebook_portuguese_filters_and_cbkc_event_parser(tmp_path):
+    assert fetch_facebook.classify_post("A CBKC deseja a todos um Feliz Natal! 🎄", True) is None
+    assert fetch_facebook.classify_post("A CBKC deseja a todos um feliz e próspero Ano-Novo!", True) is None
+    assert (
+        fetch_facebook.classify_post(
+            "Juízes confirmados para o IGP nas Olimpíadas CBKC 2027! Acontecem de 3 a 6 de junho de 2027.",
+            True,
+        )
+        == "announcement"
+    )
+    assert (
+        fetch_facebook.classify_post(
+            "Conquistou títulos Internacionais (FCI) ou Latino-americanos (SICALAM)? Ranking CBKC 2027.",
+            True,
+        )
+        == "ranking"
+    )
+
+    sample_post = {
+        "source_url": "https://www.facebook.com/CBKCOficial",
+        "post_url": "https://www.facebook.com/CBKCOficial/posts/123",
+        "text": "As Olimpíadas CBKC acontecem de 3 a 6 de junho de 2027, no Haras Raphaela, em Tietê (SP).",
+    }
+    ev = fetch_facebook.parse_cbkc_facebook_event(sample_post)
+    assert ev is not None
+    assert ev["id"] == "cbkc-fb-olimpiadas-2027"
+    assert ev["league"] == "CBKC"
+    assert ev["date"] == "2027-06-03"
+    assert "Haras Raphaela" in ev["location"]["pt"]
+
+    events_file = tmp_path / "events.json"
+    events_file.write_text("[]", encoding="utf-8")
+    assert fetch_facebook.upsert_facebook_events([sample_post], events_file) == 1
+    # Re-ejecutar con el mismo post no debe duplicar ni reportar cambios
+    assert fetch_facebook.upsert_facebook_events([sample_post], events_file) == 0
