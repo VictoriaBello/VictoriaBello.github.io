@@ -196,11 +196,18 @@ test.describe('Results filters (data-driven)', () => {
       }
     };
 
-    for (const scope of ['all', 'national', 'international']) {
-      const expected = scope === 'all' ? results : results.filter((r) => r.scope === scope);
+    const matchesScope = (r, scope) => {
+      if (scope === 'all') return true;
+      if (scope === 'international') return r.scope === 'international' || r.scope === 'latam';
+      return r.scope === scope;
+    };
+
+    for (const scope of ['all', 'national', 'latam', 'international']) {
+      const expected = results.filter((r) => matchesScope(r, scope));
+      expect(expected.length, `Expected non-empty results for scope=${scope}`).toBeGreaterThan(0);
       await page.locator(`#results-filters .filter-btn[data-scope="${scope}"]`).click();
       await checkState(expected.length, `scope=${scope}`, async () => {
-        if (scope !== 'all') {
+        if (scope === 'national' || scope === 'international') {
           const mismatched = await page.locator(`#results-container .event-card:not(.${scope})`).count();
           expect(mismatched).toBe(0);
         }
@@ -232,10 +239,10 @@ test.describe('Results filters (data-driven)', () => {
     }
     await categorySelect.selectOption('');
 
-    for (const scope of ['national', 'international']) {
+    for (const scope of ['national', 'latam', 'international']) {
       await page.locator(`#results-filters .filter-btn[data-scope="${scope}"]`).click();
       for (const league of leagues) {
-        const expected = results.filter((r) => r.scope === scope && r.league === league);
+        const expected = results.filter((r) => matchesScope(r, scope) && r.league === league);
         await leagueSelect.selectOption(league);
         await checkState(expected.length, `scope=${scope} & league=${league}`);
       }

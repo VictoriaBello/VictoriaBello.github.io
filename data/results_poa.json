@@ -76,7 +76,8 @@
         "total": 149,
         "rating": "Desc"
       }
-    ]
+    ],
+    "scope": "national"
   },
   {
     "id": "poa-2025-317-igp1",
@@ -191,7 +192,8 @@
         "total": 173,
         "rating": ""
       }
-    ]
+    ],
+    "scope": "national"
   },
   {
     "id": "poa-2025-331-igp3",
@@ -246,7 +248,8 @@
         "total": 236,
         "rating": ""
       }
-    ]
+    ],
+    "scope": "national"
   },
   {
     "id": "poa-2025-331-igp1",
@@ -349,7 +352,8 @@
         "total": 240,
         "rating": "B"
       }
-    ]
+    ],
+    "scope": "national"
   },
   {
     "id": "poa-2026-395-igp3",
@@ -502,7 +506,8 @@
         "total": null,
         "rating": "Desc"
       }
-    ]
+    ],
+    "scope": "national"
   },
   {
     "id": "poa-2026-395-igp1",
@@ -605,6 +610,7 @@
         "total": null,
         "rating": "Desc"
       }
-    ]
+    ],
+    "scope": "national"
   }
 ]

@@ -26,7 +26,8 @@
         "total": 241,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-302",
@@ -66,7 +67,8 @@
         "total": 264,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-294",
@@ -95,7 +97,8 @@
         "total": 0,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-269",
@@ -179,7 +182,8 @@
         "total": 0,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-288",
@@ -208,7 +212,8 @@
         "total": 246,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-215",
@@ -479,7 +484,8 @@
         "total": 0,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-200",
@@ -662,7 +668,8 @@
         "total": 0,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-208",
@@ -691,7 +698,8 @@
         "total": 263,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-201",
@@ -720,7 +728,8 @@
         "total": 252,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-155",
@@ -749,7 +758,8 @@
         "total": 246,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-147",
@@ -778,7 +788,8 @@
         "total": 138,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-132",
@@ -807,7 +818,8 @@
         "total": 176,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-109",
@@ -913,7 +925,8 @@
         "total": 0,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-104",
@@ -986,7 +999,8 @@
         "total": 0,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-122",
@@ -1015,7 +1029,8 @@
         "total": 228,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-142",
@@ -1044,7 +1059,8 @@
         "total": 243,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-118",
@@ -1073,7 +1089,8 @@
         "total": 244,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-59",
@@ -1102,7 +1119,8 @@
         "total": 0,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-99",
@@ -1142,7 +1160,8 @@
         "total": 266,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-78",
@@ -1171,7 +1190,8 @@
         "total": 254,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-72",
@@ -1376,7 +1396,8 @@
         "total": 0,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-49",
@@ -1603,7 +1624,8 @@
         "total": 0,
         "rating": "REPROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-16",
@@ -1643,7 +1665,8 @@
         "total": 268,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-14",
@@ -1683,7 +1706,8 @@
         "total": 234,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   },
   {
     "id": "cbkc-igp-7",
@@ -1723,6 +1747,7 @@
         "total": 223,
         "rating": "APROVADO"
       }
-    ]
+    ],
+    "scope": "latam"
   }
 ]

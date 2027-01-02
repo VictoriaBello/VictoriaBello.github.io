@@ -243,7 +243,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const filtered = results
       .filter(item => {
-        if (activeScope !== 'all' && item.scope !== activeScope) return false;
+        if (activeScope === 'national' && item.scope !== 'national') return false;
+        if (activeScope === 'latam' && item.scope !== 'latam') return false;
+        if (activeScope === 'international' && item.scope !== 'international' && item.scope !== 'latam') return false;
         if (activeLeague && item.league !== activeLeague) return false;
         if (activeCategory && item.category !== activeCategory) return false;
         if (!matchesQuery(item, activeQuery)) return false;

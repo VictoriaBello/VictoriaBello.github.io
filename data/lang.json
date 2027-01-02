@@ -49,7 +49,8 @@
     },
     "results": {
       "title": "Resultados y Campeones",
-      "dogsTitle": "Perros Campeones / Pedigree"
+      "dogsTitle": "Perros Campeones / Pedigree",
+      "latam": "LATAM"
     },
     "footer": {
       "copy": "© 2026 IGP News"
@@ -274,7 +275,8 @@
     },
     "results": {
       "title": "Results & Champions",
-      "dogsTitle": "Champion Dogs / Pedigree"
+      "dogsTitle": "Champion Dogs / Pedigree",
+      "latam": "LATAM"
     },
     "footer": {
       "copy": "© 2026 IGP News"
@@ -499,7 +501,8 @@
     },
     "results": {
       "title": "Resultados e Campeões",
-      "dogsTitle": "Cães Campeões / Pedigree"
+      "dogsTitle": "Cães Campeões / Pedigree",
+      "latam": "LATAM"
     },
     "footer": {
       "copy": "© 2026 IGP News"
