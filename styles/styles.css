@@ -1183,18 +1183,34 @@ header.home-header nav a {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    justify-content: space-between;
+    gap: 0.4rem 0.5rem;
   }
 
-  header:not(.home-header) .language-switcher {
-    position: static;
-    margin-left: auto;
+  header:not(.home-header) .logo-link {
+    order: 1;
+  }
+
+  header:not(.home-header) .logo-text {
+    order: 2;
+    flex: 1;
+    text-align: center;
   }
 
   header:not(.home-header) .nav-toggle {
+    order: 3;
     display: inline-flex !important;
     align-items: center;
     justify-content: center;
+  }
+
+  header:not(.home-header) .language-switcher {
+    order: 4;
+    position: static;
+    flex-basis: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 0.25rem auto 0;
   }
 
   header:not(.home-header) nav {
@@ -1212,5 +1228,43 @@ header.home-header nav a {
   header:not(.home-header) nav a {
     padding: 0.55rem 0.75rem;
     text-align: left;
+  }
+}
+
+/* mobile-header-alignment-284 */
+@media (max-width: 768px) {
+  header .header-top,
+  header:not(.home-header) .header-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+  header .brand,
+  header:not(.home-header) .brand {
+    order: 1;
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  header .brand img,
+  header:not(.home-header) .brand img {
+    height: 44px;
+    width: auto;
+  }
+  header .nav-toggle,
+  header:not(.home-header) .nav-toggle {
+    order: 2;
+    margin-left: auto;
+  }
+  header .lang-switch,
+  header:not(.home-header) .lang-switch {
+    order: 3;
+    flex: 0 0 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 0.4rem;
   }
 }
