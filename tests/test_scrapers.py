@@ -95,6 +95,8 @@ def test_facebook_portuguese_filters_and_cbkc_event_parser(tmp_path):
     assert ev is not None
     assert ev["id"] == "cbkc-fb-olimpiadas-2027"
     assert ev["league"] == "CBKC"
+    assert ev["type"] == "international"
+    assert ev["country"] == "BR"
     assert ev["date"] == "2027-06-03"
     assert "Haras Raphaela" in ev["location"]["pt"]
 
