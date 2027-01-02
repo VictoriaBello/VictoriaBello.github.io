@@ -323,3 +323,13 @@ test("results scope filter buttons show active state (#299)", async ({ page }) =
   await expect(natBtn).toHaveClass(/active/);
   await expect(allBtn).not.toHaveClass(/active/);
 });
+
+
+test("CBKC Olimpíadas 2027 appears under Internacional filter (#307)", async ({ page }) => {
+  await page.goto("/events.html");
+  await page.selectOption("#filter-league", "CBKC");
+  await page.selectOption("#filter-type", "international");
+  const list = page.locator("#event-list");
+  await expect(list).toContainText("Olimpíadas CBKC 2027");
+  await expect(list).not.toContainText("🇦🇷");
+});

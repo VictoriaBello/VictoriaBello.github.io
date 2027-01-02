@@ -203,6 +203,8 @@ def parse_cbkc_facebook_event(post: dict) -> dict | None:
     return {
         "id": f"cbkc-fb-olimpiadas-{year}",
         "league": "CBKC",
+        "type": "international",
+        "country": "BR",
         "date": iso_date,
         "title": {"es": title_str, "en": title_str, "pt": title_str},
         "location": {"es": location, "en": location, "pt": location},
