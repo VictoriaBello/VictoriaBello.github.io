@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!countryFilter) return;
     const lang = ['en', 'pt'].includes(activeLang) ? activeLang : 'es';
     const current = countryFilter.value || 'all';
-    const allLabel = lang === 'en' ? 'All' : (lang === 'pt' ? 'Todos' : 'Todos');
+    const allLabel = lang === 'en' ? 'All countries' : (lang === 'pt' ? 'Todos os países' : 'Todos los países');
     const countries = [...new Set(
       events
         .filter(ev => ev.type === 'international')

@@ -305,3 +305,21 @@ test.describe('Results filters (data-driven)', () => {
     expect(errors).toEqual([]);
   });
 });
+
+
+test("events filter dropdowns show proper default labels (#299)", async ({ page }) => {
+  await page.goto("/events.html");
+  await expect(page.locator("#filter-league option[value='all']")).toHaveText("Todas las ligas");
+  await expect(page.locator("#filter-type option[value='all']")).toHaveText("Todos los tipos");
+  await expect(page.locator("#filter-country option[value='all']")).toHaveText("Todos los países");
+});
+
+test("results scope filter buttons show active state (#299)", async ({ page }) => {
+  await page.goto("/results.html");
+  const allBtn = page.locator("#results-filters .filter-btn[data-scope='all']");
+  const natBtn = page.locator("#results-filters .filter-btn[data-scope='national']");
+  await expect(allBtn).toHaveClass(/active/);
+  await natBtn.click();
+  await expect(natBtn).toHaveClass(/active/);
+  await expect(allBtn).not.toHaveClass(/active/);
+});
