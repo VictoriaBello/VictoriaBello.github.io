@@ -344,15 +344,19 @@ document.addEventListener('DOMContentLoaded', () => {
                 </tr>
               </thead>
               <tbody>
-                ${item.podium.map(p => `
-                  <tr class="results-row">
+                ${item.podium.map(p => {
+                  const q = activeQuery ? activeQuery.toLowerCase() : '';
+                  const isMatch = q && [p.handler, p.dog, p.country].some(v => String(v || '').toLowerCase().includes(q));
+                  return `
+                  <tr class="results-row${isMatch ? ' results-row-match' : ''}">
                     <td class="results-cell"><strong>${p.place != null && p.place !== '' ? `${p.place}°` : '-'}</strong></td>
                     <td class="results-cell">${p.handler} (${p.country})</td>
                     <td class="results-cell">${p.dog}</td>
                     <td class="results-cell">${p.a ?? '-'} / ${p.b ?? '-'} / ${p.c ?? '-'}</td>
                     <td class="results-cell"><strong>${p.total ?? '-'}</strong> ${p.rating || ''}${p.scoreWarning ? ` <span title="${p.scoreWarning}" class="results-score-warn">⚠ ${p.computedTotal} calc.</span>` : ''}${p.scoreWarning && item.link ? ` <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="results-source-warn-link">fuente oficial</a>` : ''}</td>
                   </tr>
-                `).join('')}
+                `;
+                }).join('')}
               </tbody>
             </table></div>
           </div>

@@ -346,3 +346,14 @@ test("results.html never renders null° or undefined° in rank column (#293)", a
   expect(joined).not.toContain("null°");
   expect(joined).not.toContain("undefined°");
 });
+
+
+test("results.html highlights matching podium rows when searching (#294)", async ({ page }) => {
+  await page.goto("/results.html");
+  const firstDog = (await page.locator("tr.results-row td.results-cell:nth-child(3)").first().textContent() || "").trim();
+  expect(firstDog.length).toBeGreaterThan(0);
+  await page.fill("#results-search", firstDog);
+  const matched = page.locator("tr.results-row.results-row-match");
+  await expect(matched.first()).toBeVisible();
+  await expect(matched.first()).toContainText(firstDog);
+});
