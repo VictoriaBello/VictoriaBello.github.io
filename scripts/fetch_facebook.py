@@ -18,6 +18,7 @@ from scripts.common.facebook import (
 PAGE_URLS = [
     "https://www.facebook.com/rsvglobalbuenosairesargentina",
     "https://www.facebook.com/rsvglobal.live",
+    "https://www.facebook.com/CBKCOficial",
 ]
 
 GROUP_URLS = [
@@ -35,11 +36,26 @@ NOISE_KEYWORDS = (
     "feliz dia",
     "feliz día",
     "buen comienzo",
+    "feliz natal",
+    "boas festas",
+    "ano-novo",
+    "ano novo",
+    "próspero ano",
+    "prospero ano",
 )
 
-RANKING_KEYWORDS = ("ranking", "n°1", "nº1", "1°", "podio", "campeón", "campeon")
-RESULT_KEYWORDS = ("resultado", "resultados", "puntaje", "puntuación", "calificación", "exposici", "sieger", "klubsieger", "igp", "bh", "zdp")
-ANNOUNCEMENT_KEYWORDS = ("comunicado", "fe de erratas", "reglamento", "asamblea", "inscripci", "fecha", "juez", "figurante")
+RANKING_KEYWORDS = ("ranking", "n°1", "nº1", "1°", "podio", "pódio", "campeón", "campeon", "campeão", "campeao")
+RESULT_KEYWORDS = (
+    "resultado", "resultados", "puntaje", "puntuación", "calificación",
+    "exposici", "exposição", "exposicao", "sieger", "klubsieger", "igp", "bh", "zdp",
+    "olimpíadas", "olimpiadas",
+)
+ANNOUNCEMENT_KEYWORDS = (
+    "comunicado", "fe de erratas", "reglamento", "regulamento",
+    "asamblea", "assembleia", "inscripci", "inscriç", "inscric",
+    "fecha", "data", "juez", "juiz", "juízes", "juizes", "figurante",
+    "homologação", "homologacao",
+)
 
 
 def classify_post(text: str, has_images: bool) -> str | None:
