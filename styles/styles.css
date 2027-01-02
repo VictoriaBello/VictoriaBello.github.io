@@ -1207,8 +1207,9 @@ header.home-header nav a {
   header:not(.home-header) .language-switcher {
     order: 4;
     position: static;
-    flex-basis: 100%;
-    display: flex;
+    flex-basis: auto;
+    width: fit-content;
+    display: inline-flex;
     justify-content: center;
     margin: 0.25rem auto 0;
   }
