@@ -3133,6 +3133,8 @@
   {
     "id": "cbkc-fb-olimpiadas-2027",
     "league": "CBKC",
+    "type": "international",
+    "country": "BR",
     "date": "2027-06-03",
     "title": {
       "es": "Olimpíadas CBKC 2027 (3-6/06)",
@@ -3145,8 +3147,6 @@
       "pt": "Haras Raphaela, em Tietê (SP)"
     },
     "source": "CBKC (Facebook)",
-    "link": "https://www.facebook.com/CBKCOficial/posts/pfbid0211u1ZMqWe5EjKRaGikYvuedsRFDZYEZgDiL1ebvCxuqcjxzZzVnppsrjJY7Df7kLl",
-    "type": "international",
-    "country": "BR"
+    "link": "https://www.facebook.com/CBKCOficial/posts/pfbid0211u1ZMqWe5EjKRaGikYvuedsRFDZYEZgDiL1ebvCxuqcjxzZzVnppsrjJY7Df7kLl"
   }
 ]
