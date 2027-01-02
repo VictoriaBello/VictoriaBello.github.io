@@ -120,6 +120,7 @@ test.describe('Events filters (data-driven)', () => {
 
     for (const type of ['international', 'national']) {
       const expected = withDate.filter((ev) => ev.type === type);
+      expect(expected.length, `Expected non-empty events for type=${type}`).toBeGreaterThan(0);
       await typeFilter.selectOption(type);
       await checkState(expected.length, `type=${type}`, async () => {
         const mismatched = await page.locator(`#event-list .event-card:not(.${type})`).count();
@@ -217,6 +218,7 @@ test.describe('Results filters (data-driven)', () => {
 
     for (const league of leagues) {
       const expected = results.filter((r) => r.league === league);
+      expect(expected.length, `Expected non-empty results for league=${league}`).toBeGreaterThan(0);
       await leagueSelect.selectOption(league);
       await checkState(expected.length, `league=${league}`, async () => {
         const icons = await page.locator('#results-container .event-card .event-icon').allInnerTexts();
