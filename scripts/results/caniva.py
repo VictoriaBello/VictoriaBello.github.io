@@ -387,8 +387,7 @@ def merge_into_json(
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
-        f.write("
-")
+        f.write("\n")
 
 
 def main():
