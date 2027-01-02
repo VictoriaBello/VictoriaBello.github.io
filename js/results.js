@@ -346,7 +346,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <tbody>
                 ${item.podium.map(p => `
                   <tr class="results-row">
-                    <td class="results-cell"><strong>${p.place}°</strong></td>
+                    <td class="results-cell"><strong>${p.place != null && p.place !== '' ? `${p.place}°` : '-'}</strong></td>
                     <td class="results-cell">${p.handler} (${p.country})</td>
                     <td class="results-cell">${p.dog}</td>
                     <td class="results-cell">${p.a ?? '-'} / ${p.b ?? '-'} / ${p.c ?? '-'}</td>
