@@ -315,3 +315,23 @@ test('header mobile: fila 1 (logo, título, hamburguesa) y fila 2 (idioma centra
   const langCX = lang.x + lang.width / 2;
   expect(Math.abs(langCX - 390 / 2)).toBeLessThan(20);
 });
+
+test('results.html: no renderiza cards vacías y muestra resultados agrupados de Caniva (#292)', async ({ page }) => {
+  await page.goto('/results.html');
+  const cards = page.locator('.event-card');
+  await expect(cards.first()).toBeVisible();
+
+  const count = await cards.count();
+  expect(count).toBeGreaterThan(0);
+
+  for (let i = 0; i < count; i++) {
+    const card = cards.nth(i);
+    const titleText = (await card.locator('.event-title').innerText()).trim();
+    expect(titleText.length).toBeGreaterThan(0);
+    const rows = await card.locator('tbody tr').count();
+    expect(rows).toBeGreaterThan(0);
+  }
+
+  const canivaLinks = await page.locator('.event-card a[href*="caniva.com"]').count();
+  expect(canivaLinks).toBeGreaterThan(0);
+});

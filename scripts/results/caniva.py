@@ -4,13 +4,14 @@ Scraper de resultados IGP 1/2/3 desde Caniva (sin login).
 """
 
 import argparse
+import hashlib
 import json
 import re
 import time
 from datetime import timedelta, datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -287,7 +288,84 @@ def discover_archive_events(
     return found
 
 
-def merge_into_json(out_path: Path, new_records: List[Dict[str, Any]]) -> None:
+def title_from_url(url: str) -> str:
+    parts = [p for p in urlparse(url or "").path.split("/") if p]
+    if len(parts) >= 3 and parts[0] == "event":
+        slug = unquote(parts[2]).replace("-", " ")
+        return re.sub(r"\s+", " ", slug).strip()
+    return "Caniva Event"
+
+
+def make_event_id(url: str, category: str, event_date: str) -> str:
+    cat_slug = re.sub(r"[^a-z0-9]+", "-", (category or "").lower()).strip("-") or "igp"
+    parts = [p for p in urlparse(url or "").path.split("/") if p]
+    ev_num = (
+        parts[1]
+        if len(parts) >= 2 and parts[0] == "event" and parts[1].isdigit()
+        else hashlib.sha1((url or "").encode("utf-8")).hexdigest()[:8]
+    )
+    return f"caniva-{ev_num}-{cat_slug}-{event_date or 'nodate'}"
+
+
+def group_into_events(
+    records: List[Dict[str, Any]], titles_by_url: Optional[Dict[str, str]] = None
+) -> List[Dict[str, Any]]:
+    titles_by_url = titles_by_url or {}
+    groups: Dict[str, Dict[str, Any]] = {}
+    for r in records:
+        if isinstance(r.get("podium"), list):
+            if r.get("id"):
+                groups[r["id"]] = r
+            continue
+        url = r.get("source_url") or ""
+        cat = r.get("category") or ""
+        ev_date = r.get("event_date") or ""
+        eid = make_event_id(url, cat, ev_date)
+        if eid not in groups:
+            groups[eid] = {
+                "id": eid,
+                "league": "",
+                "scope": "international",
+                "category": cat,
+                "title": titles_by_url.get(url) or title_from_url(url),
+                "date": ev_date,
+                "location": "",
+                "source": "Caniva",
+                "link": url,
+                "podium": [],
+            }
+        podium_entry: Dict[str, Any] = {
+            "place": r.get("rank"),
+            "handler": r.get("handler") or "",
+            "country": r.get("handler_country") or "",
+            "dog": r.get("dog") or "",
+            "breed": r.get("breed") or "",
+            "a": r.get("a"),
+            "b": r.get("b"),
+            "c": r.get("c"),
+            "total": r.get("total"),
+            "rating": r.get("grade") or "",
+        }
+        for opt in ("computedTotal", "scoreWarning", "handler_url", "dog_url", "club", "catalog_no"):
+            if r.get(opt) is not None:
+                podium_entry[opt] = r[opt]
+        groups[eid]["podium"].append(podium_entry)
+
+    for ev in groups.values():
+        ev["podium"].sort(key=lambda x: (x.get("place") is None, x.get("place") or 9999))
+
+    return sorted(
+        groups.values(),
+        key=lambda e: (e.get("date") or "", e.get("id") or ""),
+        reverse=True,
+    )
+
+
+def merge_into_json(
+    out_path: Path,
+    new_records: List[Dict[str, Any]],
+    titles_by_url: Optional[Dict[str, str]] = None,
+) -> None:
     existing: List[Dict[str, Any]] = []
     if out_path.exists():
         with out_path.open("r", encoding="utf-8") as f:
@@ -295,22 +373,22 @@ def merge_into_json(out_path: Path, new_records: List[Dict[str, Any]]) -> None:
             if isinstance(data, list):
                 existing = data
 
-    def key(rec: Dict[str, Any]):
-        return (
-            rec.get("source"),
-            rec.get("source_url"),
-            rec.get("category"),
-            rec.get("handler"),
-            rec.get("dog"),
-        )
+    by_id: Dict[str, Dict[str, Any]] = {}
+    for ev in group_into_events(existing):
+        by_id[ev["id"]] = ev
+    for ev in group_into_events(new_records, titles_by_url):
+        by_id[ev["id"]] = ev
 
-    by_key = {key(r): r for r in existing}
-    for r in new_records:
-        by_key[key(r)] = r
-
+    merged = sorted(
+        by_id.values(),
+        key=lambda e: (e.get("date") or "", e.get("id") or ""),
+        reverse=True,
+    )
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("w", encoding="utf-8") as f:
-        json.dump(list(by_key.values()), f, ensure_ascii=False, indent=2)
+        json.dump(merged, f, ensure_ascii=False, indent=2)
+        f.write("
+")
 
 
 def main():
@@ -354,7 +432,8 @@ def main():
         print(f"Advertencia: {len(invalid)} fila(s) no cumplen A+B+C==Total.")
 
     out_path = Path(args.out)
-    merge_into_json(out_path, all_records)
+    titles_by_url = {ev["url"]: ev["title"] for ev in events if ev.get("url") and ev.get("title")}
+    merge_into_json(out_path, all_records, titles_by_url)
     print(f"Guardados {len(all_records)} registro(s) en {out_path}")
 
 
