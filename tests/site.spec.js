@@ -282,3 +282,34 @@ test('menú hamburguesa mobile: ausente en home y toggleable en vistas secundari
   await expect(toggle).toHaveAttribute('aria-expanded', 'false');
   await expect(nav).toBeHidden();
 });
+
+test('header mobile: fila 1 (logo, título, hamburguesa) y fila 2 (idioma centrado compacto)', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/leagues.html');
+
+  const logo = await page.locator('header:not(.home-header) .logo-link').boundingBox();
+  const title = await page.locator('header:not(.home-header) .logo-text').boundingBox();
+  const toggle = await page.locator('header:not(.home-header) .nav-toggle').boundingBox();
+  const lang = await page.locator('header:not(.home-header) .language-switcher').boundingBox();
+
+  expect(logo && title && toggle && lang).toBeTruthy();
+
+  // Fila 1: orden horizontal logo < título < toggle
+  expect(logo.x).toBeLessThan(title.x);
+  expect(title.x).toBeLessThan(toggle.x);
+
+  // Fila 1: alineados verticalmente (centros en Y con margen de tolerancia)
+  const logoCY = logo.y + logo.height / 2;
+  const titleCY = title.y + title.height / 2;
+  const toggleCY = toggle.y + toggle.height / 2;
+  expect(Math.abs(logoCY - toggleCY)).toBeLessThan(20);
+  expect(Math.abs(titleCY - toggleCY)).toBeLessThan(20);
+
+  // Fila 2: selector de idioma debajo, centrado y con ancho compacto
+  const row1Bottom = Math.max(logo.y + logo.height, title.y + title.height, toggle.y + toggle.height);
+  expect(lang.y).toBeGreaterThanOrEqual(row1Bottom - 2);
+  expect(lang.width).toBeLessThan(390 * 0.6);
+
+  const langCX = lang.x + lang.width / 2;
+  expect(Math.abs(langCX - 390 / 2)).toBeLessThan(20);
+});
